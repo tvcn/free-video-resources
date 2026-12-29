@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "FA09",
+  "slug": "public-good-calm-inserts",
+  "version": "1.0",
+  "createdAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+  "licenseNameEn": "CC BY 4.0",
+  "titleZh": "公益与公共机构 · 晨雾自然与城市清晨空镜",
+  "titleEn": "Public good & institutions: misty nature and city-morning inserts",
+  "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉空镜：晨雾森林湖面、空无一人的城市清晨广场与树影。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+  "summaryEn": "Two 6s 720p 2.5D slow push plates: misty forest lake and an empty city square at dawn. Qwen-Image 2512 zero-condition generation plus FFmpeg motion; no people, text, brands or audio.",
+  "creditLineZh": "“公益与公共机构 · 晨雾自然与城市清晨空镜” by TVCN（https://res.tvcn.org/ai-assets/public-good-calm-inserts/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+  "creditLineEn": "“Public good & institutions: misty nature and city-morning inserts” by TVCN (https://res.tvcn.org/ai-assets/public-good-calm-inserts/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "files": [
+    {
+      "name": "videos/fa09-misty-lake.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "晨雾森林湖面",
+      "titleEn": "Misty forest lake at dawn",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 831003,
+      "sha256": "0762efd65573a30ced3085bd9ec40fabf654d8da90a832025d5a239832fd625d",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Serene early morning mist over a calm lake surrounded by layered pine forest, soft pale gold sunrise light filtering through fog, gentle water reflections, no people, no boats, no buildings, no text, no logo, documentary nature cinematography, 16:9, ultra clean, 1280x720",
+      "seed": 291101,
+      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/videos/fa09-misty-lake.mp4",
+      "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-misty-lake.mp4"
+    },
+    {
+      "name": "previews/fa09-misty-lake.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "晨雾森林湖面 海报",
+      "titleEn": "Misty forest lake at dawn poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 97585,
+      "sha256": "e4f2e362275e8481cee71de977b643ebd18a526f04facdb87473816d8e6d7ad9",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-misty-lake.jpg",
+      "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-misty-lake.jpg"
+    },
+    {
+      "name": "videos/fa09-city-morning.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "城市清晨广场树影",
+      "titleEn": "City morning square and tree shadows",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 1482667,
+      "sha256": "9a1af5a05a319f4a7e49759694038d80c0a842fd2bb4c852ba53f7560c2fa027",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Quiet modern city public park square at early morning, empty paved plaza, rows of green trees, long soft shadows, warm low sunlight, distant clean city skyline without signage, no people, no cars, no text, no logo, calm civic documentary still, 16:9, 1280x720",
+      "seed": 291102,
+      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/videos/fa09-city-morning.mp4",
+      "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-city-morning.mp4"
+    },
+    {
+      "name": "previews/fa09-city-morning.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "城市清晨广场树影 海报",
+      "titleEn": "City morning square and tree shadows poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 206305,
+      "sha256": "ef53cb4633a8a5cb46fd72d6ce27316d1063dfa3916a7fa6c00a1b4d75ca154a",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-city-morning.jpg",
+      "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-city-morning.jpg"
+    }
+  ],
+  "checksums": {
+    "videos/fa09-misty-lake.mp4": "0762efd65573a30ced3085bd9ec40fabf654d8da90a832025d5a239832fd625d",
+    "previews/fa09-misty-lake.jpg": "e4f2e362275e8481cee71de977b643ebd18a526f04facdb87473816d8e6d7ad9",
+    "videos/fa09-city-morning.mp4": "9a1af5a05a319f4a7e49759694038d80c0a842fd2bb4c852ba53f7560c2fa027",
+    "previews/fa09-city-morning.jpg": "ef53cb4633a8a5cb46fd72d6ce27316d1063dfa3916a7fa6c00a1b4d75ca154a"
+  }
+}

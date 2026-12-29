@@ -1073,13 +1073,589 @@
           "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--previews--fa08-particle-tunnel.jpg"
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA09",
+      "slug": "public-good-calm-inserts",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "公益与公共机构 · 晨雾自然与城市清晨空镜",
+      "titleEn": "Public good & institutions: misty nature and city-morning inserts",
+      "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉空镜：晨雾森林湖面、空无一人的城市清晨广场与树影。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+      "summaryEn": "Two 6s 720p 2.5D slow push plates: misty forest lake and an empty city square at dawn. Qwen-Image 2512 zero-condition generation plus FFmpeg motion; no people, text, brands or audio.",
+      "creditLineZh": "“公益与公共机构 · 晨雾自然与城市清晨空镜” by TVCN（https://res.tvcn.org/ai-assets/public-good-calm-inserts/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Public good & institutions: misty nature and city-morning inserts” by TVCN (https://res.tvcn.org/ai-assets/public-good-calm-inserts/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa09-misty-lake.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "晨雾森林湖面",
+          "titleEn": "Misty forest lake at dawn",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 831003,
+          "sha256": "0762efd65573a30ced3085bd9ec40fabf654d8da90a832025d5a239832fd625d",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Serene early morning mist over a calm lake surrounded by layered pine forest, soft pale gold sunrise light filtering through fog, gentle water reflections, no people, no boats, no buildings, no text, no logo, documentary nature cinematography, 16:9, ultra clean, 1280x720",
+          "seed": 291101,
+          "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/videos/fa09-misty-lake.mp4",
+          "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-misty-lake.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts--videos--fa09-misty-lake.mp4"
+        },
+        {
+          "name": "previews/fa09-misty-lake.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "晨雾森林湖面 海报",
+          "titleEn": "Misty forest lake at dawn poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 97585,
+          "sha256": "e4f2e362275e8481cee71de977b643ebd18a526f04facdb87473816d8e6d7ad9",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-misty-lake.jpg",
+          "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-misty-lake.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts--previews--fa09-misty-lake.jpg"
+        },
+        {
+          "name": "videos/fa09-city-morning.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "城市清晨广场树影",
+          "titleEn": "City morning square and tree shadows",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 1482667,
+          "sha256": "9a1af5a05a319f4a7e49759694038d80c0a842fd2bb4c852ba53f7560c2fa027",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Quiet modern city public park square at early morning, empty paved plaza, rows of green trees, long soft shadows, warm low sunlight, distant clean city skyline without signage, no people, no cars, no text, no logo, calm civic documentary still, 16:9, 1280x720",
+          "seed": 291102,
+          "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/videos/fa09-city-morning.mp4",
+          "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-city-morning.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts--videos--fa09-city-morning.mp4"
+        },
+        {
+          "name": "previews/fa09-city-morning.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "城市清晨广场树影 海报",
+          "titleEn": "City morning square and tree shadows poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 206305,
+          "sha256": "ef53cb4633a8a5cb46fd72d6ce27316d1063dfa3916a7fa6c00a1b4d75ca154a",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-city-morning.jpg",
+          "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-city-morning.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts--previews--fa09-city-morning.jpg"
+        }
+      ],
+      "theme": "public-good-calm-inserts",
+      "useCases": [
+        "M09"
+      ],
+      "pipelineIds": [
+        "P14",
+        "P1",
+        "P12",
+        "P9"
+      ],
+      "sceneIds": [
+        "S36",
+        "S70",
+        "S71",
+        "S72",
+        "S73"
+      ],
+      "zip": {
+        "name": "public-good-calm-inserts.zip",
+        "bytes": 2619569,
+        "sha256": "687399eefd9527a43b4c88dffc8373c0bc7c932ceacb0b277a5ee73aa012bb67",
+        "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts.zip",
+        "releaseKey": "free-assets--public-good-calm-inserts.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "晨雾森林湖面 海报",
+          "titleEn": "Misty forest lake at dawn poster",
+          "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-misty-lake.jpg",
+          "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-misty-lake.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts--previews--fa09-misty-lake.jpg"
+        },
+        {
+          "titleZh": "城市清晨广场树影 海报",
+          "titleEn": "City morning square and tree shadows poster",
+          "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-city-morning.jpg",
+          "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-city-morning.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--public-good-calm-inserts--previews--fa09-city-morning.jpg"
+        }
+      ],
+      "uploadStatus": "pending-local",
+      "releaseTag": "ai-free-assets-2026-12-29"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA10",
+      "slug": "wellness-calm-backgrounds",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "健康生活方式 · 晨光瑜伽空间与轻食静物",
+      "titleEn": "Health & lifestyle: morning light yoga space and light-food still life",
+      "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉背景：空无一人的晨光瑜伽垫与绿植、清爽的轻食桌面与柑橘清水静物。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+      "summaryEn": "Two 6s 720p 2.5D slow push plates: a sunlit empty yoga mat with plants and a clean light-food table with citrus and water. Qwen-Image 2512 zero-condition generation plus FFmpeg motion; no people, text, brands or audio.",
+      "creditLineZh": "“健康生活方式 · 晨光瑜伽空间与轻食静物” by TVCN（https://res.tvcn.org/ai-assets/wellness-calm-backgrounds/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Health & lifestyle: morning light yoga space and light-food still life” by TVCN (https://res.tvcn.org/ai-assets/wellness-calm-backgrounds/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa10-yoga-morning.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "晨光瑜伽垫与绿植",
+          "titleEn": "Sunlit yoga mat and plants",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 754894,
+          "sha256": "e882872a62b7d1a2c6d1ea38f82b306b724218351799ab121044da201ef23234",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Bright minimalist wellness studio corner in soft morning sunlight, rolled pale sage yoga mat on warm wooden floor, potted green monstera and linen curtains, calm airy atmosphere, no people, no text, no logo, no brand, editorial interior photography, 16:9, 1280x720",
+          "seed": 291103,
+          "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/videos/fa10-yoga-morning.mp4",
+          "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-yoga-morning.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds--videos--fa10-yoga-morning.mp4"
+        },
+        {
+          "name": "previews/fa10-yoga-morning.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "晨光瑜伽垫与绿植 海报",
+          "titleEn": "Sunlit yoga mat and plants poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 115918,
+          "sha256": "24329820a57a0f24a57d97b184b759e80c28d2235ef639e79b7110f3d59a3ddf",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-yoga-morning.jpg",
+          "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning.jpg"
+        },
+        {
+          "name": "videos/fa10-light-food.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "轻食桌面与柑橘清水",
+          "titleEn": "Light-food table with citrus and water",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 1150360,
+          "sha256": "a12d2e126d80d31513a59ed4a6bbd90db53912620b52fb289d31b2d91e2df995",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Overhead still life of a clean healthy light-food table: glass bowl of fresh green salad, sliced lemon and orange, a clear glass of water, linen napkin, soft daylight, no people, no hands, no text, no labels, no logos, no utensils with brand marks, bright editorial food photography, 16:9, 1280x720",
+          "seed": 291104,
+          "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/videos/fa10-light-food.mp4",
+          "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-light-food.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds--videos--fa10-light-food.mp4"
+        },
+        {
+          "name": "previews/fa10-light-food.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "轻食桌面与柑橘清水 海报",
+          "titleEn": "Light-food table with citrus and water poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 183676,
+          "sha256": "1bea59b196f147c74a775941948aa1fed752f4175584ac0c3f80321fcbc45388",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-light-food.jpg",
+          "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-light-food.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds--previews--fa10-light-food.jpg"
+        }
+      ],
+      "theme": "wellness-calm-backgrounds",
+      "useCases": [
+        "M10"
+      ],
+      "pipelineIds": [
+        "P1",
+        "P9",
+        "P12"
+      ],
+      "sceneIds": [
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82"
+      ],
+      "zip": {
+        "name": "wellness-calm-backgrounds.zip",
+        "bytes": 2207267,
+        "sha256": "be881427fe53a22d873e91d3a052e27cf48bb47dc39a52f81280eede4e367936",
+        "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds.zip",
+        "releaseKey": "free-assets--wellness-calm-backgrounds.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "晨光瑜伽垫与绿植 海报",
+          "titleEn": "Sunlit yoga mat and plants poster",
+          "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-yoga-morning.jpg",
+          "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning.jpg"
+        },
+        {
+          "titleZh": "轻食桌面与柑橘清水 海报",
+          "titleEn": "Light-food table with citrus and water poster",
+          "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-light-food.jpg",
+          "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-light-food.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--wellness-calm-backgrounds--previews--fa10-light-food.jpg"
+        }
+      ],
+      "uploadStatus": "pending-local",
+      "releaseTag": "ai-free-assets-2026-12-29"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA11",
+      "slug": "work-career-clean-grid",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "职场与教育 · 极简办公桌与蓝白几何网格",
+      "titleEn": "Work & career: minimal desk and blue-white geometric grid",
+      "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉背景：明亮极简的空白办公桌与绿植、蓝白柔和的抽象几何网格背景。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+      "summaryEn": "Two 6s 720p 2.5D slow push plates: a bright minimal desk with blank notebook and plant, plus a soft blue-white abstract geometric grid. Qwen-Image 2512 zero-condition generation plus FFmpeg motion; no people, text, brands or audio.",
+      "creditLineZh": "“职场与教育 · 极简办公桌与蓝白几何网格” by TVCN（https://res.tvcn.org/ai-assets/work-career-clean-grid/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Work & career: minimal desk and blue-white geometric grid” by TVCN (https://res.tvcn.org/ai-assets/work-career-clean-grid/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa11-minimal-desk.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "明亮极简空白办公桌",
+          "titleEn": "Bright minimal desk with blank notebook",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 639193,
+          "sha256": "7523747857c0f4e943f3217a25fcc21187c5e29447cfcaab81ed99220f753afd",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Bright minimalist remote-work desk by a large window, light oak tabletop, blank open notebook with no writing, simple ceramic mug, small green plant, soft natural daylight, clean uncluttered composition, no people, no hands, no computer screen content, no text, no logo, 16:9, 1280x720",
+          "seed": 291105,
+          "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/videos/fa11-minimal-desk.mp4",
+          "releaseKey": "free-assets--work-career-clean-grid--videos--fa11-minimal-desk.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid--videos--fa11-minimal-desk.mp4"
+        },
+        {
+          "name": "previews/fa11-minimal-desk.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "明亮极简空白办公桌 海报",
+          "titleEn": "Bright minimal desk with blank notebook poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 88534,
+          "sha256": "7ad932e3eb51a703cced3cf0f2c9e2b836ae9c21250dc19b3681983350bc6129",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-minimal-desk.jpg",
+          "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-minimal-desk.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid--previews--fa11-minimal-desk.jpg"
+        },
+        {
+          "name": "videos/fa11-blue-grid.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "蓝白几何网格抽象背景",
+          "titleEn": "Blue-white abstract geometric grid",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 639147,
+          "sha256": "c91ecf280fa4335563b2d9f9f51bab415424b674b8b155199dbfee758f6fcb19",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Abstract clean 3D geometric grid of soft white tiles and pale blue translucent glass blocks, gentle gradient light, minimal corporate background, smooth depth of field, no text, no symbols, no logo, no people, 16:9, 1280x720",
+          "seed": 291106,
+          "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/videos/fa11-blue-grid.mp4",
+          "releaseKey": "free-assets--work-career-clean-grid--videos--fa11-blue-grid.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid--videos--fa11-blue-grid.mp4"
+        },
+        {
+          "name": "previews/fa11-blue-grid.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "蓝白几何网格抽象背景 海报",
+          "titleEn": "Blue-white abstract geometric grid poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 97197,
+          "sha256": "dbe5233861f7c60ee118122cff3f3fc4a104286ba4992521ab64a8f274d86201",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-blue-grid.jpg",
+          "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-blue-grid.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid--previews--fa11-blue-grid.jpg"
+        }
+      ],
+      "theme": "work-career-clean-grid",
+      "useCases": [
+        "M11"
+      ],
+      "pipelineIds": [
+        "P9",
+        "P2",
+        "P12"
+      ],
+      "sceneIds": [
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51",
+        "S52",
+        "S53",
+        "S54",
+        "S83",
+        "S84",
+        "S85",
+        "S86",
+        "S87",
+        "S88",
+        "S89"
+      ],
+      "zip": {
+        "name": "work-career-clean-grid.zip",
+        "bytes": 1465764,
+        "sha256": "8514f4b137f4147f7658430fec586ce11de4f2e539808996a7643d9546939857",
+        "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid.zip",
+        "releaseKey": "free-assets--work-career-clean-grid.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "明亮极简空白办公桌 海报",
+          "titleEn": "Bright minimal desk with blank notebook poster",
+          "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-minimal-desk.jpg",
+          "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-minimal-desk.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid--previews--fa11-minimal-desk.jpg"
+        },
+        {
+          "titleZh": "蓝白几何网格抽象背景 海报",
+          "titleEn": "Blue-white abstract geometric grid poster",
+          "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-blue-grid.jpg",
+          "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-blue-grid.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--work-career-clean-grid--previews--fa11-blue-grid.jpg"
+        }
+      ],
+      "uploadStatus": "pending-local",
+      "releaseTag": "ai-free-assets-2026-12-29"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA12",
+      "slug": "commerce-product-bg",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "商业增长 · 暖金丝绸展台与冷蓝金属光束",
+      "titleEn": "Commerce growth: warm gold silk podium and cool blue metal light beams",
+      "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉商业背景：暖金渐变丝绸光影展台、冷蓝金属几何台面与光束。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无产品/文字/品牌/音轨。",
+      "summaryEn": "Two 6s 720p 2.5D slow push commercial backgrounds: warm golden silk gradient podium and cool blue metallic geometric platform with light beams. Qwen-Image 2512 zero-condition generation plus FFmpeg motion; no products, text, brands or audio.",
+      "creditLineZh": "“商业增长 · 暖金丝绸展台与冷蓝金属光束” by TVCN（https://res.tvcn.org/ai-assets/commerce-product-bg/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Commerce growth: warm gold silk podium and cool blue metal light beams” by TVCN (https://res.tvcn.org/ai-assets/commerce-product-bg/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa12-gold-silk.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "暖金丝绸光影展台",
+          "titleEn": "Warm gold silk gradient podium",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 493591,
+          "sha256": "3c6363f232b2c9a96c48ecf7c08cee2280d22ffe28a75b450ca17ab19c43310a",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Luxury empty product display podium with flowing warm champagne-gold silk waves in background, soft studio rim light, subtle floating dust particles, elegant premium commercial backdrop, no product, no text, no logo, no people, 16:9, 1280x720",
+          "seed": 291107,
+          "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/videos/fa12-gold-silk.mp4",
+          "releaseKey": "free-assets--commerce-product-bg--videos--fa12-gold-silk.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg--videos--fa12-gold-silk.mp4"
+        },
+        {
+          "name": "previews/fa12-gold-silk.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "暖金丝绸光影展台 海报",
+          "titleEn": "Warm gold silk gradient podium poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 85773,
+          "sha256": "086502721359952b4f794853c5d2133ed607061d5f49c4d3076351ee277aeb50",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-gold-silk.jpg",
+          "releaseKey": "free-assets--commerce-product-bg--previews--fa12-gold-silk.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg--previews--fa12-gold-silk.jpg"
+        },
+        {
+          "name": "videos/fa12-blue-metal.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "冷蓝金属几何光束",
+          "titleEn": "Cool blue metallic platform and light beams",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 678624,
+          "sha256": "dda85b56fb8bfe1f73f984434eed53f514c653852c45f1db0965ea59c0febe46",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Futuristic empty product stage of brushed cool blue metal and frosted glass geometric blocks, thin diagonal light beams, clean tech commercial background, soft reflections, no product, no text, no logo, no people, 16:9, 1280x720",
+          "seed": 291108,
+          "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/videos/fa12-blue-metal.mp4",
+          "releaseKey": "free-assets--commerce-product-bg--videos--fa12-blue-metal.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg--videos--fa12-blue-metal.mp4"
+        },
+        {
+          "name": "previews/fa12-blue-metal.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "冷蓝金属几何光束 海报",
+          "titleEn": "Cool blue metallic platform and light beams poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 85778,
+          "sha256": "0204f0af6204c052e7d2bfc9794245240f9c9ca7fc4cd0c5e80056ab6a400481",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-blue-metal.jpg",
+          "releaseKey": "free-assets--commerce-product-bg--previews--fa12-blue-metal.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg--previews--fa12-blue-metal.jpg"
+        }
+      ],
+      "theme": "commerce-product-bg",
+      "useCases": [
+        "M12"
+      ],
+      "pipelineIds": [
+        "P3",
+        "P14",
+        "P12"
+      ],
+      "sceneIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98"
+      ],
+      "zip": {
+        "name": "commerce-product-bg.zip",
+        "bytes": 1344957,
+        "sha256": "e2ab84700cadebc3fc490e0f0c4a508a63ea95be7df1f2ab962b5254ae3c22b1",
+        "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg.zip",
+        "releaseKey": "free-assets--commerce-product-bg.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "暖金丝绸光影展台 海报",
+          "titleEn": "Warm gold silk gradient podium poster",
+          "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-gold-silk.jpg",
+          "releaseKey": "free-assets--commerce-product-bg--previews--fa12-gold-silk.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg--previews--fa12-gold-silk.jpg"
+        },
+        {
+          "titleZh": "冷蓝金属几何光束 海报",
+          "titleEn": "Cool blue metallic platform and light beams poster",
+          "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-blue-metal.jpg",
+          "releaseKey": "free-assets--commerce-product-bg--previews--fa12-blue-metal.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--commerce-product-bg--previews--fa12-blue-metal.jpg"
+        }
+      ],
+      "uploadStatus": "pending-local",
+      "releaseTag": "ai-free-assets-2026-12-29"
     }
   ],
   "program": {
     "nameZh": "TVCN AI 原创免费素材库",
     "nameEn": "TVCN AI Original Free Assets",
     "provenance": "Qwen-Image 2512 (Apache-2.0) + FFmpeg 2.5D; zero-condition models only",
-    "qc": "16 条 720p 静帧 2.5D 动效逐条检查：无人物/人脸/手/文字/品牌/Logo；分辨率 1280×720、24fps、6.0s、H.264、无音轨；SHA-256 写入 manifest 与 checksums。",
+    "qc": "24 条 720p 静帧 2.5D 动效逐条检查：无人物/人脸/手/文字/品牌/Logo；分辨率 1280×720、24fps、6.0s、H.264、无音轨；SHA-256 写入 manifest 与 checksums。",
     "releasePlan": "本地上架与验证阶段 URL 指向 res.tvcn.org 本地文件；用户确认上传后由 ai-release-assets.mjs --scope free-assets 上传 GitHub Release，并用 TVCN_AI_FREE_ASSETS_RELEASE_BASE 重建重写 URL 与裁剪本地文件。"
   }
 }

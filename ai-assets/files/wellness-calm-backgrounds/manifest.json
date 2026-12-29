@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "FA10",
+  "slug": "wellness-calm-backgrounds",
+  "version": "1.0",
+  "createdAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+  "licenseNameEn": "CC BY 4.0",
+  "titleZh": "健康生活方式 · 晨光瑜伽空间与轻食静物",
+  "titleEn": "Health & lifestyle: morning light yoga space and light-food still life",
+  "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉背景：空无一人的晨光瑜伽垫与绿植、清爽的轻食桌面与柑橘清水静物。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+  "summaryEn": "Two 6s 720p 2.5D slow push plates: a sunlit empty yoga mat with plants and a clean light-food table with citrus and water. Qwen-Image 2512 zero-condition generation plus FFmpeg motion; no people, text, brands or audio.",
+  "creditLineZh": "“健康生活方式 · 晨光瑜伽空间与轻食静物” by TVCN（https://res.tvcn.org/ai-assets/wellness-calm-backgrounds/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+  "creditLineEn": "“Health & lifestyle: morning light yoga space and light-food still life” by TVCN (https://res.tvcn.org/ai-assets/wellness-calm-backgrounds/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "files": [
+    {
+      "name": "videos/fa10-yoga-morning.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "晨光瑜伽垫与绿植",
+      "titleEn": "Sunlit yoga mat and plants",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 754894,
+      "sha256": "e882872a62b7d1a2c6d1ea38f82b306b724218351799ab121044da201ef23234",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Bright minimalist wellness studio corner in soft morning sunlight, rolled pale sage yoga mat on warm wooden floor, potted green monstera and linen curtains, calm airy atmosphere, no people, no text, no logo, no brand, editorial interior photography, 16:9, 1280x720",
+      "seed": 291103,
+      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/videos/fa10-yoga-morning.mp4",
+      "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-yoga-morning.mp4"
+    },
+    {
+      "name": "previews/fa10-yoga-morning.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "晨光瑜伽垫与绿植 海报",
+      "titleEn": "Sunlit yoga mat and plants poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 115918,
+      "sha256": "24329820a57a0f24a57d97b184b759e80c28d2235ef639e79b7110f3d59a3ddf",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-yoga-morning.jpg",
+      "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning.jpg"
+    },
+    {
+      "name": "videos/fa10-light-food.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "轻食桌面与柑橘清水",
+      "titleEn": "Light-food table with citrus and water",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 1150360,
+      "sha256": "a12d2e126d80d31513a59ed4a6bbd90db53912620b52fb289d31b2d91e2df995",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Overhead still life of a clean healthy light-food table: glass bowl of fresh green salad, sliced lemon and orange, a clear glass of water, linen napkin, soft daylight, no people, no hands, no text, no labels, no logos, no utensils with brand marks, bright editorial food photography, 16:9, 1280x720",
+      "seed": 291104,
+      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/videos/fa10-light-food.mp4",
+      "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-light-food.mp4"
+    },
+    {
+      "name": "previews/fa10-light-food.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "轻食桌面与柑橘清水 海报",
+      "titleEn": "Light-food table with citrus and water poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 183676,
+      "sha256": "1bea59b196f147c74a775941948aa1fed752f4175584ac0c3f80321fcbc45388",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-light-food.jpg",
+      "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-light-food.jpg"
+    }
+  ],
+  "checksums": {
+    "videos/fa10-yoga-morning.mp4": "e882872a62b7d1a2c6d1ea38f82b306b724218351799ab121044da201ef23234",
+    "previews/fa10-yoga-morning.jpg": "24329820a57a0f24a57d97b184b759e80c28d2235ef639e79b7110f3d59a3ddf",
+    "videos/fa10-light-food.mp4": "a12d2e126d80d31513a59ed4a6bbd90db53912620b52fb289d31b2d91e2df995",
+    "previews/fa10-light-food.jpg": "1bea59b196f147c74a775941948aa1fed752f4175584ac0c3f80321fcbc45388"
+  }
+}
