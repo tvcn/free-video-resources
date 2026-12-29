@@ -1,0 +1,130 @@
+{
+  "id": "V05-02-10",
+  "slug": "v05-02-10-squirrel",
+  "parentPack": "VL-V05-02",
+  "parentPackSlug": "vl-v05-02-medium-small-mammals",
+  "domainId": "V05",
+  "subfamilyId": "V05-02",
+  "titleZh": "松鼠",
+  "titleEn": "Squirrel",
+  "altZh": "松鼠：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Squirrel: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO02"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM01"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of squirrel, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 266395,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#6A5C3F",
+      "#A78D65",
+      "#4B4630",
+      "#3C2F1F",
+      "#5B4A33"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V05-02-10-master-1080p.mp4",
+        "sha256": "238006bf9959695064251996e0060e0dcebe2532fe8037bba1133396d69a4364",
+        "bytes": 3350590
+      },
+      {
+        "role": "poster",
+        "name": "posters/V05-02-10-poster-1280.jpg",
+        "sha256": "a0a22b4d5fb11bb8c55fec425a5c66eafc1a1dabef35b5a44fb5ac9348945465",
+        "bytes": 199343
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“松鼠” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Squirrel\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-10/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-10/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "V06-05-03",
+  "slug": "v06-05-03-spider-silk-with-dew-drops",
+  "parentPack": "VL-V06-05",
+  "parentPackSlug": "vl-v06-05-macro-ecology",
+  "domainId": "V06",
+  "subfamilyId": "V06-05",
+  "titleZh": "蛛丝露珠",
+  "titleEn": "Spider silk with dew drops",
+  "altZh": "蛛丝露珠：微距生态主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Spider silk with dew drops: AI-generated stock visual for the Macro ecology theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO08"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of spider silk with dew drops, extreme macro nature detail, delicate structures, soft natural light, clean bokeh, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 268853,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#646757",
+      "#B0A798",
+      "#3D4B3B",
+      "#343A2C",
+      "#4D5242"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V06-05-03-master-1080p.mp4",
+        "sha256": "6abdeaec0d2ab60c5419f6a8cc42f168c9143d128acbd09d7c0259ea7b19e2ab",
+        "bytes": 3760833
+      },
+      {
+        "role": "poster",
+        "name": "posters/V06-05-03-poster-1280.jpg",
+        "sha256": "9440ab82f424f063dacfbd2248bacf0efed13e445de08938342585de722fa865",
+        "bytes": 198619
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V06-05-03-vertical-1080x1920.mp4",
+        "sha256": "2678b797b8280041fdc12099c547c95cd3740dbd34e0836d92989a6688d1806e",
+        "bytes": 2255205
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“蛛丝露珠” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-05-macro-ecology/#V06-05-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Spider silk with dew drops\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-05-macro-ecology/#V06-05-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-05-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-05-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v06-05-macro-ecology/#V06-05-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-05-macro-ecology/#V06-05-03"
+  }
+}

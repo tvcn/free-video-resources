@@ -1,0 +1,142 @@
+{
+  "id": "V04-03-02",
+  "slug": "v04-03-02-cherry-blossom-branch",
+  "parentPack": "VL-V04-03",
+  "parentPackSlug": "vl-v04-03-flowers-blooms",
+  "domainId": "V04",
+  "subfamilyId": "V04-03",
+  "titleZh": "樱花枝",
+  "titleEn": "Cherry blossom branch",
+  "altZh": "樱花枝：花卉与花境主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Cherry blossom branch: AI-generated stock visual for the Flowers & blooms theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO04"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA02",
+      "PA09",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of cherry blossom branch, lush natural flowers, crisp petals, soft natural light, shallow depth of field, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 265039,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#655B47",
+      "#2D2F25",
+      "#A48C78",
+      "#CCB5B0",
+      "#E7D9D6"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-03-02-master-1080p.mp4",
+        "sha256": "40d39f645653d510b7bd2bd969a065105f0270d5a740c05baae927af128c322b",
+        "bytes": 2710422
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-03-02-poster-1280.jpg",
+        "sha256": "c2bee14abcfbe23387a002db4db409707774eb71f06782f982f2e0be7328927d",
+        "bytes": 185724
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-03-02-vertical-1080x1920.mp4",
+        "sha256": "a1982e070402a829cc45950a8d41d81206e9fe39a4f861e02d22a064784e7fae",
+        "bytes": 1880110
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“樱花枝” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Cherry blossom branch\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-03-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-03-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-03-flowers-blooms/#V04-03-02"
+  }
+}

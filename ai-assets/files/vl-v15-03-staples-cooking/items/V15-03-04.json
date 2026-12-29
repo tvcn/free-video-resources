@@ -1,0 +1,128 @@
+{
+  "id": "V15-03-04",
+  "slug": "v15-03-04-slow-simmered-soup",
+  "parentPack": "VL-V15-03",
+  "parentPackSlug": "vl-v15-03-staples-cooking",
+  "domainId": "V15",
+  "subfamilyId": "V15-03",
+  "titleZh": "汤品慢炖",
+  "titleEn": "Slow-simmered soup",
+  "altZh": "汤品慢炖：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Slow-simmered soup: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO05"
+    ],
+    "palettes": [
+      "PA01",
+      "PA09"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH04",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of slow-simmered soup, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276367,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#1A120A",
+      "#5E4028",
+      "#9B7A50",
+      "#C0AC85",
+      "#E3DAC2"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V15-03-04-master-1080p.mp4",
+        "sha256": "181f223edc80533358777a3f6602e9e6df9974ed86bde0dd68c437f558f83ef9",
+        "bytes": 2065104
+      },
+      {
+        "role": "poster",
+        "name": "posters/V15-03-04-poster-1280.jpg",
+        "sha256": "f8d5c2c9664bca004c533436550f0c2f3b9f694450dee98a18037fbfa429228b",
+        "bytes": 162285
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“汤品慢炖” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Slow-simmered soup\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-04"
+  }
+}

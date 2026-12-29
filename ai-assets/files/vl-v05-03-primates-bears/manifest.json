@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-03",
+  "packSlug": "vl-v05-03-primates-bears",
+  "titleZh": "灵长类与熊 · 动物与野生生态",
+  "titleEn": "Primates & bears — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-03-01",
+      "slug": "v05-03-01-monkey-troop",
+      "parentPack": "VL-V05-03",
+      "parentPackSlug": "vl-v05-03-primates-bears",
+      "domainId": "V05",
+      "subfamilyId": "V05-03",
+      "titleZh": "猴群",
+      "titleEn": "Monkey troop",
+      "altZh": "猴群：灵长类与熊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Monkey troop: AI-generated stock visual for the Primates & bears theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of monkey troop, wildlife documentary photography, natural behavior, realistic anatomy, natural forest or arctic habitat, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266405,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4D4234",
+          "#675945",
+          "#2F271C",
+          "#897458",
+          "#CAAD82"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-03-01-master-1080p.mp4",
+            "sha256": "30b4ed6dd8d3f50a96909b101423f7b736899848bd72980d1101e1242ae357b5",
+            "bytes": 2477396
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-03-01-poster-1280.jpg",
+            "sha256": "3ac74daf393f4877b95a71920e5a00a3f4f8146cdbde4deb4c5f417b430e3a9c",
+            "bytes": 191339
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“猴群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Monkey troop\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/#V05-03-01"
+      }
+    },
+    {
+      "id": "V05-03-02",
+      "slug": "v05-03-02-gorilla",
+      "parentPack": "VL-V05-03",
+      "parentPackSlug": "vl-v05-03-primates-bears",
+      "domainId": "V05",
+      "subfamilyId": "V05-03",
+      "titleZh": "大猩猩",
+      "titleEn": "Gorilla",
+      "altZh": "大猩猩：灵长类与熊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Gorilla: AI-generated stock visual for the Primates & bears theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of gorilla, wildlife documentary photography, natural behavior, realistic anatomy, natural forest or arctic habitat, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266445,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#353225",
+          "#101311",
+          "#564F36",
+          "#7E6E48",
+          "#B69C72"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-03-02-master-1080p.mp4",
+            "sha256": "cd34caa4bb5c768ac87ea4bfc4d8db3722a0c9392ca8d833c0839358a8a400f0",
+            "bytes": 2876621
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-03-02-poster-1280.jpg",
+            "sha256": "3f77a7309875368b45799e85d430660f75b96911fa54b1da6e72d41c3f186ffc",
+            "bytes": 180550
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“大猩猩” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Gorilla\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/#V05-03-02"
+      }
+    },
+    {
+      "id": "V05-03-03",
+      "slug": "v05-03-03-brown-bear",
+      "parentPack": "VL-V05-03",
+      "parentPackSlug": "vl-v05-03-primates-bears",
+      "domainId": "V05",
+      "subfamilyId": "V05-03",
+      "titleZh": "棕熊",
+      "titleEn": "Brown bear",
+      "altZh": "棕熊：灵长类与熊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Brown bear: AI-generated stock visual for the Primates & bears theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of brown bear, wildlife documentary photography, natural behavior, realistic anatomy, natural forest or arctic habitat, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266485,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6D5C3D",
+          "#1D170F",
+          "#A28759",
+          "#57472E",
+          "#453C26"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-03-03-master-1080p.mp4",
+            "sha256": "1933b5e6456087f7b84e0b0311fa5cee205b90310b7069b3e657e692f943d045",
+            "bytes": 2339449
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-03-03-poster-1280.jpg",
+            "sha256": "c2431074d6c1f7c58e34cbbabfd31a88ac9dde503299f9e7d210582549fe676f",
+            "bytes": 196279
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“棕熊” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Brown bear\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/#V05-03-03"
+      }
+    },
+    {
+      "id": "V05-03-04",
+      "slug": "v05-03-04-polar-bear",
+      "parentPack": "VL-V05-03",
+      "parentPackSlug": "vl-v05-03-primates-bears",
+      "domainId": "V05",
+      "subfamilyId": "V05-03",
+      "titleZh": "北极熊",
+      "titleEn": "Polar bear",
+      "altZh": "北极熊：灵长类与熊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Polar bear: AI-generated stock visual for the Primates & bears theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS10"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of polar bear, wildlife documentary photography, natural behavior, realistic anatomy, natural forest or arctic habitat, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266525,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#483F26",
+          "#2D281A",
+          "#BEB39D",
+          "#766A4D",
+          "#E1D9C8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-03-04-master-1080p.mp4",
+            "sha256": "21ead582017ded35b1f30f787cd99881b10543f184198882cfae2a189cdef074",
+            "bytes": 2513750
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-03-04-poster-1280.jpg",
+            "sha256": "8853d4893d0e04f5624e3bdcadf9cf6817b2e9cfaf8413481ef81a2643d17aa3",
+            "bytes": 161908
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“北极熊” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Polar bear\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/#V05-03-04"
+      }
+    }
+  ]
+}

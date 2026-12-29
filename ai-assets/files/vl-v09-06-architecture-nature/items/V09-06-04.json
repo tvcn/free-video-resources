@@ -1,0 +1,138 @@
+{
+  "id": "V09-06-04",
+  "slug": "v09-06-04-snow-covered-building-cluster",
+  "parentPack": "VL-V09-06",
+  "parentPackSlug": "vl-v09-06-architecture-nature",
+  "domainId": "V09",
+  "subfamilyId": "V09-06",
+  "titleZh": "覆雪建筑群",
+  "titleEn": "Snow-covered building cluster",
+  "altZh": "覆雪建筑群：建筑与自然主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Snow-covered building cluster: AI-generated stock visual for the Architecture & nature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11",
+      "MO09"
+    ],
+    "palettes": [
+      "PA05",
+      "PA11",
+      "PA03",
+      "PA12"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16",
+      "W09",
+      "W14"
+    ],
+    "season": [
+      "SE05",
+      "SE04"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF03"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of snow-covered building cluster, architecture integrated with landscape, calm natural light, clean composition, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 271779,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#C8C7C8",
+      "#3B3835",
+      "#E0D9CE",
+      "#93979D",
+      "#F5EBDA"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V09-06-04-master-1080p.mp4",
+        "sha256": "feb698fe599fb452064710591e0490074c516fc295409ec431de9ade94cacb72",
+        "bytes": 2778839
+      },
+      {
+        "role": "poster",
+        "name": "posters/V09-06-04-poster-1280.jpg",
+        "sha256": "8cf1f587964dbcbcf4fdac9c22847290921864b2d257e5326a4be3327bb857e3",
+        "bytes": 197066
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“覆雪建筑群” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-06-architecture-nature/#V09-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Snow-covered building cluster\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-06-architecture-nature/#V09-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-06-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-06-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v09-06-architecture-nature/#V09-06-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-06-architecture-nature/#V09-06-04"
+  }
+}

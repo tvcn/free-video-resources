@@ -1,0 +1,137 @@
+{
+  "id": "V10-03-02",
+  "slug": "v10-03-02-airplane-above-the-clouds",
+  "parentPack": "VL-V10-03",
+  "parentPackSlug": "vl-v10-03-aviation-ports",
+  "domainId": "V10",
+  "subfamilyId": "V10-03",
+  "titleZh": "飞机云海",
+  "titleEn": "Airplane above the clouds",
+  "altZh": "飞机云海：航空与港口主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Airplane above the clouds: AI-generated stock visual for the Aviation & ports theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12",
+      "MO08",
+      "MO01"
+    ],
+    "palettes": [
+      "PA03",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T07",
+      "T10"
+    ],
+    "weather": [
+      "W01",
+      "W03",
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02",
+      "SH08"
+    ],
+    "cameraMoves": [
+      "CM07",
+      "CM04",
+      "CM08"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M06",
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of airplane above the clouds, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 272254,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#DAD8CC",
+      "#B6B9B3",
+      "#4D585D",
+      "#999995",
+      "#777F82"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V10-03-02-master-1080p.mp4",
+        "sha256": "9365cf06267f3f816d1f2eb92f2301128909fdf7e62f1ad7bfad438912b36116",
+        "bytes": 2037365
+      },
+      {
+        "role": "poster",
+        "name": "posters/V10-03-02-poster-1280.jpg",
+        "sha256": "84167242394a68313fe5ec948389e7a22a74bee76888b5a5da48cf6d9d0b8d3b",
+        "bytes": 85646
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“飞机云海” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Airplane above the clouds\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-03-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-03-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-03-aviation-ports/#V10-03-02"
+  }
+}

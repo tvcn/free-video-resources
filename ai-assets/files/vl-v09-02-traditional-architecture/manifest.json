@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V09-02",
+  "packSlug": "vl-v09-02-traditional-architecture",
+  "titleZh": "传统与地域建筑 · 建筑与室内空间",
+  "titleEn": "Traditional & regional architecture — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V09-02-01",
+      "slug": "v09-02-01-chinese-upturned-eave-pavilion",
+      "parentPack": "VL-V09-02",
+      "parentPackSlug": "vl-v09-02-traditional-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-02",
+      "titleZh": "中式飞檐亭台",
+      "titleEn": "Chinese upturned-eave pavilion",
+      "altZh": "中式飞檐亭台：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Chinese upturned-eave pavilion: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of chinese upturned-eave pavilion, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270956,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4A4839",
+          "#191913",
+          "#DBE4E9",
+          "#9E947E",
+          "#E9ECEF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-02-01-master-1080p.mp4",
+            "sha256": "a92a4c722a4e3000011528cc5aba185b1c738fa305018fe1fb5dd97f865816cd",
+            "bytes": 3551920
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-02-01-poster-1280.jpg",
+            "sha256": "24ec32b8736f81707adbe17099aace6902647276e9a4ea35031be43c37ef201d",
+            "bytes": 244987
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“中式飞檐亭台” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Chinese upturned-eave pavilion\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-01"
+      }
+    },
+    {
+      "id": "V09-02-02",
+      "slug": "v09-02-02-jiangnan-white-walls-and-dark-tiles-imagery",
+      "parentPack": "VL-V09-02",
+      "parentPackSlug": "vl-v09-02-traditional-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-02",
+      "titleZh": "江南白墙黛瓦意象",
+      "titleEn": "Jiangnan white walls and dark tiles imagery",
+      "altZh": "江南白墙黛瓦意象：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Jiangnan white walls and dark tiles imagery: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of jiangnan white walls and dark tiles imagery, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270996,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#191D18",
+          "#C3C0B9",
+          "#5C584B",
+          "#F4F5F3",
+          "#F0E7DE"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-02-02-master-1080p.mp4",
+            "sha256": "02f1b156a491503e387a96b50a2c3949b4577f7c47eca7d396aa068206f42b3d",
+            "bytes": 2463500
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-02-02-poster-1280.jpg",
+            "sha256": "2a370184b15455aa7e322d44526322c32f0019def73988eb9d3811a3feaeab82",
+            "bytes": 198119
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“江南白墙黛瓦意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Jiangnan white walls and dark tiles imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-02"
+      }
+    },
+    {
+      "id": "V09-02-03",
+      "slug": "v09-02-03-japanese-timber-courtyard-imagery",
+      "parentPack": "VL-V09-02",
+      "parentPackSlug": "vl-v09-02-traditional-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-02",
+      "titleZh": "日式木构庭院意象",
+      "titleEn": "Japanese timber courtyard imagery",
+      "altZh": "日式木构庭院意象：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Japanese timber courtyard imagery: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of japanese timber courtyard imagery, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271036,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#120F08",
+          "#322214",
+          "#5F4730",
+          "#8F7A66",
+          "#C6B6A5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-02-03-master-1080p.mp4",
+            "sha256": "67cc46a6308d051333c5860b5e314836356d77e535a5358714aae6c10719aadc",
+            "bytes": 2990875
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-02-03-poster-1280.jpg",
+            "sha256": "8d3778aff0b35697437d74a7af8e132ab5ca36566de354ecd120b3787e095729",
+            "bytes": 221158
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“日式木构庭院意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Japanese timber courtyard imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-03"
+      }
+    },
+    {
+      "id": "V09-02-04",
+      "slug": "v09-02-04-european-stone-arcade",
+      "parentPack": "VL-V09-02",
+      "parentPackSlug": "vl-v09-02-traditional-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-02",
+      "titleZh": "欧式石砌拱廊",
+      "titleEn": "European stone arcade",
+      "altZh": "欧式石砌拱廊：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "European stone arcade: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS05"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of european stone arcade, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271076,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#745D41",
+          "#241A0D",
+          "#B49A78",
+          "#42311C",
+          "#5B3F1E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-02-04-master-1080p.mp4",
+            "sha256": "5cf88dd83ac1de5826d9795e601d1d8f3058198c813115667e2c2cfff2d4f8bf",
+            "bytes": 2320510
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-02-04-poster-1280.jpg",
+            "sha256": "1ec7bbfd2ae8c4183228d9eefc05895187db27147c991668cb1bb8765668a8b5",
+            "bytes": 226838
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“欧式石砌拱廊” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"European stone arcade\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04"
+      }
+    },
+    {
+      "id": "V09-02-05",
+      "slug": "v09-02-05-middle-eastern-dome-and-arch-imagery",
+      "parentPack": "VL-V09-02",
+      "parentPackSlug": "vl-v09-02-traditional-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-02",
+      "titleZh": "中东穹顶与拱门意象",
+      "titleEn": "Middle Eastern dome and arch imagery",
+      "altZh": "中东穹顶与拱门意象：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Middle Eastern dome and arch imagery: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01",
+          "RS04"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of middle Eastern dome and arch imagery, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271116,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#AB845D",
+          "#B9CFDA",
+          "#443829",
+          "#B2C4C9",
+          "#CFD6D2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-02-05-master-1080p.mp4",
+            "sha256": "f88f9e10be6a731811ace7f64f6124ce129c13f4730bd0f627248bb8259489ce",
+            "bytes": 2720015
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-02-05-poster-1280.jpg",
+            "sha256": "ca8ac2beaf6bedfb2328e47dbcd65cb09e2f29fa83b4f35464c0930cde1a9364",
+            "bytes": 183740
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“中东穹顶与拱门意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Middle Eastern dome and arch imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-05"
+      }
+    },
+    {
+      "id": "V09-02-06",
+      "slug": "v09-02-06-vernacular-stone-house",
+      "parentPack": "VL-V09-02",
+      "parentPackSlug": "vl-v09-02-traditional-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-02",
+      "titleZh": "乡土石屋",
+      "titleEn": "Vernacular stone house",
+      "altZh": "乡土石屋：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Vernacular stone house: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of vernacular stone house, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271156,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#584C37",
+          "#202015",
+          "#9B7E5C",
+          "#BDD2DE",
+          "#D4C1A2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-02-06-master-1080p.mp4",
+            "sha256": "a2ef6d8c024fa6c88aeccffe22272b9e97872b66a872cdbde39ac8c7ec376042",
+            "bytes": 4729284
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-02-06-poster-1280.jpg",
+            "sha256": "51465faba2f72bb8185323bdfd956a9bc37f6846240e559fcc6dfab917ebe702",
+            "bytes": 281791
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“乡土石屋” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Vernacular stone house\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-06"
+      }
+    }
+  ]
+}

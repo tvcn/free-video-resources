@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V02-01",
+  "packSlug": "vl-v02-01-mountain-ridges",
+  "titleZh": "山岳与山脊 · 山岳与陆地形貌",
+  "titleEn": "Mountains & ridges — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V02-01-01",
+      "slug": "v02-01-01-snow-covered-mountain-summit",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "雪山主峰",
+      "titleEn": "Snow-covered mountain summit",
+      "altZh": "雪山主峰：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snow-covered mountain summit: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snow-covered mountain summit, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262335,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5B6468",
+          "#8D9191",
+          "#202F39",
+          "#E7DECF",
+          "#C9C0B1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-01-master-1080p.mp4",
+            "sha256": "922bc8c5477854a603a01c097cbaf3241a4640faee90ab49050db8c5b91e510b",
+            "bytes": 6895426
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-01-poster-1280.jpg",
+            "sha256": "3bfeee568cc92e88f0a638d2fccd4a6bc9de552abb5de2cdcc0536f1e67148bf",
+            "bytes": 323912
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雪山主峰” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snow-covered mountain summit\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-01"
+      }
+    },
+    {
+      "id": "V02-01-02",
+      "slug": "v02-01-02-golden-sunlight-on-a-snow-peak",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "日照金山",
+      "titleEn": "Golden sunlight on a snow peak",
+      "altZh": "日照金山：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Golden sunlight on a snow peak: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of golden sunlight on a snow peak, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262375,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DED8C7",
+          "#20292C",
+          "#928C83",
+          "#5A5955",
+          "#364751"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-02-master-1080p.mp4",
+            "sha256": "c6a262592f27b673f9cb39785e2027502e374c35f8e496d34b87d10eb7e77cad",
+            "bytes": 5571798
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-02-poster-1280.jpg",
+            "sha256": "3c821f28134cf5a58ae4f37c260f05b7f38f04bbad290b21d5f1a4f28f18ca1f",
+            "bytes": 320778
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“日照金山” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Golden sunlight on a snow peak\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-02"
+      }
+    },
+    {
+      "id": "V02-01-03",
+      "slug": "v02-01-03-sea-of-clouds-over-a-mountain-range",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "云海群山",
+      "titleEn": "Sea of clouds over a mountain range",
+      "altZh": "云海群山：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sea of clouds over a mountain range: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO08"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sea of clouds over a mountain range, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262415,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#8E9697",
+          "#DCD5CA",
+          "#212A2D",
+          "#3E5159",
+          "#6B6256"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-03-master-1080p.mp4",
+            "sha256": "24c0e87b1569873f930b5a6f2ccc3be9422c2e7886bd53ef8cf1e0b22782e69b",
+            "bytes": 2972304
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-03-poster-1280.jpg",
+            "sha256": "92b7969d6a053c046711045999fad5270ad3f04de35e9de06813e7839b993648",
+            "bytes": 279568
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“云海群山” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sea of clouds over a mountain range\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-03"
+      }
+    },
+    {
+      "id": "V02-01-04",
+      "slug": "v02-01-04-granite-peak-forest",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "花岗岩峰林",
+      "titleEn": "Granite peak forest",
+      "altZh": "花岗岩峰林：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Granite peak forest: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA02",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of granite peak forest, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262455,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#151F1E",
+          "#373D3B",
+          "#656763",
+          "#EEECE3",
+          "#B0ACA3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-04-master-1080p.mp4",
+            "sha256": "d9327476994617ecdd1ba7a50ee3b98c1c95e4fda6a5c07b0bacaaa440f16531",
+            "bytes": 4796185
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-04-poster-1280.jpg",
+            "sha256": "b50c637f607a728c3160a3f52c7376f676dd0f7d26f04bf3f07ea2c29520ff99",
+            "bytes": 324240
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“花岗岩峰林” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Granite peak forest\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-04"
+      }
+    },
+    {
+      "id": "V02-01-05",
+      "slug": "v02-01-05-karst-peak-landscape",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "喀斯特峰林",
+      "titleEn": "Karst peak landscape",
+      "altZh": "喀斯特峰林：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Karst peak landscape: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of karst peak landscape, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262495,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6B6B62",
+          "#182020",
+          "#CFC8B9",
+          "#2B3C43",
+          "#47463B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-05-master-1080p.mp4",
+            "sha256": "007bef16385f9d284999931819850680a881b30426acddcb401d1258fa0e30ec",
+            "bytes": 3739828
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-05-poster-1280.jpg",
+            "sha256": "c7c37b237febefb84f3c1b25275df09bf47d8a7662e52b797dc46f5070a35b8e",
+            "bytes": 321362
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“喀斯特峰林” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Karst peak landscape\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-05"
+      }
+    },
+    {
+      "id": "V02-01-06",
+      "slug": "v02-01-06-danxia-red-cliff",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "丹霞赤壁",
+      "titleEn": "Danxia red cliff",
+      "altZh": "丹霞赤壁：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Danxia red cliff: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of danxia red cliff, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262535,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#573930",
+          "#312423",
+          "#725B53",
+          "#957D6D",
+          "#DDD2C3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-06-master-1080p.mp4",
+            "sha256": "510b27e1de2e95b955d308219bf29cc874a76ecbee4a51fd4d583a3c6053169e",
+            "bytes": 4524769
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-06-poster-1280.jpg",
+            "sha256": "8ca2c371e63c6e17508c852b918c3fd7b6714a5fa86b211de0e3573c3edc3768",
+            "bytes": 369777
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“丹霞赤壁” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Danxia red cliff\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-06"
+      }
+    },
+    {
+      "id": "V02-01-07",
+      "slug": "v02-01-07-volcanic-cone-and-crater",
+      "parentPack": "VL-V02-01",
+      "parentPackSlug": "vl-v02-01-mountain-ridges",
+      "domainId": "V02",
+      "subfamilyId": "V02-01",
+      "titleZh": "火山锥与火山口",
+      "titleEn": "Volcanic cone and crater",
+      "altZh": "火山锥与火山口：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Volcanic cone and crater: AI-generated stock visual for the Mountains & ridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of volcanic cone and crater, epic mountain range, layered ridges, crisp rock and snow detail, wide or aerial view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262575,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#353D3E",
+          "#172527",
+          "#50524D",
+          "#767670",
+          "#DED6CA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-01-07-master-1080p.mp4",
+            "sha256": "6ba58af0c4bf74304168ea869d0e56e9189514f04b1f3c9d6053569fb4f1f137",
+            "bytes": 4498571
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-01-07-poster-1280.jpg",
+            "sha256": "38a567067837e4e728fdf2de1d57f0e77693c5eb89b5c66ab248282c60906036",
+            "bytes": 288201
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“火山锥与火山口” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Volcanic cone and crater\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-01-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-01-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/#V02-01-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-01-mountain-ridges/#V02-01-07"
+      }
+    }
+  ]
+}

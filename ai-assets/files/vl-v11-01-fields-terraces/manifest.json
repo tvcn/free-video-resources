@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V11-01",
+  "packSlug": "vl-v11-01-fields-terraces",
+  "titleZh": "大田与梯田 · 农业、乡村与田野",
+  "titleEn": "Fields & terraces — Agriculture & countryside",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V11-01-01",
+      "slug": "v11-01-01-green-rice-paddy-waves",
+      "parentPack": "VL-V11-01",
+      "parentPackSlug": "vl-v11-01-fields-terraces",
+      "domainId": "V11",
+      "subfamilyId": "V11-01",
+      "titleZh": "稻田绿浪",
+      "titleEn": "Green rice paddy waves",
+      "altZh": "稻田绿浪：大田与梯田主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Green rice paddy waves: AI-generated stock visual for the Fields & terraces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03",
+          "MO01",
+          "MO09",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA03",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE02",
+          "SE04"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of green rice paddy waves, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272695,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#526122",
+          "#31401D",
+          "#747F2A",
+          "#949736",
+          "#B4B244"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-01-01-master-1080p.mp4",
+            "sha256": "b9e241fa8f18a9a90a545a7e56b5970c2bc320b28589878f5b087d0c33006fda",
+            "bytes": 6123618
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-01-01-poster-1280.jpg",
+            "sha256": "43d1aa3295d9de4e1fd43622209e0d5a9709842f5741b63e92c9eeff5f0c1ae4",
+            "bytes": 423345
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“稻田绿浪” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Green rice paddy waves\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-01-fields-terraces/#V11-01-01"
+      }
+    },
+    {
+      "id": "V11-01-02",
+      "slug": "v11-01-02-golden-wheat-field",
+      "parentPack": "VL-V11-01",
+      "parentPackSlug": "vl-v11-01-fields-terraces",
+      "domainId": "V11",
+      "subfamilyId": "V11-01",
+      "titleZh": "金色麦田",
+      "titleEn": "Golden wheat field",
+      "altZh": "金色麦田：大田与梯田主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Golden wheat field: AI-generated stock visual for the Fields & terraces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE02"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of golden wheat field, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272735,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#706629",
+          "#323716",
+          "#AE9348",
+          "#D5B369",
+          "#E9C786"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-01-02-master-1080p.mp4",
+            "sha256": "6f82aec845fd113caf85aa4674e564d8c331a1149c610ce2447243e0b99fc86f",
+            "bytes": 2985937
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-01-02-poster-1280.jpg",
+            "sha256": "0f49570fa4fb177c6521936285ee82eb7898432a944fdec6333429018df9c5f7",
+            "bytes": 301447
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“金色麦田” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Golden wheat field\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-01-fields-terraces/#V11-01-02"
+      }
+    },
+    {
+      "id": "V11-01-03",
+      "slug": "v11-01-03-terraced-fields-above-clouds",
+      "parentPack": "VL-V11-01",
+      "parentPackSlug": "vl-v11-01-fields-terraces",
+      "domainId": "V11",
+      "subfamilyId": "V11-01",
+      "titleZh": "梯田云海",
+      "titleEn": "Terraced fields above clouds",
+      "altZh": "梯田云海：大田与梯田主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Terraced fields above clouds: AI-generated stock visual for the Fields & terraces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03",
+          "MO08",
+          "MO01",
+          "MO07",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE02"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of terraced fields above clouds, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272775,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4D552E",
+          "#2A321E",
+          "#7A7B4F",
+          "#E9DECF",
+          "#BFB49A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-01-03-master-1080p.mp4",
+            "sha256": "7ddb6b0820ab82599f7dfeea481a73d8171635ca617f1c03fc9d786e28fc95f4",
+            "bytes": 3067618
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-01-03-poster-1280.jpg",
+            "sha256": "e45bffd29811d6334c30e13553b0dd328bb837991f262f48770aba05ee050670",
+            "bytes": 259863
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“梯田云海” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Terraced fields above clouds\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-01-fields-terraces/#V11-01-03"
+      }
+    },
+    {
+      "id": "V11-01-04",
+      "slug": "v11-01-04-rapeseed-flower-fields",
+      "parentPack": "VL-V11-01",
+      "parentPackSlug": "vl-v11-01-fields-terraces",
+      "domainId": "V11",
+      "subfamilyId": "V11-01",
+      "titleZh": "油菜花田",
+      "titleEn": "Rapeseed flower fields",
+      "altZh": "油菜花田：大田与梯田主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rapeseed flower fields: AI-generated stock visual for the Fields & terraces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03",
+          "MO04",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA02",
+          "PA09",
+          "PA05"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE02",
+          "SE01"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rapeseed flower fields, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272815,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1B3116",
+          "#A39533",
+          "#616623",
+          "#C0A93C",
+          "#D6B941"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-01-04-master-1080p.mp4",
+            "sha256": "01faaf70763f7e1501729b4613b6b83f8b9c373013392c5cd3a3f8944fa6140e",
+            "bytes": 6179250
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-01-04-poster-1280.jpg",
+            "sha256": "29397285b9dc1805773760414577e762b375b384bf66ab3b72b931b566923383",
+            "bytes": 367028
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“油菜花田” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rapeseed flower fields\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-01-fields-terraces/#V11-01-04"
+      }
+    },
+    {
+      "id": "V11-01-05",
+      "slug": "v11-01-05-silage-corn-field",
+      "parentPack": "VL-V11-01",
+      "parentPackSlug": "vl-v11-01-fields-terraces",
+      "domainId": "V11",
+      "subfamilyId": "V11-01",
+      "titleZh": "青贮玉米田",
+      "titleEn": "Silage corn field",
+      "altZh": "青贮玉米田：大田与梯田主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Silage corn field: AI-generated stock visual for the Fields & terraces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE02"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of silage corn field, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272855,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1C2912",
+          "#4F5926",
+          "#8B8236",
+          "#B49D49",
+          "#EAE2CB"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-01-05-master-1080p.mp4",
+            "sha256": "5c88db2f9006121207495acf9bffc04b06db4eaf2518e40099cd017215f2e88e",
+            "bytes": 6256046
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-01-05-poster-1280.jpg",
+            "sha256": "56b24c4f32c286db4b7d03d2274e8ff3177a4abead6d199eb77a939b01ed166d",
+            "bytes": 380810
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“青贮玉米田” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Silage corn field\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-01-fields-terraces/#V11-01-05"
+      }
+    }
+  ]
+}

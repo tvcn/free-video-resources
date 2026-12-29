@@ -1,0 +1,137 @@
+{
+  "id": "V18-03-05",
+  "slug": "v18-03-05-south-american-tropical-courtyard-imagery",
+  "parentPack": "VL-V18-03",
+  "parentPackSlug": "vl-v18-03-regional-cultures",
+  "domainId": "V18",
+  "subfamilyId": "V18-03",
+  "titleZh": "南美热带庭院意象",
+  "titleEn": "South American tropical courtyard imagery",
+  "altZh": "南美热带庭院意象：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "South American tropical courtyard imagery: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO10",
+      "MO05",
+      "MO06"
+    ],
+    "palettes": [
+      "PA02",
+      "PA08",
+      "PA04",
+      "PA03"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05",
+      "SE02"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11",
+      "RS08"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M04",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of south American tropical courtyard imagery, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 278923,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#171008",
+      "#3F2F19",
+      "#6C5A35",
+      "#A3885C",
+      "#CFB78C"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V18-03-05-master-1080p.mp4",
+        "sha256": "1f79a0a32b9d28e1ff77e252302afb352a4458778f02d9816f971ea58fbb9323",
+        "bytes": 3565422
+      },
+      {
+        "role": "poster",
+        "name": "posters/V18-03-05-poster-1280.jpg",
+        "sha256": "681a0d47aea34d1ad38c48d6c8e5b8e2641d78ffa306a1ad5d3c1431600f153c",
+        "bytes": 317911
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“南美热带庭院意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"South American tropical courtyard imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-05"
+  }
+}

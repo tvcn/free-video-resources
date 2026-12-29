@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V16-04",
+  "packSlug": "vl-v16-04-light-materials",
+  "titleZh": "光影材质 · 器物、材质与纹理",
+  "titleEn": "Light on materials — Objects, materials & textures",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V16-04-01",
+      "slug": "v16-04-01-liquid-metal-reflections",
+      "parentPack": "VL-V16-04",
+      "parentPackSlug": "vl-v16-04-light-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-04",
+      "titleZh": "金属反光流动",
+      "titleEn": "Liquid metal reflections",
+      "altZh": "金属反光流动：光影材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Liquid metal reflections: AI-generated stock visual for the Light on materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of liquid metal reflections, caustic light or reflections on material, rich tone, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277135,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#75716A",
+          "#B7B4AA",
+          "#292018",
+          "#58493C",
+          "#423A33"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-04-01-master-1080p.mp4",
+            "sha256": "6e745283b1c87b879e2ed92e635e758bac28007dcf3c68d6f2886c8ee3fe4d5d",
+            "bytes": 2116301
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-04-01-poster-1280.jpg",
+            "sha256": "5e60e36bf58c3668bf05fe1d773d21c1181c3b8c7c22c637f44e7a50b369b8ad",
+            "bytes": 197173
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V16-04-01-vertical-1080x1920.mp4",
+            "sha256": "8bc8342a046a4eb75b66f31710839b29d74e12da1665f3195de74bd6c764fab6",
+            "bytes": 1764105
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“金属反光流动” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Liquid metal reflections\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-04-light-materials/#V16-04-01"
+      }
+    },
+    {
+      "id": "V16-04-02",
+      "slug": "v16-04-02-glass-refraction-caustics",
+      "parentPack": "VL-V16-04",
+      "parentPackSlug": "vl-v16-04-light-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-04",
+      "titleZh": "玻璃折射焦散",
+      "titleEn": "Glass refraction caustics",
+      "altZh": "玻璃折射焦散：光影材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Glass refraction caustics: AI-generated stock visual for the Light on materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of glass refraction caustics, caustic light or reflections on material, rich tone, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277175,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#676D5F",
+          "#3E493F",
+          "#8C8F7F",
+          "#ABAF9F",
+          "#D0D2BD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-04-02-master-1080p.mp4",
+            "sha256": "a4e8e358fee633f77e147c0dae4f382afea5aad75b9c940f5c5c4fc029f760bd",
+            "bytes": 1602620
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-04-02-poster-1280.jpg",
+            "sha256": "6e1d2aa9aae535360d292a4225c398f9f8d74547ae3381d8d67b29f49eba06c3",
+            "bytes": 153335
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“玻璃折射焦散” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Glass refraction caustics\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-04-light-materials/#V16-04-02"
+      }
+    },
+    {
+      "id": "V16-04-03",
+      "slug": "v16-04-03-flowing-silk",
+      "parentPack": "VL-V16-04",
+      "parentPackSlug": "vl-v16-04-light-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-04",
+      "titleZh": "丝绸波动",
+      "titleEn": "Flowing silk",
+      "altZh": "丝绸波动：光影材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flowing silk: AI-generated stock visual for the Light on materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flowing silk, caustic light or reflections on material, rich tone, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277215,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#5B4D3F",
+          "#40362C",
+          "#7A6D5F",
+          "#938E82",
+          "#BDC0B7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-04-03-master-1080p.mp4",
+            "sha256": "f2f81005e9f575d36421475679b445b2ae1325929fa644e9ad190b9858e1c76c",
+            "bytes": 2226373
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-04-03-poster-1280.jpg",
+            "sha256": "1127e762dc848f26f9dea0e2b23ae46ce21148bf0c5b4822c794053fcfdc1855",
+            "bytes": 151039
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V16-04-03-vertical-1080x1920.mp4",
+            "sha256": "02e08d6e0b177f1b6748978b745e7a68e573eeccfbee5efcc456adc748fd3fd8",
+            "bytes": 1728286
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“丝绸波动” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flowing silk\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-04-light-materials/#V16-04-03"
+      }
+    },
+    {
+      "id": "V16-04-04",
+      "slug": "v16-04-04-water-surface-caustics",
+      "parentPack": "VL-V16-04",
+      "parentPackSlug": "vl-v16-04-light-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-04",
+      "titleZh": "水面焦散",
+      "titleEn": "Water surface caustics",
+      "altZh": "水面焦散：光影材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Water surface caustics: AI-generated stock visual for the Light on materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of water surface caustics, caustic light or reflections on material, rich tone, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277255,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#596760",
+          "#33403B",
+          "#828E87",
+          "#A8B0AA",
+          "#CDCEC5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-04-04-master-1080p.mp4",
+            "sha256": "9d98e2b6d0c4c213202b91fccfcb6e8162bbbfb42bbfc941bd3498db1ad50ec2",
+            "bytes": 2459311
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-04-04-poster-1280.jpg",
+            "sha256": "84caff995427383a47b2c1964c31400322ad1f55fd2a860d60c293637859b002",
+            "bytes": 214504
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V16-04-04-vertical-1080x1920.mp4",
+            "sha256": "9df33c5c0248b97695b528c43bdc2589776294aaf4b210b3b97e3c91efc46d32",
+            "bytes": 1835337
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水面焦散” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Water surface caustics\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-04-light-materials/#V16-04-04"
+      }
+    },
+    {
+      "id": "V16-04-05",
+      "slug": "v16-04-05-pearlescent-photonic-crystal",
+      "parentPack": "VL-V16-04",
+      "parentPackSlug": "vl-v16-04-light-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-04",
+      "titleZh": "珠光光子晶体",
+      "titleEn": "Pearlescent photonic crystal",
+      "altZh": "珠光光子晶体：光影材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Pearlescent photonic crystal: AI-generated stock visual for the Light on materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of pearlescent photonic crystal, caustic light or reflections on material, rich tone, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277295,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#787872",
+          "#8A8E8D",
+          "#4B4D48",
+          "#A3AAA9",
+          "#C6D7C9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-04-05-master-1080p.mp4",
+            "sha256": "eea1502fbac01232270922ac5e074f526eccbf950dd02421c9219c5daf491b90",
+            "bytes": 2069591
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-04-05-poster-1280.jpg",
+            "sha256": "76ae2e6de6f610c919b7f4ef24036d7ca24905ec86a54d562f9566e9836a256a",
+            "bytes": 179882
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“珠光光子晶体” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Pearlescent photonic crystal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-04-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-04-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-04-light-materials/#V16-04-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-04-light-materials/#V16-04-05"
+      }
+    }
+  ]
+}

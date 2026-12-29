@@ -1,0 +1,130 @@
+{
+  "id": "V12-03-03",
+  "slug": "v12-03-03-loom-shuttle",
+  "parentPack": "VL-V12-03",
+  "parentPackSlug": "vl-v12-03-craft-making",
+  "domainId": "V12",
+  "subfamilyId": "V12-03",
+  "titleZh": "织布机梭",
+  "titleEn": "Loom shuttle",
+  "altZh": "织布机梭：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Loom shuttle: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12"
+    ],
+    "palettes": [
+      "PA06",
+      "PA07",
+      "PA12"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L01",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial still-life stock photograph of a traditional wooden weaving loom with a wooden shuttle and taut colorful threads, detailed textile machinery, warm daylight from a workshop window, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 273885,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#432A19",
+      "#191109",
+      "#72533C",
+      "#A28466",
+      "#D3C3A6"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V12-03-03-master-1080p.mp4",
+        "sha256": "9a71804f9b8e1a4f3b394502ba697449ae6e7ffa47e6b9e2c16ae6b00f627853",
+        "bytes": 2615866
+      },
+      {
+        "role": "poster",
+        "name": "posters/V12-03-03-poster-1280.jpg",
+        "sha256": "618dcce6dfc1bbaaa4eee29f53249e96d58b31df8e4c5f253d17449fb33bcd72",
+        "bytes": 240807
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“织布机梭” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Loom shuttle\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-03"
+  }
+}

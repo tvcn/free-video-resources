@@ -1,0 +1,142 @@
+{
+  "id": "V17-02-02",
+  "slug": "v17-02-02-ribbons-of-smoke",
+  "parentPack": "VL-V17-02",
+  "parentPackSlug": "vl-v17-02-fluid-smoke",
+  "domainId": "V17",
+  "subfamilyId": "V17-02",
+  "titleZh": "烟雾丝带",
+  "titleEn": "Ribbons of smoke",
+  "altZh": "烟雾丝带：流体与烟雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Ribbons of smoke: AI-generated stock visual for the Fluid & smoke theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12",
+      "MO08",
+      "MO01"
+    ],
+    "palettes": [
+      "PA01",
+      "PA07",
+      "PA03",
+      "PA10",
+      "PA12"
+    ],
+    "time": [
+      "T10"
+    ],
+    "weather": [
+      "W16",
+      "W03",
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM08",
+      "CM02"
+    ],
+    "functions": [
+      "UF04",
+      "UF05",
+      "UF03"
+    ],
+    "useCases": [
+      "M05",
+      "M07",
+      "M08",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of ribbons of smoke, high-speed abstract fluid or smoke, rich color on clean background, elegant motion, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 277730,
+    "generatedAt": "2026-12-29",
+    "motion": "seamlessLoop"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "seamless",
+    "loopVerified": true,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#373A47",
+      "#7F828F",
+      "#090D14",
+      "#0F151D",
+      "#151C26"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V17-02-02-master-1080p.mp4",
+        "sha256": "08ec28b84f68f014dbf3ef7472fa9ccbab870bfd617500340ba05400903a7788",
+        "bytes": 1735171
+      },
+      {
+        "role": "poster",
+        "name": "posters/V17-02-02-poster-1280.jpg",
+        "sha256": "414c6acbd4892dd47579ace95f3c64e1ff5ca4a190a0e68a361c9ce115849a63",
+        "bytes": 139400
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V17-02-02-vertical-1080x1920.mp4",
+        "sha256": "07c9a32ed989e548fc9d8ee4b196439aa873ab4d6f05c321c23de8c6850e9675",
+        "bytes": 1656484
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“烟雾丝带” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Ribbons of smoke\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-02-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-02-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02"
+  }
+}

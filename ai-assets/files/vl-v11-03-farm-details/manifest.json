@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V11-03",
+  "packSlug": "vl-v11-03-farm-details",
+  "titleZh": "农牧细节 · 农业、乡村与田野",
+  "titleEn": "Farm details — Agriculture & countryside",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V11-03-01",
+      "slug": "v11-03-01-wheat-ear-macro",
+      "parentPack": "VL-V11-03",
+      "parentPackSlug": "vl-v11-03-farm-details",
+      "domainId": "V11",
+      "subfamilyId": "V11-03",
+      "titleZh": "麦穗微距",
+      "titleEn": "Wheat ear macro",
+      "altZh": "麦穗微距：农牧细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Wheat ear macro: AI-generated stock visual for the Farm details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE02"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of wheat ear macro, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273028,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#83723E",
+          "#B29557",
+          "#524C26",
+          "#D1AD72",
+          "#E7D1AD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-03-01-master-1080p.mp4",
+            "sha256": "e91d3795a44fb69adc465facaed16981caffdf88fa8a04e195669971a6330623",
+            "bytes": 2208449
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-03-01-poster-1280.jpg",
+            "sha256": "0c2e1410b8766643a49432091e2e4e2d6c11b0b0a1dc11230976dcda7f4d4986",
+            "bytes": 173839
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“麦穗微距” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Wheat ear macro\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/#V11-03-01"
+      }
+    },
+    {
+      "id": "V11-03-02",
+      "slug": "v11-03-02-rice-ears-after-rain",
+      "parentPack": "VL-V11-03",
+      "parentPackSlug": "vl-v11-03-farm-details",
+      "domainId": "V11",
+      "subfamilyId": "V11-03",
+      "titleZh": "稻穗雨后",
+      "titleEn": "Rice ears after rain",
+      "altZh": "稻穗雨后：农牧细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rice ears after rain: AI-generated stock visual for the Farm details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03",
+          "MO01",
+          "MO09",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE02",
+          "SE04"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rice ears after rain, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273068,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#364818",
+          "#6D7730",
+          "#979845",
+          "#B7B158",
+          "#D6CB8E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-03-02-master-1080p.mp4",
+            "sha256": "1fe0a1ec8681d1290ba37b2d4b282d8ed9b57ce2221d6058da3396bbbb5ed7e0",
+            "bytes": 2803004
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-03-02-poster-1280.jpg",
+            "sha256": "6d47fa8dbac394db3a4d3ad458f8fa0412ce348cd61736828210e44d101acd4a",
+            "bytes": 216479
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“稻穗雨后” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rice ears after rain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/#V11-03-02"
+      }
+    },
+    {
+      "id": "V11-03-03",
+      "slug": "v11-03-03-melon-and-fruit-vines",
+      "parentPack": "VL-V11-03",
+      "parentPackSlug": "vl-v11-03-farm-details",
+      "domainId": "V11",
+      "subfamilyId": "V11-03",
+      "titleZh": "瓜果藤蔓",
+      "titleEn": "Melon and fruit vines",
+      "altZh": "瓜果藤蔓：农牧细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Melon and fruit vines: AI-generated stock visual for the Farm details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE02"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of melon and fruit vines, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273108,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4E5428",
+          "#323718",
+          "#747437",
+          "#9B963A",
+          "#D6BF74"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-03-03-master-1080p.mp4",
+            "sha256": "2834defd9b17f465fcbfb3d38884be4ffed8af655a9ef6ef91a7e66cad987dc6",
+            "bytes": 2750107
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-03-03-poster-1280.jpg",
+            "sha256": "f4617a75b75faf32744a3ef16c8c3ac71b80c2c52aa0dab94c5af72964495954",
+            "bytes": 274353
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“瓜果藤蔓” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Melon and fruit vines\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/#V11-03-03"
+      }
+    },
+    {
+      "id": "V11-03-04",
+      "slug": "v11-03-04-barn-and-haystacks",
+      "parentPack": "VL-V11-03",
+      "parentPackSlug": "vl-v11-03-farm-details",
+      "domainId": "V11",
+      "subfamilyId": "V11-03",
+      "titleZh": "谷仓干草垛",
+      "titleEn": "Barn and haystacks",
+      "altZh": "谷仓干草垛：农牧细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Barn and haystacks: AI-generated stock visual for the Farm details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO03"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE02"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M09",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of barn and haystacks, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273148,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#B39D6E",
+          "#443D26",
+          "#2D2A17",
+          "#5B523B",
+          "#3B3722"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V11-03-04-master-1080p.mp4",
+            "sha256": "4697715bfa0109d42711dc8751c22af2b99688ac34da19643f9ba198bc1db03a",
+            "bytes": 6737710
+          },
+          {
+            "role": "poster",
+            "name": "posters/V11-03-04-poster-1280.jpg",
+            "sha256": "221d09ef0f07a0f89ed177ad2686fea36b6953019d6585a07f5b600994ebdd69",
+            "bytes": 351245
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“谷仓干草垛” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Barn and haystacks\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/#V11-03-04"
+      }
+    }
+  ]
+}

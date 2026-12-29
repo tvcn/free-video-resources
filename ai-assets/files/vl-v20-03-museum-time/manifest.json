@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V20-03",
+  "packSlug": "vl-v20-03-museum-time",
+  "titleZh": "馆藏与时间痕迹 · 历史遗迹与遗产意象",
+  "titleEn": "Museum & time — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V20-03-01",
+      "slug": "v20-03-01-bronze-vessel-ornament-imagery",
+      "parentPack": "VL-V20-03",
+      "parentPackSlug": "vl-v20-03-museum-time",
+      "domainId": "V20",
+      "subfamilyId": "V20-03",
+      "titleZh": "青铜器纹样意象",
+      "titleEn": "Bronze vessel ornament imagery",
+      "altZh": "青铜器纹样意象：馆藏与时间痕迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Bronze vessel ornament imagery: AI-generated stock visual for the Museum & time theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of bronze vessel ornament imagery, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280280,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#45311D",
+          "#24180C",
+          "#6A563D",
+          "#9B8364",
+          "#CAB390"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-03-01-master-1080p.mp4",
+            "sha256": "2c11fa6cf9e5889ebfa74d2f532bfd955f29221933717e1ed0fcfc2742bb8d92",
+            "bytes": 2334019
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-03-01-poster-1280.jpg",
+            "sha256": "1054b209724fd1fa85ef23441baef2eaf14c3ad87880b0b501d679ac6a6fbb21",
+            "bytes": 175323
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“青铜器纹样意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Bronze vessel ornament imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-03-museum-time/#V20-03-01"
+      }
+    },
+    {
+      "id": "V20-03-02",
+      "slug": "v20-03-02-restored-ancient-ceramic-texture",
+      "parentPack": "VL-V20-03",
+      "parentPackSlug": "vl-v20-03-museum-time",
+      "domainId": "V20",
+      "subfamilyId": "V20-03",
+      "titleZh": "古陶瓷修复质感",
+      "titleEn": "Restored ancient ceramic texture",
+      "altZh": "古陶瓷修复质感：馆藏与时间痕迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Restored ancient ceramic texture: AI-generated stock visual for the Museum & time theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of restored ancient ceramic texture, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280320,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#BEA381",
+          "#6C543D",
+          "#24180D",
+          "#3A2919",
+          "#4A311B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-03-02-master-1080p.mp4",
+            "sha256": "0dbd57900b311ad2697e9849da6d3bbbc1090069cb7894ba624f22c2b3d9d777",
+            "bytes": 2442382
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-03-02-poster-1280.jpg",
+            "sha256": "d5e7b7f61c55da9c624dfbd67eb1465091407c7c8ccd36749f78148580ec7496",
+            "bytes": 161238
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古陶瓷修复质感” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Restored ancient ceramic texture\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-03-museum-time/#V20-03-02"
+      }
+    },
+    {
+      "id": "V20-03-03",
+      "slug": "v20-03-03-fragmented-ancient-scroll",
+      "parentPack": "VL-V20-03",
+      "parentPackSlug": "vl-v20-03-museum-time",
+      "domainId": "V20",
+      "subfamilyId": "V20-03",
+      "titleZh": "残卷古籍",
+      "titleEn": "Fragmented ancient scroll",
+      "altZh": "残卷古籍：馆藏与时间痕迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fragmented ancient scroll: AI-generated stock visual for the Museum & time theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fragmented ancient scroll, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280360,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1F160C",
+          "#4E3824",
+          "#7C654A",
+          "#A78F6F",
+          "#DDCBA8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-03-03-master-1080p.mp4",
+            "sha256": "4303384fc13e794b65b11628a3921e6c3749b3f9c42cc060b5246f788e3b1027",
+            "bytes": 1705567
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-03-03-poster-1280.jpg",
+            "sha256": "5b484c533bcf0e5badeb88c4fe6569736b1316e9056fe38cc6a3454a999470f0",
+            "bytes": 167540
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“残卷古籍” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fragmented ancient scroll\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-03-museum-time/#V20-03-03"
+      }
+    },
+    {
+      "id": "V20-03-04",
+      "slug": "v20-03-04-fossil-and-amber-imagery",
+      "parentPack": "VL-V20-03",
+      "parentPackSlug": "vl-v20-03-museum-time",
+      "domainId": "V20",
+      "subfamilyId": "V20-03",
+      "titleZh": "化石与琥珀意象",
+      "titleEn": "Fossil and amber imagery",
+      "altZh": "化石与琥珀意象：馆藏与时间痕迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fossil and amber imagery: AI-generated stock visual for the Museum & time theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fossil and amber imagery, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280400,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#49301E",
+          "#1D150D",
+          "#7B6145",
+          "#AC916E",
+          "#D3C4A3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-03-04-master-1080p.mp4",
+            "sha256": "bf58fd53fc2dbaa7c44bbc143999af44acb88c8abe7a67fa6ddf71d3aa8bf3c5",
+            "bytes": 2555088
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-03-04-poster-1280.jpg",
+            "sha256": "871f863e1e470c199cbb8e962658155e5797a8d512057d7624f4082ecdcd8547",
+            "bytes": 211878
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“化石与琥珀意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fossil and amber imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-03-museum-time/#V20-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-03-museum-time/#V20-03-04"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1322 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-02",
+  "packSlug": "vl-v05-02-medium-small-mammals",
+  "titleZh": "中小型陆生哺乳 · 动物与野生生态",
+  "titleEn": "Medium & small land mammals — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-02-01",
+      "slug": "v05-02-01-deer",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "鹿",
+      "titleEn": "Deer",
+      "altZh": "鹿：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Deer: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of deer, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266035,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#62563E",
+          "#3B3125",
+          "#86704E",
+          "#B19061",
+          "#D2AD76"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-01-master-1080p.mp4",
+            "sha256": "c980dc6da3f0de3b52cec2d585c119ca24284defa9ea6cbd54f546a4d9cf00d2",
+            "bytes": 2115952
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-01-poster-1280.jpg",
+            "sha256": "03ecf6524d03b827af98bd586493c495dc4f24d20c771894ace93c5038b85088",
+            "bytes": 156086
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鹿” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Deer\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-01"
+      }
+    },
+    {
+      "id": "V05-02-02",
+      "slug": "v05-02-02-wolf",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "狼",
+      "titleEn": "Wolf",
+      "altZh": "狼：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Wolf: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of wolf, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266075,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#48402D",
+          "#64563C",
+          "#29271B",
+          "#7A6A4A",
+          "#9C8B6E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-02-master-1080p.mp4",
+            "sha256": "26073bd9b35db365a4196af4ec3b9adfa7696d050dd16ad5ed5b1cbc8bb761cc",
+            "bytes": 2645516
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-02-poster-1280.jpg",
+            "sha256": "9c952dcd3e134f810002779ab72fd1f6191ff30ca57fa477b55f1a2101136557",
+            "bytes": 197095
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“狼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Wolf\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-02"
+      }
+    },
+    {
+      "id": "V05-02-03",
+      "slug": "v05-02-03-fox",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "狐狸",
+      "titleEn": "Fox",
+      "altZh": "狐狸：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fox: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fox, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266115,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#7E6A4C",
+          "#AF9772",
+          "#393425",
+          "#4C4A3A",
+          "#675135"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-03-master-1080p.mp4",
+            "sha256": "394f497573fabfcb97cf0882a558495b20141ab0a2f2513f89fb35b3e6c0a01d",
+            "bytes": 2814655
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-03-poster-1280.jpg",
+            "sha256": "f80693d8429ff35d69251388dc292340a4cf2b8fa3c17026ff2f25c7861f814d",
+            "bytes": 169974
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“狐狸” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fox\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-03"
+      }
+    },
+    {
+      "id": "V05-02-04",
+      "slug": "v05-02-04-rabbit",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "兔子",
+      "titleEn": "Rabbit",
+      "altZh": "兔子：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rabbit: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rabbit, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266155,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#493F30",
+          "#6E6247",
+          "#9A8C56",
+          "#B4A263",
+          "#CCB679"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-04-master-1080p.mp4",
+            "sha256": "433c5478d1b1415c1225bcf231f23e14d0bc8d56db8462e3b3819d454bbe8646",
+            "bytes": 3835696
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-04-poster-1280.jpg",
+            "sha256": "3d9ab5049dd7119ef0bb3b728721da42ae04fcdbdec22e105321bccf2eb994aa",
+            "bytes": 222870
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“兔子” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rabbit\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-04"
+      }
+    },
+    {
+      "id": "V05-02-05",
+      "slug": "v05-02-05-koala",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "考拉",
+      "titleEn": "Koala",
+      "altZh": "考拉：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Koala: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of koala, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266195,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#585039",
+          "#756A49",
+          "#322B20",
+          "#97855F",
+          "#C6AF8B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-05-master-1080p.mp4",
+            "sha256": "76d6a3fbfff2b787db7a18921eeef40d1277f6e142c8c8d173020db20fb87477",
+            "bytes": 3524646
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-05-poster-1280.jpg",
+            "sha256": "923750836979eca5a9395f8d6f0b399a40180d36e9b911f232392604cb123468",
+            "bytes": 203920
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“考拉” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Koala\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-05"
+      }
+    },
+    {
+      "id": "V05-02-06",
+      "slug": "v05-02-06-kangaroo",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "袋鼠",
+      "titleEn": "Kangaroo",
+      "altZh": "袋鼠：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Kangaroo: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of kangaroo, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266235,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4C4431",
+          "#352F23",
+          "#645A40",
+          "#8C7A56",
+          "#B9A070"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-06-master-1080p.mp4",
+            "sha256": "945e978f3da2322e902636c7510ef81b452a6481fe8893286baef96ee768ea5f",
+            "bytes": 2271609
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-06-poster-1280.jpg",
+            "sha256": "04cdc63ccb6606a1a1ee10a7ee03bbfa09c4500cfaa98c1de664e424a10b581b",
+            "bytes": 157933
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“袋鼠” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Kangaroo\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-06"
+      }
+    },
+    {
+      "id": "V05-02-07",
+      "slug": "v05-02-07-camel",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "骆驼",
+      "titleEn": "Camel",
+      "altZh": "骆驼：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Camel: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of camel, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266275,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5C4933",
+          "#3C2A1B",
+          "#776445",
+          "#997F59",
+          "#CCA678"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-07-master-1080p.mp4",
+            "sha256": "0fe2c32832fe2538d294792889222bd4f2567237b1e3cfba28b21b99520327d2",
+            "bytes": 1958121
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-07-poster-1280.jpg",
+            "sha256": "39c105e4606a967d0fddd2a0d9504461312504be984766e998a993aaba869be4",
+            "bytes": 165404
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“骆驼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Camel\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-07"
+      }
+    },
+    {
+      "id": "V05-02-08",
+      "slug": "v05-02-08-herd-of-horses",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "马群",
+      "titleEn": "Herd of horses",
+      "altZh": "马群：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Herd of horses: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of herd of horses, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266315,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#A9916C",
+          "#130F0A",
+          "#2E2018",
+          "#513C2E",
+          "#1F1A17"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-08-master-1080p.mp4",
+            "sha256": "91481dcdfeaa957b2f5de85292aa59b79d6a32b8d6a7aa45298df4f218dcbe5b",
+            "bytes": 2217607
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-08-poster-1280.jpg",
+            "sha256": "291b727095854b643c8ca85e55f3c8c1f7d0299c1dc64c8294cb5af915e8d755",
+            "bytes": 156508
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“马群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Herd of horses\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-08/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-08/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-08",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-08"
+      }
+    },
+    {
+      "id": "V05-02-09",
+      "slug": "v05-02-09-flock-of-sheep",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "羊群",
+      "titleEn": "Flock of sheep",
+      "altZh": "羊群：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flock of sheep: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flock of sheep, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266355,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#877B64",
+          "#282216",
+          "#C1B097",
+          "#4C4132",
+          "#635848"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-09-master-1080p.mp4",
+            "sha256": "d516f565a071518d00379c5a70f6ad61164b7b7baea68118bfd8541c7b1df025",
+            "bytes": 2566611
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-09-poster-1280.jpg",
+            "sha256": "4a7fd99aef2146af346a370fdb6bd392618fd94c2b72749cd15811c239c2ef1f",
+            "bytes": 175672
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“羊群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-09），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flock of sheep\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-09), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-09/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-09/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-09",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-09"
+      }
+    },
+    {
+      "id": "V05-02-10",
+      "slug": "v05-02-10-squirrel",
+      "parentPack": "VL-V05-02",
+      "parentPackSlug": "vl-v05-02-medium-small-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-02",
+      "titleZh": "松鼠",
+      "titleEn": "Squirrel",
+      "altZh": "松鼠：中小型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Squirrel: AI-generated stock visual for the Medium & small land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of squirrel, wildlife documentary photography, natural habitat, realistic fur and anatomy, soft background, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266395,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6A5C3F",
+          "#A78D65",
+          "#4B4630",
+          "#3C2F1F",
+          "#5B4A33"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-02-10-master-1080p.mp4",
+            "sha256": "238006bf9959695064251996e0060e0dcebe2532fe8037bba1133396d69a4364",
+            "bytes": 3350590
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-02-10-poster-1280.jpg",
+            "sha256": "a0a22b4d5fb11bb8c55fec425a5c66eafc1a1dabef35b5a44fb5ac9348945465",
+            "bytes": 199343
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“松鼠” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Squirrel\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-02-10/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-02-10/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-02-medium-small-mammals/#V05-02-10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V12-04",
+  "packSlug": "vl-v12-04-industrial-macro",
+  "titleZh": "微观工业与质感 · 工业、能源与制造",
+  "titleEn": "Industrial macro — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V12-04-01",
+      "slug": "v12-04-01-meshing-gears",
+      "parentPack": "VL-V12-04",
+      "parentPackSlug": "vl-v12-04-industrial-macro",
+      "domainId": "V12",
+      "subfamilyId": "V12-04",
+      "titleZh": "齿轮啮合",
+      "titleEn": "Meshing gears",
+      "altZh": "齿轮啮合：微观工业与质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Meshing gears: AI-generated stock visual for the Industrial macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of meshing gears, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273990,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#363937",
+          "#050A0F",
+          "#737167",
+          "#1E2325",
+          "#12181B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-04-01-master-1080p.mp4",
+            "sha256": "70d0e03b3fbcb977b55584c546556dfbd9c6a1970a3f87d073cf2016190ab0ba",
+            "bytes": 3384376
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-04-01-poster-1280.jpg",
+            "sha256": "ef569e4aa0bef683f428960410ee0ad0385c3d5ad73e0057dd8848065e2d3633",
+            "bytes": 250027
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“齿轮啮合” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Meshing gears\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-04-industrial-macro/#V12-04-01"
+      }
+    },
+    {
+      "id": "V12-04-02",
+      "slug": "v12-04-02-hydraulic-press",
+      "parentPack": "VL-V12-04",
+      "parentPackSlug": "vl-v12-04-industrial-macro",
+      "domainId": "V12",
+      "subfamilyId": "V12-04",
+      "titleZh": "液压机压制",
+      "titleEn": "Hydraulic press",
+      "altZh": "液压机压制：微观工业与质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Hydraulic press: AI-generated stock visual for the Industrial macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of hydraulic press, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274030,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0C1111",
+          "#232623",
+          "#3D3C35",
+          "#5D584C",
+          "#908776"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-04-02-master-1080p.mp4",
+            "sha256": "117cda145c3c29a843074c1e52bef1c78a3a769d22a5e7f075a54842cfe25069",
+            "bytes": 1908200
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-04-02-poster-1280.jpg",
+            "sha256": "6f25e50e5c449258bfd82f54427a4490e0ccfd24cd7f5720cebb58ef45932467",
+            "bytes": 138531
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“液压机压制” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Hydraulic press\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-04-industrial-macro/#V12-04-02"
+      }
+    },
+    {
+      "id": "V12-04-03",
+      "slug": "v12-04-03-coolant-spray",
+      "parentPack": "VL-V12-04",
+      "parentPackSlug": "vl-v12-04-industrial-macro",
+      "domainId": "V12",
+      "subfamilyId": "V12-04",
+      "titleZh": "冷却液喷淋",
+      "titleEn": "Coolant spray",
+      "altZh": "冷却液喷淋：微观工业与质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Coolant spray: AI-generated stock visual for the Industrial macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of coolant spray, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274070,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#353B3B",
+          "#0A0E11",
+          "#938B7D",
+          "#1E2526",
+          "#131C20"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-04-03-master-1080p.mp4",
+            "sha256": "2d5918bac71f3de3bde3f5c8d1be9f8e8b7998f6cc45ca86a9ff1bd33fda77c2",
+            "bytes": 2447294
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-04-03-poster-1280.jpg",
+            "sha256": "80242661624fd0f1e5687eb62734794599a33c4afa8260fe4c24268f4f5166f1",
+            "bytes": 148131
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冷却液喷淋” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Coolant spray\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-04-industrial-macro/#V12-04-03"
+      }
+    },
+    {
+      "id": "V12-04-04",
+      "slug": "v12-04-04-copper-wire-winding",
+      "parentPack": "VL-V12-04",
+      "parentPackSlug": "vl-v12-04-industrial-macro",
+      "domainId": "V12",
+      "subfamilyId": "V12-04",
+      "titleZh": "铜线绕组",
+      "titleEn": "Copper wire winding",
+      "altZh": "铜线绕组：微观工业与质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Copper wire winding: AI-generated stock visual for the Industrial macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of copper wire winding, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274110,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#080C0D",
+          "#1F1813",
+          "#403128",
+          "#6F5543",
+          "#B89E85"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-04-04-master-1080p.mp4",
+            "sha256": "8df05746c6b4884eb7555ced3023dc040e47f0838d86d99fdd28b366d824f2c6",
+            "bytes": 3391520
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-04-04-poster-1280.jpg",
+            "sha256": "938704b9cd44d75e210a4c44abb97c44b5e113a00502bdb8f96b77893851eef4",
+            "bytes": 212149
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“铜线绕组” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Copper wire winding\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-04-industrial-macro/#V12-04-04"
+      }
+    },
+    {
+      "id": "V12-04-05",
+      "slug": "v12-04-05-glass-forming",
+      "parentPack": "VL-V12-04",
+      "parentPackSlug": "vl-v12-04-industrial-macro",
+      "domainId": "V12",
+      "subfamilyId": "V12-04",
+      "titleZh": "玻璃成型",
+      "titleEn": "Glass forming",
+      "altZh": "玻璃成型：微观工业与质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Glass forming: AI-generated stock visual for the Industrial macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of glass forming, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274150,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#060A09",
+          "#151916",
+          "#383C35",
+          "#5F6055",
+          "#9E9989"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-04-05-master-1080p.mp4",
+            "sha256": "81dab5a1b3c42ce8d521fedb4ea93d10a18529ebfd822b9c6eb2d38db8cb23ac",
+            "bytes": 1613162
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-04-05-poster-1280.jpg",
+            "sha256": "d2163020c83cd775879c85a5f6fca951f727aafd1adaee601e09c772b9c80f78",
+            "bytes": 132582
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“玻璃成型” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Glass forming\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-04-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-04-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-04-industrial-macro/#V12-04-05"
+      }
+    }
+  ]
+}

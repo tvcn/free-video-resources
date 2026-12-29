@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V20-02",
+  "packSlug": "vl-v20-02-heritage-ornament",
+  "titleZh": "古建与雕刻 · 历史遗迹与遗产意象",
+  "titleEn": "Heritage ornament — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V20-02-01",
+      "slug": "v20-02-01-stone-relief-ornament",
+      "parentPack": "VL-V20-02",
+      "parentPackSlug": "vl-v20-02-heritage-ornament",
+      "domainId": "V20",
+      "subfamilyId": "V20-02",
+      "titleZh": "石刻浮雕纹样",
+      "titleEn": "Stone relief ornament",
+      "altZh": "石刻浮雕纹样：古建与雕刻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Stone relief ornament: AI-generated stock visual for the Heritage ornament theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of stone relief ornament, close-up traditional ornament, weathered texture, soft side light, no readable characters, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280132,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#090B05",
+          "#272215",
+          "#564836",
+          "#957553",
+          "#C49F76"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-02-01-master-1080p.mp4",
+            "sha256": "eed253cd37aeb0b44dedfb08b30c00d9a8e6f5dab3ae78e98bd146182b6fdf25",
+            "bytes": 3113414
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-02-01-poster-1280.jpg",
+            "sha256": "cca8ef492b04c11e7eeaafa7624bd345f59c236ed203c45083712609dff03804",
+            "bytes": 234254
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“石刻浮雕纹样” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Stone relief ornament\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-02-heritage-ornament/#V20-02-01"
+      }
+    },
+    {
+      "id": "V20-02-02",
+      "slug": "v20-02-02-wood-carving-pattern",
+      "parentPack": "VL-V20-02",
+      "parentPackSlug": "vl-v20-02-heritage-ornament",
+      "domainId": "V20",
+      "subfamilyId": "V20-02",
+      "titleZh": "木雕花纹",
+      "titleEn": "Wood carving pattern",
+      "altZh": "木雕花纹：古建与雕刻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Wood carving pattern: AI-generated stock visual for the Heritage ornament theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA02",
+          "PA09"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of wood carving pattern, close-up traditional ornament, weathered texture, soft side light, no readable characters, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280172,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#18140C",
+          "#2C271D",
+          "#524635",
+          "#917757",
+          "#C5A982"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-02-02-master-1080p.mp4",
+            "sha256": "31667ae92aa9b29138c71c3458bd31e7647e2e1721b25b07fa1b24f4630f8ed2",
+            "bytes": 3539795
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-02-02-poster-1280.jpg",
+            "sha256": "e5c36e1e6ef02f50c3049e7e75eb97ce7d41bda2158975482378fd6025230059",
+            "bytes": 197739
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“木雕花纹” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Wood carving pattern\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-02-heritage-ornament/#V20-02-02"
+      }
+    },
+    {
+      "id": "V20-02-03",
+      "slug": "v20-02-03-brick-carving-and-tile-ends",
+      "parentPack": "VL-V20-02",
+      "parentPackSlug": "vl-v20-02-heritage-ornament",
+      "domainId": "V20",
+      "subfamilyId": "V20-02",
+      "titleZh": "砖雕瓦当",
+      "titleEn": "Brick carving and tile ends",
+      "altZh": "砖雕瓦当：古建与雕刻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Brick carving and tile ends: AI-generated stock visual for the Heritage ornament theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of brick carving and tile ends, close-up traditional ornament, weathered texture, soft side light, no readable characters, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280212,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2F2214",
+          "#160E06",
+          "#4D3A28",
+          "#9B7750",
+          "#CBA273"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-02-03-master-1080p.mp4",
+            "sha256": "99429303bec57999f179ac3ca27d8597fe055e7dfdea21f026d61cb04ab8363f",
+            "bytes": 2301804
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-02-03-poster-1280.jpg",
+            "sha256": "fc1130c51b11a58f2b86a6168a11ee03e44a5a41450b4242ab1d2cc17b8912ca",
+            "bytes": 190197
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“砖雕瓦当” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Brick carving and tile ends\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-02-heritage-ornament/#V20-02-03"
+      }
+    },
+    {
+      "id": "V20-02-04",
+      "slug": "v20-02-04-ancient-pagoda-distant-view",
+      "parentPack": "VL-V20-02",
+      "parentPackSlug": "vl-v20-02-heritage-ornament",
+      "domainId": "V20",
+      "subfamilyId": "V20-02",
+      "titleZh": "古塔远眺",
+      "titleEn": "Ancient pagoda distant view",
+      "altZh": "古塔远眺：古建与雕刻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ancient pagoda distant view: AI-generated stock visual for the Heritage ornament theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial stock photograph of a generic ancient East Asian multi-tier wooden pagoda standing on a misty forested hillside, curved tiled eaves and weathered timber, soft dawn light and layered mist, no people, no readable inscriptions, no religious symbols, no identifiable real protected site, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280252,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#CDD1D0",
+          "#141717",
+          "#454139",
+          "#6A736B",
+          "#283531"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-02-04-master-1080p.mp4",
+            "sha256": "297edc5923a0011054a88142a49e22ff8f557ca9ddb6039f7ed8f112ffb66527",
+            "bytes": 2487648
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-02-04-poster-1280.jpg",
+            "sha256": "3b6c920abe22adffdbdff031a0657fceff28f303408ec466930fd0b84e423299",
+            "bytes": 205267
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古塔远眺” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ancient pagoda distant view\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-02-heritage-ornament/#V20-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-02-heritage-ornament/#V20-02-04"
+      }
+    }
+  ]
+}

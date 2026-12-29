@@ -1,0 +1,132 @@
+{
+  "id": "V17-03-05",
+  "slug": "v17-03-05-gradient-curved-surface",
+  "parentPack": "VL-V17-03",
+  "parentPackSlug": "vl-v17-03-geometry-space",
+  "domainId": "V17",
+  "subfamilyId": "V17-03",
+  "titleZh": "渐变曲面",
+  "titleEn": "Gradient curved surface",
+  "altZh": "渐变曲面：几何与空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Gradient curved surface: AI-generated stock visual for the Geometry & space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12",
+      "MO08"
+    ],
+    "palettes": [
+      "PA01",
+      "PA07",
+      "PA03",
+      "PA10",
+      "PA12"
+    ],
+    "time": [
+      "T10"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM08",
+      "CM02"
+    ],
+    "functions": [
+      "UF04",
+      "UF05",
+      "UF03"
+    ],
+    "useCases": [
+      "M05",
+      "M07",
+      "M08",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of gradient curved surface, minimal 3D geometric space, refined lighting, clean surfaces, seamless abstract background, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 278035,
+    "generatedAt": "2026-12-29",
+    "motion": "seamlessLoop"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "seamless",
+    "loopVerified": true,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#181F24",
+      "#090D13",
+      "#2A333A",
+      "#424D56",
+      "#788186"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V17-03-05-master-1080p.mp4",
+        "sha256": "f4f594bdbb3107cb07e8bcd9dec3823fe1fed01fa7fec95fb6d7069029a43993",
+        "bytes": 1446247
+      },
+      {
+        "role": "poster",
+        "name": "posters/V17-03-05-poster-1280.jpg",
+        "sha256": "bf155a1f662256d773c3a2d8e64ab053948e2ff39d0bf7af0db44ae62bbd310f",
+        "bytes": 54191
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“渐变曲面” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-03-geometry-space/#V17-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Gradient curved surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-03-geometry-space/#V17-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-03-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-03-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v17-03-geometry-space/#V17-03-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-03-geometry-space/#V17-03-05"
+  }
+}

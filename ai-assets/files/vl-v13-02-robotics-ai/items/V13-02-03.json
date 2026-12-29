@@ -1,0 +1,130 @@
+{
+  "id": "V13-02-03",
+  "slug": "v13-02-03-unmarked-autonomous-test-car",
+  "parentPack": "VL-V13-02",
+  "parentPackSlug": "vl-v13-02-robotics-ai",
+  "domainId": "V13",
+  "subfamilyId": "V13-02",
+  "titleZh": "无标识自动驾驶测试车",
+  "titleEn": "Unmarked autonomous test car",
+  "altZh": "无标识自动驾驶测试车：机器人与智能主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Unmarked autonomous test car: AI-generated stock visual for the Robotics & intelligence theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO08",
+      "MO12"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM06"
+    ],
+    "functions": [
+      "UF02",
+      "UF03",
+      "UF04"
+    ],
+    "useCases": [
+      "M03",
+      "M08",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of unmarked autonomous test car, clean futuristic robotics, realistic mechanical joints, no brand logos or text, soft studio light, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 274440,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#224558",
+      "#5F90A6",
+      "#0E212E",
+      "#3C697E",
+      "#87B9CB"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V13-02-03-master-1080p.mp4",
+        "sha256": "b3c2f1f07c880265218c0f169a68da4ad33f39e4e3e7d1c2a8c6903df1eab2ea",
+        "bytes": 2480024
+      },
+      {
+        "role": "poster",
+        "name": "posters/V13-02-03-poster-1280.jpg",
+        "sha256": "1e384531fb8b22f3e4926b3515d13ca32d9b138e76eafec04e14fea530acb9be",
+        "bytes": 152785
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“无标识自动驾驶测试车” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-02-robotics-ai/#V13-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Unmarked autonomous test car\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-02-robotics-ai/#V13-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-02-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-02-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v13-02-robotics-ai/#V13-02-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-02-robotics-ai/#V13-02-03"
+  }
+}

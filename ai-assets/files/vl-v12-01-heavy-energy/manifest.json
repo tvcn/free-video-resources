@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V12-01",
+  "packSlug": "vl-v12-01-heavy-energy",
+  "titleZh": "能源与重工 · 工业、能源与制造",
+  "titleEn": "Heavy industry & energy — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V12-01-01",
+      "slug": "v12-01-01-steel-mill-furnace-glow",
+      "parentPack": "VL-V12-01",
+      "parentPackSlug": "vl-v12-01-heavy-energy",
+      "domainId": "V12",
+      "subfamilyId": "V12-01",
+      "titleZh": "炼钢厂火光",
+      "titleEn": "Steel mill furnace glow",
+      "altZh": "炼钢厂火光：能源与重工主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Steel mill furnace glow: AI-generated stock visual for the Heavy industry & energy theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of steel mill furnace glow, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273435,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0A0E0D",
+          "#231A14",
+          "#362E28",
+          "#5C493D",
+          "#B59471"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-01-01-master-1080p.mp4",
+            "sha256": "4a87810f69857af710e3b2ee41bdea76831feaa5fcefc0710b6354db5cf5702e",
+            "bytes": 2659164
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-01-01-poster-1280.jpg",
+            "sha256": "7f6abdb8bc53720a1ff4d10a1c00c4e795c2fb8d02488549c8f747c9d45b4d5c",
+            "bytes": 163315
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“炼钢厂火光” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Steel mill furnace glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-01-heavy-energy/#V12-01-01"
+      }
+    },
+    {
+      "id": "V12-01-02",
+      "slug": "v12-01-02-oil-refinery-towers",
+      "parentPack": "VL-V12-01",
+      "parentPackSlug": "vl-v12-01-heavy-energy",
+      "domainId": "V12",
+      "subfamilyId": "V12-01",
+      "titleZh": "石油炼化塔群",
+      "titleEn": "Oil refinery towers",
+      "altZh": "石油炼化塔群：能源与重工主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Oil refinery towers: AI-generated stock visual for the Heavy industry & energy theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of oil refinery towers, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273475,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#485256",
+          "#1D2022",
+          "#3A3836",
+          "#5A5F61",
+          "#787269"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-01-02-master-1080p.mp4",
+            "sha256": "6267d0afcee755517bb1732b562ce69a1348ef97ae5b8f9026c0fb66c9f71a43",
+            "bytes": 2304806
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-01-02-poster-1280.jpg",
+            "sha256": "7ca65d1568406278aaf573b65f64bca372301ca7b6f5aa0ae1fb44dd9f1b9f9a",
+            "bytes": 185535
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“石油炼化塔群” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Oil refinery towers\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-01-heavy-energy/#V12-01-02"
+      }
+    },
+    {
+      "id": "V12-01-03",
+      "slug": "v12-01-03-open-pit-mine",
+      "parentPack": "VL-V12-01",
+      "parentPackSlug": "vl-v12-01-heavy-energy",
+      "domainId": "V12",
+      "subfamilyId": "V12-01",
+      "titleZh": "露天矿山",
+      "titleEn": "Open-pit mine",
+      "altZh": "露天矿山：能源与重工主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Open-pit mine: AI-generated stock visual for the Heavy industry & energy theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of open-pit mine, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273515,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#433932",
+          "#0A0F12",
+          "#968777",
+          "#1A1C1C",
+          "#2A231E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-01-03-master-1080p.mp4",
+            "sha256": "96106c58971cac59bd1a3a65e54d9c3427558d23c0a14c2d0e32e6c40bd405b2",
+            "bytes": 4343481
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-01-03-poster-1280.jpg",
+            "sha256": "7d92833f18705d067ad2c341f89744e23dce9068831f604256b7e0f97dcbc672",
+            "bytes": 263206
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“露天矿山” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Open-pit mine\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-01-heavy-energy/#V12-01-03"
+      }
+    },
+    {
+      "id": "V12-01-04",
+      "slug": "v12-01-04-cooling-tower-steam",
+      "parentPack": "VL-V12-01",
+      "parentPackSlug": "vl-v12-01-heavy-energy",
+      "domainId": "V12",
+      "subfamilyId": "V12-01",
+      "titleZh": "大型冷却塔蒸汽",
+      "titleEn": "Cooling tower steam",
+      "altZh": "大型冷却塔蒸汽：能源与重工主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Cooling tower steam: AI-generated stock visual for the Heavy industry & energy theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of cooling tower steam, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273555,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1E1E1A",
+          "#080E10",
+          "#3D342B",
+          "#6B5745",
+          "#C0A88C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-01-04-master-1080p.mp4",
+            "sha256": "5ec54206993a6f5da410cbd2fbc649b0f676f3b7d71e095fc974360880bb28a6",
+            "bytes": 2805914
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-01-04-poster-1280.jpg",
+            "sha256": "a29a8f1da99afbdf58349a6d26ff46945ff9e3c2b7ed563b65435932cc49a7a4",
+            "bytes": 186523
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“大型冷却塔蒸汽” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Cooling tower steam\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-01-heavy-energy/#V12-01-04"
+      }
+    },
+    {
+      "id": "V12-01-05",
+      "slug": "v12-01-05-hydropower-turbine-hall",
+      "parentPack": "VL-V12-01",
+      "parentPackSlug": "vl-v12-01-heavy-energy",
+      "domainId": "V12",
+      "subfamilyId": "V12-01",
+      "titleZh": "水电站涡轮大厅",
+      "titleEn": "Hydropower turbine hall",
+      "altZh": "水电站涡轮大厅：能源与重工主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Hydropower turbine hall: AI-generated stock visual for the Heavy industry & energy theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of hydropower turbine hall, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273595,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#231E19",
+          "#0B0F10",
+          "#3B312A",
+          "#5F4F42",
+          "#B69776"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-01-05-master-1080p.mp4",
+            "sha256": "513d0ab54b6a699a034c76cb019fc26cf538690cd176175faa5f40ab3a622dc2",
+            "bytes": 1852889
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-01-05-poster-1280.jpg",
+            "sha256": "162fe3e49217d8d4218491e6b5b9ec345d5c5fc9daa88bed1dd595e59ba7a883",
+            "bytes": 198646
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水电站涡轮大厅” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Hydropower turbine hall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-01-heavy-energy/#V12-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-01-heavy-energy/#V12-01-05"
+      }
+    }
+  ]
+}

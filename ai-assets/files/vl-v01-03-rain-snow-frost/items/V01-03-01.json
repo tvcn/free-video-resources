@@ -1,0 +1,143 @@
+{
+  "id": "V01-03-01",
+  "slug": "v01-03-01-rain-streaks-on-a-lake-surface",
+  "parentPack": "VL-V01-03",
+  "parentPackSlug": "vl-v01-03-rain-snow-frost",
+  "domainId": "V01",
+  "subfamilyId": "V01-03",
+  "titleZh": "雨丝落湖面",
+  "titleEn": "Rain streaks on a lake surface",
+  "altZh": "雨丝落湖面：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Rain streaks on a lake surface: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO08",
+      "MO09"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T02",
+      "T08"
+    ],
+    "weather": [
+      "W02",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of rain streaks on a lake surface, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261521,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#68777A",
+      "#384342",
+      "#9BA19F",
+      "#BFBBB0",
+      "#DED7C7"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-03-01-master-1080p.mp4",
+        "sha256": "db2aed285caf23c7cc900533c84e133134329eadde3f0cc4a394857fb0316d68",
+        "bytes": 2865009
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-03-01-poster-1280.jpg",
+        "sha256": "448383d6f5352e37be9de0e23c3af680d5cf789a8918c38acadd1e62b9cc3727",
+        "bytes": 227339
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-03-01-vertical-1080x1920.mp4",
+        "sha256": "b5a22bece1c29897d2441680a892fbf64424f3cc222e268e2ebed72cb9cbc38c",
+        "bytes": 2327716
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雨丝落湖面” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Rain streaks on a lake surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01"
+  }
+}

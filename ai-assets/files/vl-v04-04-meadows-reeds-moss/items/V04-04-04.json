@@ -1,0 +1,139 @@
+{
+  "id": "V04-04-04",
+  "slug": "v04-04-04-unfurling-fern-fronds",
+  "parentPack": "VL-V04-04",
+  "parentPackSlug": "vl-v04-04-meadows-reeds-moss",
+  "domainId": "V04",
+  "subfamilyId": "V04-04",
+  "titleZh": "蕨类舒展",
+  "titleEn": "Unfurling fern fronds",
+  "altZh": "蕨类舒展：草甸、芦苇与苔藓主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Unfurling fern fronds: AI-generated stock visual for the Meadows, reeds & moss theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of unfurling fern fronds, detailed natural textures, soft green palette, gentle wind feel, shallow depth of field, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 265415,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#4F6737",
+      "#69834C",
+      "#2D3E1E",
+      "#839B67",
+      "#ABBA8D"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-04-04-master-1080p.mp4",
+        "sha256": "e1190e60398b003d0a8edf84284a23e771b76f46827720e243c44b71fd3a14d0",
+        "bytes": 2755470
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-04-04-poster-1280.jpg",
+        "sha256": "1ce9e4ff87ce2047d64341887eea57661ed02ddf0593be8c920b093da4ec59d1",
+        "bytes": 195400
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-04-04-vertical-1080x1920.mp4",
+        "sha256": "82f378ffbd6b864d6286629b3280b2fc784935e63d2152022dfac6593e647701",
+        "bytes": 1948928
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“蕨类舒展” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Unfurling fern fronds\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-04-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-04-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-04"
+  }
+}

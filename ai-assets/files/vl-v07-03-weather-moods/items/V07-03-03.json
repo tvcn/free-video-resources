@@ -1,0 +1,137 @@
+{
+  "id": "V07-03-03",
+  "slug": "v07-03-03-morning-dew-and-steam",
+  "parentPack": "VL-V07-03",
+  "parentPackSlug": "vl-v07-03-weather-moods",
+  "domainId": "V07",
+  "subfamilyId": "V07-03",
+  "titleZh": "晨露与蒸汽",
+  "titleEn": "Morning dew and steam",
+  "altZh": "晨露与蒸汽：气象氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Morning dew and steam: AI-generated stock visual for the Weather moods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03",
+      "MO07"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04",
+      "PA02",
+      "PA12"
+    ],
+    "time": [
+      "T07",
+      "T02",
+      "T03"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03",
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of morning dew and steam, evocative natural atmosphere, fine mist or rain detail, cinematic color, clean frame, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269371,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#53533B",
+      "#273122",
+      "#837758",
+      "#A89473",
+      "#C8B495"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-03-03-master-1080p.mp4",
+        "sha256": "9561abf258a6f2d4aaf303078eac3b31cecf9069546f46c43ca477f835f44c58",
+        "bytes": 3383206
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-03-03-poster-1280.jpg",
+        "sha256": "62e0a9d01641d9395de6f8c7208b0aded7130382b6b9302b31b7ac2da468e6f6",
+        "bytes": 200581
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“晨露与蒸汽” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-03-weather-moods/#V07-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Morning dew and steam\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-03-weather-moods/#V07-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-03-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-03-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-03-weather-moods/#V07-03-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-03-weather-moods/#V07-03-03"
+  }
+}

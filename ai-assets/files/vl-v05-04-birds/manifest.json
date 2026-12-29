@@ -1,0 +1,1585 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-04",
+  "packSlug": "vl-v05-04-birds",
+  "titleZh": "鸟类 · 动物与野生生态",
+  "titleEn": "Birds — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-04-01",
+      "slug": "v05-04-01-crane",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "鹤",
+      "titleEn": "Crane",
+      "altZh": "鹤：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Crane: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of crane, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266553,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4F4639",
+          "#6E6047",
+          "#231D16",
+          "#877450",
+          "#B59E7D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-01-master-1080p.mp4",
+            "sha256": "2703b99a20f18f268deffadf24d07265699da414cf6d30eb857fb04c964e2a5f",
+            "bytes": 2479630
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-01-poster-1280.jpg",
+            "sha256": "0e95f56bb12489cc578caf820729023c189ef5822aeaaefa8456c29dfaf6e10e",
+            "bytes": 170338
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鹤” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Crane\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-01"
+      }
+    },
+    {
+      "id": "V05-04-02",
+      "slug": "v05-04-02-swan",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "天鹅",
+      "titleEn": "Swan",
+      "altZh": "天鹅：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Swan: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of swan, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266593,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#574B34",
+          "#3C3722",
+          "#756D60",
+          "#9E9488",
+          "#D5C3AC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-02-master-1080p.mp4",
+            "sha256": "d2a28326914476c8b5ec2bf651cd18576a0c397bec0748604ef7ea2cf1a182b6",
+            "bytes": 1790631
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-02-poster-1280.jpg",
+            "sha256": "c3eea0472ee95ce1cd44e05d853374395ad70239c7d9694eb1d1c1f0a49a0316",
+            "bytes": 146828
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“天鹅” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Swan\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-02"
+      }
+    },
+    {
+      "id": "V05-04-03",
+      "slug": "v05-04-03-eagle",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "鹰",
+      "titleEn": "Eagle",
+      "altZh": "鹰：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Eagle: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of eagle, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266633,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#9D875A",
+          "#594A36",
+          "#130E08",
+          "#302317",
+          "#201811"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-03-master-1080p.mp4",
+            "sha256": "614ad4e303b236f799309c8aa6a5dc33e2b5fb39af7f987fd1b6cad9d67bc240",
+            "bytes": 2276109
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-03-poster-1280.jpg",
+            "sha256": "6bae77d99a68ae840596b9222486ac61c7aad269063b4aa8239699d6d4d3a682",
+            "bytes": 160495
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鹰” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Eagle\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-03"
+      }
+    },
+    {
+      "id": "V05-04-04",
+      "slug": "v05-04-04-owl",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "猫头鹰",
+      "titleEn": "Owl",
+      "altZh": "猫头鹰：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Owl: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of owl, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266673,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4D3E28",
+          "#635437",
+          "#2F2416",
+          "#826C4A",
+          "#BA996D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-04-master-1080p.mp4",
+            "sha256": "c5ad6257dace7e3494a16f76929afbba5b407502c5020b77790116e6ac6bf48d",
+            "bytes": 4136973
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-04-poster-1280.jpg",
+            "sha256": "2387850a1f3ea47c883ad1635b4ddadefd87f5e7ba727d337121325ee8e6c0a0",
+            "bytes": 232735
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“猫头鹰” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Owl\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-04"
+      }
+    },
+    {
+      "id": "V05-04-05",
+      "slug": "v05-04-05-kingfisher",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "翠鸟",
+      "titleEn": "Kingfisher",
+      "altZh": "翠鸟：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Kingfisher: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of kingfisher, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266713,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#66593D",
+          "#948454",
+          "#394644",
+          "#7D7350",
+          "#AB996D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-05-master-1080p.mp4",
+            "sha256": "176a5c3d909af3b78e5d1450e3fd9d14a08c83854d20a1ab10c66b94127c020d",
+            "bytes": 2117840
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-05-poster-1280.jpg",
+            "sha256": "0b428965d27210b376324fcd755169a9d3412084506d7258140a93a870fb9a6b",
+            "bytes": 145184
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“翠鸟” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Kingfisher\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-05"
+      }
+    },
+    {
+      "id": "V05-04-06",
+      "slug": "v05-04-06-flamingo",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "火烈鸟",
+      "titleEn": "Flamingo",
+      "altZh": "火烈鸟：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flamingo: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flamingo, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266753,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#44331F",
+          "#1D1D15",
+          "#5E4E34",
+          "#956B59",
+          "#CDA395"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-06-master-1080p.mp4",
+            "sha256": "fc63e6ea559045ce56df16fc2e82aaca15bec241e46389be0eeb70ae88c14058",
+            "bytes": 1882693
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-06-poster-1280.jpg",
+            "sha256": "7546d6ec203368d42a587779c2dca3aede2375bd24540d69c78d1cb8a9fc9eca",
+            "bytes": 167242
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“火烈鸟” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flamingo\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-06"
+      }
+    },
+    {
+      "id": "V05-04-07",
+      "slug": "v05-04-07-peacock",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "孔雀",
+      "titleEn": "Peacock",
+      "altZh": "孔雀：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Peacock: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of peacock, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266793,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6F6A49",
+          "#111C1F",
+          "#4A4B3E",
+          "#847B51",
+          "#9A9163"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-07-master-1080p.mp4",
+            "sha256": "19e86c8944028359a18780aa75bd127d2f12cb167beadc1fef3ca261395359d6",
+            "bytes": 3658210
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-07-poster-1280.jpg",
+            "sha256": "6a93aa6edb1b3efd2f02ccff7e2e3b3ad9e58a8cc37c1f312e0895a86776d5ce",
+            "bytes": 241964
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“孔雀” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Peacock\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-07"
+      }
+    },
+    {
+      "id": "V05-04-08",
+      "slug": "v05-04-08-hummingbird",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "蜂鸟",
+      "titleEn": "Hummingbird",
+      "altZh": "蜂鸟：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Hummingbird: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of hummingbird, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266833,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#595635",
+          "#6D673D",
+          "#3E3C2A",
+          "#7F7545",
+          "#998A58"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-08-master-1080p.mp4",
+            "sha256": "fd1cbb986653b954a5d480d9d131f5f7e633a40b4911025f6bfdc57dc115a15c",
+            "bytes": 1814612
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-08-poster-1280.jpg",
+            "sha256": "4ca5970351dbe1a0b3f46dcb005289a79b889050c7ff209c183d33e821c02957",
+            "bytes": 115645
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蜂鸟” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Hummingbird\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-08/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-08/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-08",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-08"
+      }
+    },
+    {
+      "id": "V05-04-09",
+      "slug": "v05-04-09-seagull",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "海鸥",
+      "titleEn": "Seagull",
+      "altZh": "海鸥：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Seagull: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of seagull, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266873,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#574A39",
+          "#6D604C",
+          "#362A1F",
+          "#81735E",
+          "#AB9E8D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-09-master-1080p.mp4",
+            "sha256": "2e0b67b36728270c432e90f782fdccc93c17aee913eb6db8482e4490a5fca767",
+            "bytes": 2211026
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-09-poster-1280.jpg",
+            "sha256": "dde2e1f106b01720e3d55e066e653ee07470bee0f31b9cd09e4484a317313676",
+            "bytes": 166863
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“海鸥” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-09），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Seagull\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-09), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-09/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-09/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-09",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-09"
+      }
+    },
+    {
+      "id": "V05-04-10",
+      "slug": "v05-04-10-penguin",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "企鹅",
+      "titleEn": "Penguin",
+      "altZh": "企鹅：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Penguin: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS10"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of penguin, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266913,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#685B44",
+          "#827457",
+          "#39362B",
+          "#9E9787",
+          "#CCC8BE"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-10-master-1080p.mp4",
+            "sha256": "732eb2b6064d43b849a621ab118253d1c06d5ae0bfcd00695261a588d52ae0ca",
+            "bytes": 2565947
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-10-poster-1280.jpg",
+            "sha256": "bfa19aed5d7222a1f5b43e769bbfd0f4d3319a49eab1ace3d4ccf3893e30b194",
+            "bytes": 135768
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“企鹅” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-10），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Penguin\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-10), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-10/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-10/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-10",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-10"
+      }
+    },
+    {
+      "id": "V05-04-11",
+      "slug": "v05-04-11-parrot",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "鹦鹉",
+      "titleEn": "Parrot",
+      "altZh": "鹦鹉：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Parrot: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of parrot, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266953,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#39301B",
+          "#271F11",
+          "#4D452A",
+          "#6A5F3A",
+          "#9B8352"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-11-master-1080p.mp4",
+            "sha256": "2ee8164cdfb3bc175ec3e9afac5491271f531ad5f6240dc90bec10ec6bbc7cba",
+            "bytes": 2254845
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-11-poster-1280.jpg",
+            "sha256": "88dce0e86cec1111a9655d51b0766f95cf19dd5b7f0a900295c4a74bc748bc8e",
+            "bytes": 167297
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鹦鹉” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-11），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Parrot\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-11), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-11/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-11/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-11",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-11"
+      }
+    },
+    {
+      "id": "V05-04-12",
+      "slug": "v05-04-12-migrating-geese",
+      "parentPack": "VL-V05-04",
+      "parentPackSlug": "vl-v05-04-birds",
+      "domainId": "V05",
+      "subfamilyId": "V05-04",
+      "titleZh": "大雁候鸟",
+      "titleEn": "Migrating geese",
+      "altZh": "大雁候鸟：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Migrating geese: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of migrating geese, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266993,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#7C6644",
+          "#5E4E35",
+          "#322C22",
+          "#A4855B",
+          "#6E593B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-04-12-master-1080p.mp4",
+            "sha256": "2640510098d95217ccd82ef5d13ce29aae6c8f1cb00d3c4a0f65f80fc448fa02",
+            "bytes": 1878290
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-04-12-poster-1280.jpg",
+            "sha256": "a7d3a20a84529aa4d1e4bd56b879ca09ad2e2f01e8d8f3d5a3ea899550d289de",
+            "bytes": 135151
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“大雁候鸟” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-12），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Migrating geese\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-12), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-12/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-12/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-12",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "V04-04-01",
+  "slug": "v04-04-01-wind-through-meadow-grass",
+  "parentPack": "VL-V04-04",
+  "parentPackSlug": "vl-v04-04-meadows-reeds-moss",
+  "domainId": "V04",
+  "subfamilyId": "V04-04",
+  "titleZh": "草原草浪",
+  "titleEn": "Wind through meadow grass",
+  "altZh": "草原草浪：草甸、芦苇与苔藓主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Wind through meadow grass: AI-generated stock visual for the Meadows, reeds & moss theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO07",
+      "MO01"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11",
+      "RS06"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of wind through meadow grass, detailed natural textures, soft green palette, gentle wind feel, shallow depth of field, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 265295,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#BDBE87",
+      "#8D9A5C",
+      "#2F4A27",
+      "#4F6C35",
+      "#697C47"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-04-01-master-1080p.mp4",
+        "sha256": "8e3ed98ecd289abd47d4eacfb335497fe0cb38fe2f2241d9eeebeea05e52e7b9",
+        "bytes": 2781702
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-04-01-poster-1280.jpg",
+        "sha256": "dd9fe433bc1ee5c1a720a34ad4b563e05faa981225269d8211219ff0d54ba824",
+        "bytes": 229673
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-04-01-vertical-1080x1920.mp4",
+        "sha256": "e2096374b8e914cd69cee2e979063c773d2a4232495e5f619ecc4aa2acc0c029",
+        "bytes": 2257392
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“草原草浪” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Wind through meadow grass\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-04-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-04-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-04-meadows-reeds-moss/#V04-04-01"
+  }
+}

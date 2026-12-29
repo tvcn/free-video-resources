@@ -1,0 +1,132 @@
+{
+  "id": "V09-01-05",
+  "slug": "v09-01-05-futuristic-dome",
+  "parentPack": "VL-V09-01",
+  "parentPackSlug": "vl-v09-01-modern-architecture",
+  "domainId": "V09",
+  "subfamilyId": "V09-01",
+  "titleZh": "未来感穹顶",
+  "titleEn": "Futuristic dome",
+  "altZh": "未来感穹顶：现代建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Futuristic dome: AI-generated stock visual for the Modern architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA11"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF03"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of futuristic dome, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 270931,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#626660",
+      "#9D907E",
+      "#2E2D22",
+      "#F2ECE0",
+      "#CCD0CF"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V09-01-05-master-1080p.mp4",
+        "sha256": "046cfad309cebc3d281bd5bbcf6e174acc3c968a28a39b294616b5c4be79ff7a",
+        "bytes": 2302586
+      },
+      {
+        "role": "poster",
+        "name": "posters/V09-01-05-poster-1280.jpg",
+        "sha256": "e915c8d62a5dc202b089c020520e5c5d8667aa86c86984e94afb2c8c8e4e19d0",
+        "bytes": 206986
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“未来感穹顶” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Futuristic dome\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-01-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-01-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-01-modern-architecture/#V09-01-05"
+  }
+}

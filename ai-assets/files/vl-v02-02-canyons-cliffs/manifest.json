@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V02-02",
+  "packSlug": "vl-v02-02-canyons-cliffs",
+  "titleZh": "峡谷与岩壁 · 山岳与陆地形貌",
+  "titleEn": "Canyons & cliffs — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V02-02-01",
+      "slug": "v02-02-01-grand-canyon-vista",
+      "parentPack": "VL-V02-02",
+      "parentPackSlug": "vl-v02-02-canyons-cliffs",
+      "domainId": "V02",
+      "subfamilyId": "V02-02",
+      "titleZh": "大峡谷",
+      "titleEn": "Grand canyon vista",
+      "altZh": "大峡谷：峡谷与岩壁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Grand canyon vista: AI-generated stock visual for the Canyons & cliffs theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of grand canyon vista, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262594,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#685E5C",
+          "#1F2228",
+          "#B7A692",
+          "#39363A",
+          "#52413D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-02-01-master-1080p.mp4",
+            "sha256": "19343995d5b4df55e6f345c7e2967ffe6ed16d5e152eb1262df20da08a3ef07a",
+            "bytes": 4750364
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-02-01-poster-1280.jpg",
+            "sha256": "7bbeb93d74452ae4c6b7d76e6a711f76b793df8c3dded28991e38c80f5fbdc2b",
+            "bytes": 326408
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“大峡谷” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Grand canyon vista\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01"
+      }
+    },
+    {
+      "id": "V02-02-02",
+      "slug": "v02-02-02-narrow-slot-canyon",
+      "parentPack": "VL-V02-02",
+      "parentPackSlug": "vl-v02-02-canyons-cliffs",
+      "domainId": "V02",
+      "subfamilyId": "V02-02",
+      "titleZh": "一线天峡谷",
+      "titleEn": "Narrow slot canyon",
+      "altZh": "一线天峡谷：峡谷与岩壁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Narrow slot canyon: AI-generated stock visual for the Canyons & cliffs theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of narrow slot canyon, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262634,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6D4F3D",
+          "#1C150D",
+          "#AD9584",
+          "#4A3325",
+          "#392315"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-02-02-master-1080p.mp4",
+            "sha256": "954759daa972fcd0778355bcbd6e329bbd79b958e95068aa34c865fa2ea5db34",
+            "bytes": 5228406
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-02-02-poster-1280.jpg",
+            "sha256": "017a4c875b6717740ba1801fca843a18785d757221dfe16504a17352fb8454c9",
+            "bytes": 344751
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“一线天峡谷” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Narrow slot canyon\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-02"
+      }
+    },
+    {
+      "id": "V02-02-03",
+      "slug": "v02-02-03-sheer-red-rock-cliff",
+      "parentPack": "VL-V02-02",
+      "parentPackSlug": "vl-v02-02-canyons-cliffs",
+      "domainId": "V02",
+      "subfamilyId": "V02-02",
+      "titleZh": "红色岩壁",
+      "titleEn": "Sheer red rock cliff",
+      "altZh": "红色岩壁：峡谷与岩壁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sheer red rock cliff: AI-generated stock visual for the Canyons & cliffs theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sheer red rock cliff, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262674,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#74615D",
+          "#6C3F2E",
+          "#352F30",
+          "#8F766C",
+          "#D0BCA9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-02-03-master-1080p.mp4",
+            "sha256": "96684cdb1a5616728c856aaa2aae844ce8a913a1cdf5076cfe80838938244edf",
+            "bytes": 4524775
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-02-03-poster-1280.jpg",
+            "sha256": "54d5e4e8a89163ef103b4e1818551c155588c1bf53d8c95e4ceeab1ffaf4fe0f",
+            "bytes": 355715
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“红色岩壁” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sheer red rock cliff\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-03"
+      }
+    },
+    {
+      "id": "V02-02-04",
+      "slug": "v02-02-04-inland-high-cliff-face",
+      "parentPack": "VL-V02-02",
+      "parentPackSlug": "vl-v02-02-canyons-cliffs",
+      "domainId": "V02",
+      "subfamilyId": "V02-02",
+      "titleZh": "内陆悬崖",
+      "titleEn": "Inland high cliff face",
+      "altZh": "内陆悬崖：峡谷与岩壁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Inland high cliff face: AI-generated stock visual for the Canyons & cliffs theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of inland high cliff face, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262714,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#23221E",
+          "#817261",
+          "#4D453C",
+          "#BF9F73",
+          "#ECEBE2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-02-04-master-1080p.mp4",
+            "sha256": "baa7df7ef6dc5d075883c9f4669f03565906335a634383c8badc9ddd001b679a",
+            "bytes": 3977566
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-02-04-poster-1280.jpg",
+            "sha256": "4b1ba633ab97436f1618230e08d39d5f4d54e1f03c1622d6d0ee3885e3f210a8",
+            "bytes": 336001
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“内陆悬崖” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Inland high cliff face\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-04"
+      }
+    },
+    {
+      "id": "V02-02-05",
+      "slug": "v02-02-05-yardang-wind-eroded-landforms",
+      "parentPack": "VL-V02-02",
+      "parentPackSlug": "vl-v02-02-canyons-cliffs",
+      "domainId": "V02",
+      "subfamilyId": "V02-02",
+      "titleZh": "雅丹风蚀地貌",
+      "titleEn": "Yardang wind-eroded landforms",
+      "altZh": "雅丹风蚀地貌：峡谷与岩壁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Yardang wind-eroded landforms: AI-generated stock visual for the Canyons & cliffs theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of yardang wind-eroded landforms, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262754,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#715941",
+          "#2C251B",
+          "#D7C6B2",
+          "#4C3A2A",
+          "#37352E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-02-05-master-1080p.mp4",
+            "sha256": "2730280495d841c3189e98593fba02bc7c06d9120b1eb70772dcd6a9046539cc",
+            "bytes": 3841946
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-02-05-poster-1280.jpg",
+            "sha256": "67f7066b028cb32a5eb46f8ee12a71c9f9b9eeab2f51cdf8e2d6df8cd84be3f3",
+            "bytes": 304026
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雅丹风蚀地貌” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Yardang wind-eroded landforms\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-05"
+      }
+    }
+  ]
+}

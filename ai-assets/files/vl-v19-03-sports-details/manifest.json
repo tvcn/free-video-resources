@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V19-03",
+  "packSlug": "vl-v19-03-sports-details",
+  "titleZh": "运动细节与器材 · 运动、场地与活力",
+  "titleEn": "Sports details — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V19-03-01",
+      "slug": "v19-03-01-basketball-bouncing",
+      "parentPack": "VL-V19-03",
+      "parentPackSlug": "vl-v19-03-sports-details",
+      "domainId": "V19",
+      "subfamilyId": "V19-03",
+      "titleZh": "篮球落地弹起",
+      "titleEn": "Basketball bouncing",
+      "altZh": "篮球落地弹起：运动细节与器材主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Basketball bouncing: AI-generated stock visual for the Sports details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of basketball bouncing, dynamic sports equipment close-up, clean background, sharp motion feel, no people, no brand logos, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279651,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#CDB08C",
+          "#2C3734",
+          "#937B5C",
+          "#6E5239",
+          "#7C2916"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-03-01-master-1080p.mp4",
+            "sha256": "b0a604b5d2bdef57908241352f2859dbfe1f3d5b5af38e69ab3a8a586765192f",
+            "bytes": 2525369
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-03-01-poster-1280.jpg",
+            "sha256": "e9b09469965bf389e48cec2573f8776cf58a07eeb576513725c3eecc16f7f9ad",
+            "bytes": 170187
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“篮球落地弹起” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Basketball bouncing\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-03-sports-details/#V19-03-01"
+      }
+    },
+    {
+      "id": "V19-03-02",
+      "slug": "v19-03-02-swimming-pool-splash",
+      "parentPack": "VL-V19-03",
+      "parentPackSlug": "vl-v19-03-sports-details",
+      "domainId": "V19",
+      "subfamilyId": "V19-03",
+      "titleZh": "泳池水花",
+      "titleEn": "Swimming pool splash",
+      "altZh": "泳池水花：运动细节与器材主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Swimming pool splash: AI-generated stock visual for the Sports details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO04",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA02",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override2",
+        "prompt": "High-end editorial stock photograph of an empty blue swimming pool lane with bubbling pool jets and sparkling water splashes, white foam and frozen droplets, blue lane rope floats, sun reflections on turquoise water, no swimmer, no person, no head, no hands, no body, no face, completely empty pool water, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279691,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3183A1",
+          "#54A2BC",
+          "#18506F",
+          "#8BADBF",
+          "#BCCED6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-03-02-master-1080p.mp4",
+            "sha256": "0a36f2fdf10c884dba59a6e4c08ce2b38d68c719d91ed13fe8d93a09163308db",
+            "bytes": 4998843
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-03-02-poster-1280.jpg",
+            "sha256": "7f8a9189698d6d2e876528e8dcff6b3aa32c6be748f8e4754c9b4defa920736f",
+            "bytes": 369348
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“泳池水花” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Swimming pool splash\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-03-sports-details/#V19-03-02"
+      }
+    },
+    {
+      "id": "V19-03-03",
+      "slug": "v19-03-03-bicycle-wheel-spinning",
+      "parentPack": "VL-V19-03",
+      "parentPackSlug": "vl-v19-03-sports-details",
+      "domainId": "V19",
+      "subfamilyId": "V19-03",
+      "titleZh": "自行车轮转动",
+      "titleEn": "Bicycle wheel spinning",
+      "altZh": "自行车轮转动：运动细节与器材主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Bicycle wheel spinning: AI-generated stock visual for the Sports details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of bicycle wheel spinning, dynamic sports equipment close-up, clean background, sharp motion feel, no people, no brand logos, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279731,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1C2121",
+          "#5B6258",
+          "#B3AA94",
+          "#E3D2B4",
+          "#F8E6C9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-03-03-master-1080p.mp4",
+            "sha256": "3ba2c5f75db81915b5b0b0b2ea9c5ca22b395e56547ad18a72e293fc491f3f7b",
+            "bytes": 2455838
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-03-03-poster-1280.jpg",
+            "sha256": "b5beae66872d0a76f49064e4ca992a3cb779b0884380987141f980c5aae65a66",
+            "bytes": 196449
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“自行车轮转动” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Bicycle wheel spinning\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-03-sports-details/#V19-03-03"
+      }
+    },
+    {
+      "id": "V19-03-04",
+      "slug": "v19-03-04-snowboard-carving-snow",
+      "parentPack": "VL-V19-03",
+      "parentPackSlug": "vl-v19-03-sports-details",
+      "domainId": "V19",
+      "subfamilyId": "V19-03",
+      "titleZh": "滑雪板划过雪面",
+      "titleEn": "Snowboard carving snow",
+      "altZh": "滑雪板划过雪面：运动细节与器材主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snowboard carving snow: AI-generated stock visual for the Sports details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snowboard carving snow, dynamic sports equipment close-up, clean background, sharp motion feel, no people, no brand logos, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279771,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1D201A",
+          "#C7C6C3",
+          "#8C999F",
+          "#E6DACE",
+          "#F6EEE1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-03-04-master-1080p.mp4",
+            "sha256": "b0ae7d8d73e911d490af3bba79bdc5ba8c1609b8b2b904a4fb1910fc4ca788d8",
+            "bytes": 2157645
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-03-04-poster-1280.jpg",
+            "sha256": "6f1b4c42cac7fb8d470f0522a10a04741bcc76490a9bddbd7526563eb59ba104",
+            "bytes": 169736
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“滑雪板划过雪面” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snowboard carving snow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-03-sports-details/#V19-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-03-sports-details/#V19-03-04"
+      }
+    }
+  ]
+}

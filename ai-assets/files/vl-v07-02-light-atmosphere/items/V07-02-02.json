@@ -1,0 +1,129 @@
+{
+  "id": "V07-02-02",
+  "slug": "v07-02-02-backlit-grass-blades",
+  "parentPack": "VL-V07-02",
+  "parentPackSlug": "vl-v07-02-light-atmosphere",
+  "domainId": "V07",
+  "subfamilyId": "V07-02",
+  "titleZh": "草叶逆光",
+  "titleEn": "Backlit grass blades",
+  "altZh": "草叶逆光：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Backlit grass blades: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of backlit grass blades, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269146,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#887635",
+      "#C8AD70",
+      "#262917",
+      "#635729",
+      "#464620"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-02-02-master-1080p.mp4",
+        "sha256": "cf594793c4ddff4fb4004963497b3529855ff6f6aa481a6c78b54b70bdd684a3",
+        "bytes": 3635657
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-02-02-poster-1280.jpg",
+        "sha256": "0b220ce3a6da10b7c08d33e7a67ca1d10e27db6044fd8d95a80aed7fba98a7e3",
+        "bytes": 214886
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“草叶逆光” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Backlit grass blades\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02"
+  }
+}

@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V17-01",
+  "packSlug": "vl-v17-01-light-effects",
+  "titleZh": "光效与氛围层 · 抽象背景、特效与转场",
+  "titleEn": "Light effects — Abstract, FX & transitions",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V17-01-01",
+      "slug": "v17-01-01-warm-golden-light-leak",
+      "parentPack": "VL-V17-01",
+      "parentPackSlug": "vl-v17-01-light-effects",
+      "domainId": "V17",
+      "subfamilyId": "V17-01",
+      "titleZh": "暖金漏光",
+      "titleEn": "Warm golden light leak",
+      "altZh": "暖金漏光：光效与氛围层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Warm golden light leak: AI-generated stock visual for the Light effects theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of warm golden light leak, abstract cinematic light effect, smooth gradients, clean dark background, no text, suitable for overlay, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277505,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#090D0C",
+          "#261E14",
+          "#5A4022",
+          "#A57840",
+          "#E3C182"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-01-01-master-1080p.mp4",
+            "sha256": "40b885759fe3fe9e69c06e6495d03a82c42aaf5d8be9409d36bcbab0136d6c59",
+            "bytes": 1302432
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-01-01-poster-1280.jpg",
+            "sha256": "b7a9892805f93fbaf15c23b80b4fcebaaec4fdb2abfc9a7d3e28b734c5bcc158",
+            "bytes": 46339
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-01-01-vertical-1080x1920.mp4",
+            "sha256": "82b4dd45adf5461961fe2cc41fbac49ee35269350dbd45d02eff50567e9afb20",
+            "bytes": 1238336
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 3
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“暖金漏光” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Warm golden light leak\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-01-light-effects/#V17-01-01"
+      }
+    },
+    {
+      "id": "V17-01-02",
+      "slug": "v17-01-02-cool-blue-lens-glow",
+      "parentPack": "VL-V17-01",
+      "parentPackSlug": "vl-v17-01-light-effects",
+      "domainId": "V17",
+      "subfamilyId": "V17-01",
+      "titleZh": "冷蓝光晕",
+      "titleEn": "Cool blue lens glow",
+      "altZh": "冷蓝光晕：光效与氛围层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Cool blue lens glow: AI-generated stock visual for the Light effects theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of cool blue lens glow, abstract cinematic light effect, smooth gradients, clean dark background, no text, suitable for overlay, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277545,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#07101F",
+          "#122846",
+          "#1E436D",
+          "#2D6294",
+          "#5B9DC7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-01-02-master-1080p.mp4",
+            "sha256": "7c7a98f6c1de1acea48214359f132ff2c67a5d1e2b9f3243326ed64f0489c2f7",
+            "bytes": 1368483
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-01-02-poster-1280.jpg",
+            "sha256": "ac31ec3e47e3a365d59d468f45ab5e35df9f4f5599c72e46e85851833aeb4e57",
+            "bytes": 56724
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-01-02-vertical-1080x1920.mp4",
+            "sha256": "9e25f8f3dfef2e667f417f61069a5eaca98dd5bc44ff1d5e7612400ba1c82976",
+            "bytes": 1541865
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 3
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冷蓝光晕” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Cool blue lens glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-01-light-effects/#V17-01-02"
+      }
+    },
+    {
+      "id": "V17-01-03",
+      "slug": "v17-01-03-lens-flare-bokeh",
+      "parentPack": "VL-V17-01",
+      "parentPackSlug": "vl-v17-01-light-effects",
+      "domainId": "V17",
+      "subfamilyId": "V17-01",
+      "titleZh": "镜头光斑 bokeh",
+      "titleEn": "Lens flare bokeh",
+      "altZh": "镜头光斑 bokeh：光效与氛围层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Lens flare bokeh: AI-generated stock visual for the Light effects theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of lens flare bokeh, abstract cinematic light effect, smooth gradients, clean dark background, no text, suitable for overlay, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277585,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3B4547",
+          "#0D1317",
+          "#768082",
+          "#272E31",
+          "#1A2429"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-01-03-master-1080p.mp4",
+            "sha256": "9e1470bc0cf842696de6c5378df1e03db5aa5207ecbf47e09dd376d617b5a4dc",
+            "bytes": 1400027
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-01-03-poster-1280.jpg",
+            "sha256": "ebd1753aaccce9d7b0f214a6c4b0645b365b3c06f04f96a99b594070600f4cff",
+            "bytes": 49713
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 3
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“镜头光斑 bokeh” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Lens flare bokeh\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-01-light-effects/#V17-01-03"
+      }
+    },
+    {
+      "id": "V17-01-04",
+      "slug": "v17-01-04-floating-light-particles",
+      "parentPack": "VL-V17-01",
+      "parentPackSlug": "vl-v17-01-light-effects",
+      "domainId": "V17",
+      "subfamilyId": "V17-01",
+      "titleZh": "光斑粒子",
+      "titleEn": "Floating light particles",
+      "altZh": "光斑粒子：光效与氛围层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Floating light particles: AI-generated stock visual for the Light effects theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of floating light particles, abstract cinematic light effect, smooth gradients, clean dark background, no text, suitable for overlay, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277625,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#2A353D",
+          "#566468",
+          "#0A1017",
+          "#1B242B",
+          "#121C24"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-01-04-master-1080p.mp4",
+            "sha256": "953d45866134eee6a4b96e9390fb4361d0ef476d23e9398d96fa8a978a974b45",
+            "bytes": 2005005
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-01-04-poster-1280.jpg",
+            "sha256": "3526b55fe5a567797b749fa86fdffc4ce694522f5b950815aaa64f3632be5740",
+            "bytes": 143827
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-01-04-vertical-1080x1920.mp4",
+            "sha256": "95502b13cbd30ed0eee86a345d6d3c2a984ff98310bd8fa486dce935e876af73",
+            "bytes": 1857631
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“光斑粒子” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Floating light particles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-01-light-effects/#V17-01-04"
+      }
+    },
+    {
+      "id": "V17-01-05",
+      "slug": "v17-01-05-abstract-volumetric-light",
+      "parentPack": "VL-V17-01",
+      "parentPackSlug": "vl-v17-01-light-effects",
+      "domainId": "V17",
+      "subfamilyId": "V17-01",
+      "titleZh": "体积光抽象",
+      "titleEn": "Abstract volumetric light",
+      "altZh": "体积光抽象：光效与氛围层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Abstract volumetric light: AI-generated stock visual for the Light effects theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of abstract volumetric light, abstract cinematic light effect, smooth gradients, clean dark background, no text, suitable for overlay, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277665,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#1D2027",
+          "#0F131A",
+          "#34363C",
+          "#5A595C",
+          "#9D9C96"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-01-05-master-1080p.mp4",
+            "sha256": "cfe75dadbbf2e241058153d06f0de4fa892c2b81c7e17240e45cfd2ba7dd0f40",
+            "bytes": 1312451
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-01-05-poster-1280.jpg",
+            "sha256": "5d413bbeaa85ea1e0268d9bb85710e39fefd0910beb069b8a85bea2d097d9f62",
+            "bytes": 71972
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-01-05-vertical-1080x1920.mp4",
+            "sha256": "ea1fc23caad806f9fcc0becdd677ac233abc17eb2cbe6abf2db4f989fea8d262",
+            "bytes": 1534928
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 3
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“体积光抽象” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Abstract volumetric light\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-01-light-effects/#V17-01-05"
+      }
+    }
+  ]
+}

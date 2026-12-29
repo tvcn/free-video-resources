@@ -1,0 +1,135 @@
+{
+  "id": "V09-06-01",
+  "slug": "v09-06-01-wooden-cabin-in-a-forest",
+  "parentPack": "VL-V09-06",
+  "parentPackSlug": "vl-v09-06-architecture-nature",
+  "domainId": "V09",
+  "subfamilyId": "V09-06",
+  "titleZh": "林中木屋",
+  "titleEn": "Wooden cabin in a forest",
+  "altZh": "林中木屋：建筑与自然主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Wooden cabin in a forest: AI-generated stock visual for the Architecture & nature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11",
+      "MO07",
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA05",
+      "PA11"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF03"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of wooden cabin in a forest, architecture integrated with landscape, calm natural light, clean composition, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 271659,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#635735",
+      "#1D160B",
+      "#A4906C",
+      "#40341C",
+      "#282C18"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V09-06-01-master-1080p.mp4",
+        "sha256": "1b64c273f76e5e872822aeca37603a49d420adbab73c9fc89c298a8d3f332d52",
+        "bytes": 5219266
+      },
+      {
+        "role": "poster",
+        "name": "posters/V09-06-01-poster-1280.jpg",
+        "sha256": "3b89b7970cb360632670620b73da061409d220807e36b82608a9ad0a8c79cbc2",
+        "bytes": 336814
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“林中木屋” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-06-architecture-nature/#V09-06-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Wooden cabin in a forest\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-06-architecture-nature/#V09-06-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-06-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-06-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v09-06-architecture-nature/#V09-06-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-06-architecture-nature/#V09-06-01"
+  }
+}

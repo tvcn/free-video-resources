@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-06",
+  "packSlug": "vl-v05-06-reptiles-amphibians",
+  "titleZh": "爬行与两栖 · 动物与野生生态",
+  "titleEn": "Reptiles & amphibians — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-06-01",
+      "slug": "v05-06-01-chameleon",
+      "parentPack": "VL-V05-06",
+      "parentPackSlug": "vl-v05-06-reptiles-amphibians",
+      "domainId": "V05",
+      "subfamilyId": "V05-06",
+      "titleZh": "变色龙",
+      "titleEn": "Chameleon",
+      "altZh": "变色龙：爬行与两栖主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Chameleon: AI-generated stock visual for the Reptiles & amphibians theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of chameleon, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267293,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4D4B31",
+          "#353321",
+          "#666241",
+          "#82784D",
+          "#B2A172"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-06-01-master-1080p.mp4",
+            "sha256": "57abeba75f4c2e4d9f5c8704ddfb9456145169357f563723c3c70ba97be15ef2",
+            "bytes": 2427013
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-06-01-poster-1280.jpg",
+            "sha256": "05465a3bc158bdc7674ceabe6be11766ea47aa1dc3d56f84a1957a339870c37b",
+            "bytes": 215779
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“变色龙” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Chameleon\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-06-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-06-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-01"
+      }
+    },
+    {
+      "id": "V05-06-02",
+      "slug": "v05-06-02-lizard",
+      "parentPack": "VL-V05-06",
+      "parentPackSlug": "vl-v05-06-reptiles-amphibians",
+      "domainId": "V05",
+      "subfamilyId": "V05-06",
+      "titleZh": "蜥蜴",
+      "titleEn": "Lizard",
+      "altZh": "蜥蜴：爬行与两栖主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Lizard: AI-generated stock visual for the Reptiles & amphibians theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of lizard, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267333,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4E402A",
+          "#64583A",
+          "#2D2417",
+          "#7C714A",
+          "#B5A67E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-06-02-master-1080p.mp4",
+            "sha256": "ba17c5bf46f309a97a46fcbe2e5f9b2aa9a324b231f757d5985f60cbff6377d0",
+            "bytes": 2601052
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-06-02-poster-1280.jpg",
+            "sha256": "7d7728799c8cff5a9da5b21ca72aa9f2190d5a32e803a79e4ca6f69af2525190",
+            "bytes": 206753
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蜥蜴” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Lizard\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-06-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-06-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-02"
+      }
+    },
+    {
+      "id": "V05-06-03",
+      "slug": "v05-06-03-snake",
+      "parentPack": "VL-V05-06",
+      "parentPackSlug": "vl-v05-06-reptiles-amphibians",
+      "domainId": "V05",
+      "subfamilyId": "V05-06",
+      "titleZh": "蛇",
+      "titleEn": "Snake",
+      "altZh": "蛇：爬行与两栖主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snake: AI-generated stock visual for the Reptiles & amphibians theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snake, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267373,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4D4333",
+          "#675C47",
+          "#241E15",
+          "#837456",
+          "#BCA37C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-06-03-master-1080p.mp4",
+            "sha256": "81ddbe9edc0998571d579457434feaff2a8307a54c93cca9090a1fda64aad827",
+            "bytes": 1864180
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-06-03-poster-1280.jpg",
+            "sha256": "0f60d7fecfbe6bed1e8d0612c0e5a085890f0437d96bc3844da20f2180156f38",
+            "bytes": 183829
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蛇” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snake\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-06-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-06-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-03"
+      }
+    },
+    {
+      "id": "V05-06-04",
+      "slug": "v05-06-04-frog",
+      "parentPack": "VL-V05-06",
+      "parentPackSlug": "vl-v05-06-reptiles-amphibians",
+      "domainId": "V05",
+      "subfamilyId": "V05-06",
+      "titleZh": "青蛙",
+      "titleEn": "Frog",
+      "altZh": "青蛙：爬行与两栖主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Frog: AI-generated stock visual for the Reptiles & amphibians theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of frog, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267413,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#605132",
+          "#372915",
+          "#796E46",
+          "#8E8557",
+          "#B0A37A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-06-04-master-1080p.mp4",
+            "sha256": "54f7330f693dd9d130688dfacd5b8464f7f54b6b87fb488ac46326f99b468d4f",
+            "bytes": 2494867
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-06-04-poster-1280.jpg",
+            "sha256": "8f75fd0cc154ef0d523dfa043bb15ae9a553e76ddf53e816dbf515d8bbf1fdfb",
+            "bytes": 183141
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“青蛙” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Frog\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-06-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-06-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-04"
+      }
+    },
+    {
+      "id": "V05-06-05",
+      "slug": "v05-06-05-crocodile",
+      "parentPack": "VL-V05-06",
+      "parentPackSlug": "vl-v05-06-reptiles-amphibians",
+      "domainId": "V05",
+      "subfamilyId": "V05-06",
+      "titleZh": "鳄鱼",
+      "titleEn": "Crocodile",
+      "altZh": "鳄鱼：爬行与两栖主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Crocodile: AI-generated stock visual for the Reptiles & amphibians theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of crocodile, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267453,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#544A31",
+          "#665E40",
+          "#362D1D",
+          "#7F7650",
+          "#B1A37D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-06-05-master-1080p.mp4",
+            "sha256": "06c8ff6fd23d6f12533fadd44068ce352fad2fb3b61ceafcc2e72a32427cd3f5",
+            "bytes": 3615977
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-06-05-poster-1280.jpg",
+            "sha256": "a6a03e2074671ea211cefe33fe859648c3c45d0df272ee42898ef71da3193147",
+            "bytes": 226537
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鳄鱼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Crocodile\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-06-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-06-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-06-reptiles-amphibians/#V05-06-05"
+      }
+    }
+  ]
+}

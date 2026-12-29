@@ -1,0 +1,131 @@
+{
+  "id": "V05-03-04",
+  "slug": "v05-03-04-polar-bear",
+  "parentPack": "VL-V05-03",
+  "parentPackSlug": "vl-v05-03-primates-bears",
+  "domainId": "V05",
+  "subfamilyId": "V05-03",
+  "titleZh": "北极熊",
+  "titleEn": "Polar bear",
+  "altZh": "北极熊：灵长类与熊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Polar bear: AI-generated stock visual for the Primates & bears theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO02"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11",
+      "RS10"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM01"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of polar bear, wildlife documentary photography, natural behavior, realistic anatomy, natural forest or arctic habitat, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 266525,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#483F26",
+      "#2D281A",
+      "#BEB39D",
+      "#766A4D",
+      "#E1D9C8"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V05-03-04-master-1080p.mp4",
+        "sha256": "21ead582017ded35b1f30f787cd99881b10543f184198882cfae2a189cdef074",
+        "bytes": 2513750
+      },
+      {
+        "role": "poster",
+        "name": "posters/V05-03-04-poster-1280.jpg",
+        "sha256": "8853d4893d0e04f5624e3bdcadf9cf6817b2e9cfaf8413481ef81a2643d17aa3",
+        "bytes": 161908
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“北极熊” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Polar bear\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-03-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-03-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v05-03-primates-bears/#V05-03-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-03-primates-bears/#V05-03-04"
+  }
+}

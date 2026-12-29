@@ -1,0 +1,140 @@
+{
+  "id": "V08-02-06",
+  "slug": "v08-02-06-night-market-lantern-glow",
+  "parentPack": "VL-V08-02",
+  "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+  "domainId": "V08",
+  "subfamilyId": "V08-02",
+  "titleZh": "夜市灯光",
+  "titleEn": "Night market lantern glow",
+  "altZh": "夜市灯光：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Night market lantern glow: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12",
+      "MO08",
+      "MO01",
+      "MO03",
+      "MO04"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07",
+      "PA10"
+    ],
+    "time": [
+      "T07",
+      "T10",
+      "T11"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05",
+      "L07",
+      "L10",
+      "L08"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of night market lantern glow, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 270120,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#45372A",
+      "#0C1416",
+      "#8B6D51",
+      "#1D1D19",
+      "#2D251C"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V08-02-06-master-1080p.mp4",
+        "sha256": "3ae4a38178f6f3b2a6297b8a1a3a108eb69d35cc71614010df87b9cc67abc1c0",
+        "bytes": 3448602
+      },
+      {
+        "role": "poster",
+        "name": "posters/V08-02-06-poster-1280.jpg",
+        "sha256": "5c3f6eb09c292778352fb5e967185bb98a1e3ea0195dc35eed17fb1262b9e67f",
+        "bytes": 264761
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“夜市灯光” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Night market lantern glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-06/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-06/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06"
+  }
+}

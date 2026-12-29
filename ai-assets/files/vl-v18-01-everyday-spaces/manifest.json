@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V18-01",
+  "packSlug": "vl-v18-01-everyday-spaces",
+  "titleZh": "生活空间空镜 · 人文生活、节庆与文化意象",
+  "titleEn": "Everyday spaces — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V18-01-01",
+      "slug": "v18-01-01-empty-morning-cafe",
+      "parentPack": "VL-V18-01",
+      "parentPackSlug": "vl-v18-01-everyday-spaces",
+      "domainId": "V18",
+      "subfamilyId": "V18-01",
+      "titleZh": "清晨咖啡馆空镜",
+      "titleEn": "Empty morning cafe",
+      "altZh": "清晨咖啡馆空镜：生活空间空镜主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty morning cafe: AI-generated stock visual for the Everyday spaces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO07"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08",
+          "PA01"
+        ],
+        "time": [
+          "T04",
+          "T07",
+          "T02",
+          "T03"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09",
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty morning cafe, warm editorial interior still life, morning light, no people, no readable signs or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278393,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DEC39B",
+          "#1F1307",
+          "#A07445",
+          "#492D15",
+          "#6C421E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-01-01-master-1080p.mp4",
+            "sha256": "b0aa02fa6167f556619c959968809095c2c6955014b916c86d12e231023114f8",
+            "bytes": 2718625
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-01-01-poster-1280.jpg",
+            "sha256": "b235e18e05ffebe107d00d8decb63f8308ca9db93c057baf26495996464b0e21",
+            "bytes": 197809
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“清晨咖啡馆空镜” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty morning cafe\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-01-everyday-spaces/#V18-01-01"
+      }
+    },
+    {
+      "id": "V18-01-02",
+      "slug": "v18-01-02-corner-of-a-bookstore",
+      "parentPack": "VL-V18-01",
+      "parentPackSlug": "vl-v18-01-everyday-spaces",
+      "domainId": "V18",
+      "subfamilyId": "V18-01",
+      "titleZh": "书店一角",
+      "titleEn": "Corner of a bookstore",
+      "altZh": "书店一角：生活空间空镜主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Corner of a bookstore: AI-generated stock visual for the Everyday spaces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of corner of a bookstore, warm editorial interior still life, morning light, no people, no readable signs or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278433,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DAC7AB",
+          "#110F08",
+          "#96724E",
+          "#673817",
+          "#3A2715"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-01-02-master-1080p.mp4",
+            "sha256": "71761646d1ce27f65959d40dfd084715d00819949efaf539c365da6de83738ec",
+            "bytes": 2403865
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-01-02-poster-1280.jpg",
+            "sha256": "0686bf33a3a26a4196c6a42bb50e31eca70a737a1c0a454ea3e57358d5d2ad9a",
+            "bytes": 262036
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“书店一角” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Corner of a bookstore\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-01-everyday-spaces/#V18-01-02"
+      }
+    },
+    {
+      "id": "V18-01-03",
+      "slug": "v18-01-03-bakery-window",
+      "parentPack": "VL-V18-01",
+      "parentPackSlug": "vl-v18-01-everyday-spaces",
+      "domainId": "V18",
+      "subfamilyId": "V18-01",
+      "titleZh": "面包店橱窗",
+      "titleEn": "Bakery window",
+      "altZh": "面包店橱窗：生活空间空镜主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Bakery window: AI-generated stock visual for the Everyday spaces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of bakery window, warm editorial interior still life, morning light, no people, no readable signs or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278473,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#A07850",
+          "#D1B792",
+          "#221105",
+          "#50270D",
+          "#6E4121"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-01-03-master-1080p.mp4",
+            "sha256": "774cd224367a53c85f473c46c2a151ebb5d2f235cdccb6273edf5b177b371bae",
+            "bytes": 2114598
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-01-03-poster-1280.jpg",
+            "sha256": "92c249e4eabde836fbc6f368922be0ce23f38f6192e8efc91f2c0305cc7daba1",
+            "bytes": 168957
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“面包店橱窗” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Bakery window\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-01-everyday-spaces/#V18-01-03"
+      }
+    },
+    {
+      "id": "V18-01-04",
+      "slug": "v18-01-04-guesthouse-courtyard",
+      "parentPack": "VL-V18-01",
+      "parentPackSlug": "vl-v18-01-everyday-spaces",
+      "domainId": "V18",
+      "subfamilyId": "V18-01",
+      "titleZh": "民宿庭院",
+      "titleEn": "Guesthouse courtyard",
+      "altZh": "民宿庭院：生活空间空镜主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Guesthouse courtyard: AI-generated stock visual for the Everyday spaces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of guesthouse courtyard, warm editorial interior still life, morning light, no people, no readable signs or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278513,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#54391E",
+          "#251508",
+          "#836943",
+          "#BA9864",
+          "#E7CA9A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-01-04-master-1080p.mp4",
+            "sha256": "cda0c5909374f6d6b9d3c442bc3688961dfccab45cc9f01d6027305877d76147",
+            "bytes": 3909360
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-01-04-poster-1280.jpg",
+            "sha256": "d202cb68f631e3e5ded5923dbe36c95af1a6bef2b9eef5243db0ae0126bfddba",
+            "bytes": 247344
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“民宿庭院” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Guesthouse courtyard\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-01-everyday-spaces/#V18-01-04"
+      }
+    },
+    {
+      "id": "V18-01-05",
+      "slug": "v18-01-05-balcony-plants-and-laundry",
+      "parentPack": "VL-V18-01",
+      "parentPackSlug": "vl-v18-01-everyday-spaces",
+      "domainId": "V18",
+      "subfamilyId": "V18-01",
+      "titleZh": "阳台植物与晾晒",
+      "titleEn": "Balcony plants and laundry",
+      "altZh": "阳台植物与晾晒：生活空间空镜主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Balcony plants and laundry: AI-generated stock visual for the Everyday spaces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of balcony plants and laundry, warm editorial interior still life, morning light, no people, no readable signs or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278553,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#84673B",
+          "#D2B992",
+          "#231609",
+          "#3B3014",
+          "#5A3E1F"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-01-05-master-1080p.mp4",
+            "sha256": "8fa92c27e75c0883197999d48725a9c9c7d4983b84bb377f1b1f6f4192dee80c",
+            "bytes": 2456637
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-01-05-poster-1280.jpg",
+            "sha256": "093d154bbcb5286a450cdf7ed0843b36aa6a79b136f38d825393154a15369fa4",
+            "bytes": 307354
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“阳台植物与晾晒” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Balcony plants and laundry\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-01-everyday-spaces/#V18-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-01-everyday-spaces/#V18-01-05"
+      }
+    }
+  ]
+}

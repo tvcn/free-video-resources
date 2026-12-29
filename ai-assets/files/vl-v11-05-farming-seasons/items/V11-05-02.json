@@ -1,0 +1,133 @@
+{
+  "id": "V11-05-02",
+  "slug": "v11-05-02-autumn-harvest-fields",
+  "parentPack": "VL-V11-05",
+  "parentPackSlug": "vl-v11-05-farming-seasons",
+  "domainId": "V11",
+  "subfamilyId": "V11-05",
+  "titleZh": "秋收田野",
+  "titleEn": "Autumn harvest fields",
+  "altZh": "秋收田野：农时与天气主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Autumn harvest fields: AI-generated stock visual for the Farming seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO03",
+      "MO10",
+      "MO05"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08",
+      "PA01"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE02",
+      "SE03"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M09",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of autumn harvest fields, seasonal farmland atmosphere, natural colors, wide landscape or field detail, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 273364,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#996322",
+      "#674416",
+      "#2B220D",
+      "#ECE8D7",
+      "#C8B08C"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V11-05-02-master-1080p.mp4",
+        "sha256": "8ae200160ff7576c22a80ed9b5f150d8853e17f2fc75ab38424f4c1dd19ac7b4",
+        "bytes": 4626097
+      },
+      {
+        "role": "poster",
+        "name": "posters/V11-05-02-poster-1280.jpg",
+        "sha256": "872cf47c0bd56524e6533f2ab6f947dc1605b4934eea81c82e719a9c38d675a7",
+        "bytes": 381579
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“秋收田野” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-05-farming-seasons/#V11-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Autumn harvest fields\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-05-farming-seasons/#V11-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-05-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-05-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v11-05-farming-seasons/#V11-05-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-05-farming-seasons/#V11-05-02"
+  }
+}

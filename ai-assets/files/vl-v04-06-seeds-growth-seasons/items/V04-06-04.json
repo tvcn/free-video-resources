@@ -1,0 +1,141 @@
+{
+  "id": "V04-06-04",
+  "slug": "v04-06-04-fallen-petals-on-flowing-water",
+  "parentPack": "VL-V04-06",
+  "parentPackSlug": "vl-v04-06-seeds-growth-seasons",
+  "domainId": "V04",
+  "subfamilyId": "V04-06",
+  "titleZh": "落花流水",
+  "titleEn": "Fallen petals on flowing water",
+  "altZh": "落花流水：种子、生长与季相主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Fallen petals on flowing water: AI-generated stock visual for the Seeds, growth & seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO04"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA02",
+      "PA09"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of fallen petals on flowing water, macro botanical detail, delicate natural forms, soft luminous light, clean background, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 265711,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#9A9992",
+      "#C5C6BA",
+      "#4F4033",
+      "#616860",
+      "#897669"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-06-04-master-1080p.mp4",
+        "sha256": "77f751a6feb1f59b3ba05704f254e2ed426f6976f0e38c86d9ee2db556effcfb",
+        "bytes": 1770662
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-06-04-poster-1280.jpg",
+        "sha256": "4c80bc562a702c6288453b6358960cebdd6452be82fd586e802ceebb90476e21",
+        "bytes": 146304
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-06-04-vertical-1080x1920.mp4",
+        "sha256": "195554e2f48ac144663af46948b556447e3fcc7b3c8c1f1d3229e7597f8fecc2",
+        "bytes": 1492810
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“落花流水” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Fallen petals on flowing water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-06-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-06-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04"
+  }
+}

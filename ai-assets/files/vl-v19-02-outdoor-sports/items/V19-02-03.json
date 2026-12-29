@@ -1,0 +1,136 @@
+{
+  "id": "V19-02-03",
+  "slug": "v19-02-03-ski-slope",
+  "parentPack": "VL-V19-02",
+  "parentPackSlug": "vl-v19-02-outdoor-sports",
+  "domainId": "V19",
+  "subfamilyId": "V19-02",
+  "titleZh": "滑雪道",
+  "titleEn": "Ski slope",
+  "altZh": "滑雪道：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Ski slope: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO05",
+      "MO06",
+      "MO01",
+      "MO09"
+    ],
+    "palettes": [
+      "PA04",
+      "PA03",
+      "PA11"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01",
+      "W09",
+      "W14"
+    ],
+    "season": [
+      "SE05",
+      "SE04"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M06",
+      "M09",
+      "M10",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of ski slope, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 279546,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#493D2E",
+      "#BDBFBF",
+      "#9299A1",
+      "#D4D5D1",
+      "#EAE8E2"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V19-02-03-master-1080p.mp4",
+        "sha256": "07bf0a13aed10b742ea667888ba24b1a374ffa2d9f4f408bd9b8aa7693973590",
+        "bytes": 4502148
+      },
+      {
+        "role": "poster",
+        "name": "posters/V19-02-03-poster-1280.jpg",
+        "sha256": "4a683b02ef7c75313b5c9825ca4b64e1d9ad4609d35a462457a92ddfbe1d2bac",
+        "bytes": 266995
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“滑雪道” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Ski slope\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03"
+  }
+}

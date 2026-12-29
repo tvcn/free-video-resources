@@ -1,0 +1,137 @@
+{
+  "id": "V03-03-05",
+  "slug": "v03-03-05-tiered-cascade-waterfall",
+  "parentPack": "VL-V03-03",
+  "parentPackSlug": "vl-v03-03-waterfalls-streams",
+  "domainId": "V03",
+  "subfamilyId": "V03-03",
+  "titleZh": "叠瀑",
+  "titleEn": "Tiered cascade waterfall",
+  "altZh": "叠瀑：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Tiered cascade waterfall: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of tiered cascade waterfall, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264012,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#212114",
+      "#424A3E",
+      "#5B6E6E",
+      "#81949D",
+      "#B4C6D3"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-03-05-master-1080p.mp4",
+        "sha256": "1f4d99f74c8106589e5ff10a41e25848e5d9043cf513812b79aa431fd8de2846",
+        "bytes": 3662239
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-03-05-poster-1280.jpg",
+        "sha256": "5c76e84bbf273c198b77542c04e94463790ae3b68e24c28d452b02c6f1007bce",
+        "bytes": 279228
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V03-03-05-vertical-1080x1920.mp4",
+        "sha256": "b906ac40090e1727e38d5b5dba21399cded75d71fe29d798f4bcb9bd7ba22d43",
+        "bytes": 2907432
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“叠瀑” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Tiered cascade waterfall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05"
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V16-02",
+  "packSlug": "vl-v16-02-engineered-materials",
+  "titleZh": "人造材质与工业纹理 · 器物、材质与纹理",
+  "titleEn": "Engineered materials — Objects, materials & textures",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V16-02-01",
+      "slug": "v16-02-01-brushed-metal",
+      "parentPack": "VL-V16-02",
+      "parentPackSlug": "vl-v16-02-engineered-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-02",
+      "titleZh": "拉丝金属",
+      "titleEn": "Brushed metal",
+      "altZh": "拉丝金属：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Brushed metal: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of brushed metal, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276802,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#6A6A64",
+          "#9D9D97",
+          "#3A3B37",
+          "#DDDEDA",
+          "#CACBC7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-02-01-master-1080p.mp4",
+            "sha256": "886d78f6809b905b0809d4f9aaeb48e7a9415cd37fabb9f390de7129d3d3ffc6",
+            "bytes": 1553183
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-02-01-poster-1280.jpg",
+            "sha256": "2e32a58fb09f94f168e55a411f7da003f3d86d866c056dff55954647ae776e6a",
+            "bytes": 102344
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V16-02-01-vertical-1080x1920.mp4",
+            "sha256": "e43d6c6f869ff12969a48a32ef12d4829ed50c47eb6fa07bd8edf34ee646cc3e",
+            "bytes": 1850803
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“拉丝金属” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Brushed metal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-01"
+      }
+    },
+    {
+      "id": "V16-02-02",
+      "slug": "v16-02-02-frosted-glass",
+      "parentPack": "VL-V16-02",
+      "parentPackSlug": "vl-v16-02-engineered-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-02",
+      "titleZh": "磨砂玻璃",
+      "titleEn": "Frosted glass",
+      "altZh": "磨砂玻璃：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Frosted glass: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11",
+          "MO09"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of frosted glass, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276842,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DBE1E5",
+          "#63717C",
+          "#AEBAC2",
+          "#94A2AD",
+          "#7D8D99"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-02-02-master-1080p.mp4",
+            "sha256": "040966641ca2bf2ae0ca42c8a1e73bd0d5e1b1bbc00bc9cf5acbaf455d360f07",
+            "bytes": 1807946
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-02-02-poster-1280.jpg",
+            "sha256": "89f87cdf3f0ae13d357c6a1a6fec9c43aedbe57ffdef51b4c1dd5fcd88d1f47a",
+            "bytes": 94339
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“磨砂玻璃” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Frosted glass\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-02"
+      }
+    },
+    {
+      "id": "V16-02-03",
+      "slug": "v16-02-03-fair-faced-concrete",
+      "parentPack": "VL-V16-02",
+      "parentPackSlug": "vl-v16-02-engineered-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-02",
+      "titleZh": "清水混凝土",
+      "titleEn": "Fair-faced concrete",
+      "altZh": "清水混凝土：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fair-faced concrete: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fair-faced concrete, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276882,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#70756E",
+          "#50554D",
+          "#9D9C92",
+          "#DEDBD0",
+          "#CECAC0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-02-03-master-1080p.mp4",
+            "sha256": "a6ad29ea675a8ab7cee3794b9e3c5b0338127ea294c24ca2518941684ac48b63",
+            "bytes": 2485928
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-02-03-poster-1280.jpg",
+            "sha256": "9d288ab4c5a44663a59a18a36e6c9c7f32d4956586d594287accbc6a414f16c7",
+            "bytes": 97442
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V16-02-03-vertical-1080x1920.mp4",
+            "sha256": "6343ec989e809b973f4c959383cf641318a017ae2d4005e26576beeb71af1141",
+            "bytes": 1930570
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 3
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“清水混凝土” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fair-faced concrete\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-03"
+      }
+    },
+    {
+      "id": "V16-02-04",
+      "slug": "v16-02-04-fabric-folds",
+      "parentPack": "VL-V16-02",
+      "parentPackSlug": "vl-v16-02-engineered-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-02",
+      "titleZh": "织物褶皱",
+      "titleEn": "Fabric folds",
+      "altZh": "织物褶皱：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fabric folds: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fabric folds, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276922,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#CDCEC9",
+          "#474137",
+          "#635E55",
+          "#87857D",
+          "#514B41"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-02-04-master-1080p.mp4",
+            "sha256": "b67de8f1b69e2de7ab01f109b18f79df23104400045ffd7b16ce9b51ecd52caf",
+            "bytes": 2172506
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-02-04-poster-1280.jpg",
+            "sha256": "6f86c3313b49024064027ca1b76d49e8f8413e4f2c2581dadaf3f1f61b860756",
+            "bytes": 152209
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V16-02-04-vertical-1080x1920.mp4",
+            "sha256": "f7d694b3eff2c03c0d44ff07d91a96537b6fc2ad2cc79695e01e015aa98a64b2",
+            "bytes": 1945635
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“织物褶皱” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fabric folds\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-04"
+      }
+    },
+    {
+      "id": "V16-02-05",
+      "slug": "v16-02-05-ceramic-glaze",
+      "parentPack": "VL-V16-02",
+      "parentPackSlug": "vl-v16-02-engineered-materials",
+      "domainId": "V16",
+      "subfamilyId": "V16-02",
+      "titleZh": "陶瓷釉面",
+      "titleEn": "Ceramic glaze",
+      "altZh": "陶瓷釉面：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ceramic glaze: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA08"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF03",
+          "UF05",
+          "UF06"
+        ],
+        "useCases": [
+          "M03",
+          "M04",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ceramic glaze, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276962,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#919A96",
+          "#C3CCCA",
+          "#272D28",
+          "#404844",
+          "#656F69"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V16-02-05-master-1080p.mp4",
+            "sha256": "e39a7898818ec658d3ec4ec1c3d37cb8cabd8556dde145124c8342e826d6de30",
+            "bytes": 2112477
+          },
+          {
+            "role": "poster",
+            "name": "posters/V16-02-05-poster-1280.jpg",
+            "sha256": "e1a587a84b53862d1f734e4b483fe57a53cd9e1b881bf8c871f1a12469d44959",
+            "bytes": 106817
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“陶瓷釉面” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ceramic glaze\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-05"
+      }
+    }
+  ]
+}

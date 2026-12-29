@@ -1,0 +1,139 @@
+{
+  "id": "V01-01-05",
+  "slug": "v01-01-05-blue-hour-twilight-sky",
+  "parentPack": "VL-V01-01",
+  "parentPackSlug": "vl-v01-01-dawn-dusk",
+  "domainId": "V01",
+  "subfamilyId": "V01-01",
+  "titleZh": "蓝调时刻天空",
+  "titleEn": "Blue hour twilight sky",
+  "altZh": "蓝调时刻天空：昼夜与晨昏主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Blue hour twilight sky: AI-generated stock visual for the Dawn & dusk theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA10"
+    ],
+    "time": [
+      "T02",
+      "T08",
+      "T09"
+    ],
+    "weather": [
+      "W02"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05",
+      "L06"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial stock photograph of deep blue hour twilight sky, pure cobalt and indigo gradient with a few faint stars near the top, dark silhouetted horizon, calm serene mood, no orange sunset, no warm glow, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261163,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#032357",
+      "#0E4885",
+      "#020E29",
+      "#417BB0",
+      "#B4A89A"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-01-05-master-1080p.mp4",
+        "sha256": "f43b067589ad42e30445851214d3aa49f12ae164df5fa936ef7e12ce917fca01",
+        "bytes": 1507594
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-01-05-poster-1280.jpg",
+        "sha256": "8d2cb9586ac914848ac3100c386298cc592ba2a90bab0d2d5dbe8bde5e1815a7",
+        "bytes": 65766
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-01-05-vertical-1080x1920.mp4",
+        "sha256": "a71176d154ec985d0d1324c040aba940656558ad7b42a668dbb038a9edcf866e",
+        "bytes": 1659924
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 3
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“蓝调时刻天空” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-01-dawn-dusk/#V01-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Blue hour twilight sky\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-01-dawn-dusk/#V01-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-01-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-01-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-01-dawn-dusk/#V01-01-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-01-dawn-dusk/#V01-01-05"
+  }
+}

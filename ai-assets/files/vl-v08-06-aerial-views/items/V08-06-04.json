@@ -1,0 +1,132 @@
+{
+  "id": "V08-06-04",
+  "slug": "v08-06-04-miniature-tilt-shift-city-imagery",
+  "parentPack": "VL-V08-06",
+  "parentPackSlug": "vl-v08-06-aerial-views",
+  "domainId": "V08",
+  "subfamilyId": "V08-06",
+  "titleZh": "城市微缩移轴意象",
+  "titleEn": "Miniature tilt-shift city imagery",
+  "altZh": "城市微缩移轴意象：航拍与特殊视角主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Miniature tilt-shift city imagery: AI-generated stock visual for the Aerial views theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07",
+      "PA12"
+    ],
+    "time": [
+      "T07",
+      "T10"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of miniature tilt-shift city imagery, aerial drone photography, clean geometric patterns, soft atmospheric haze, no text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 270743,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#BBB5AA",
+      "#747470",
+      "#1C252A",
+      "#4C4F4F",
+      "#353F43"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V08-06-04-master-1080p.mp4",
+        "sha256": "76a52390d8b2a36ce483ed23c56df0373ef68f181425f7e59e1dd5cb781196a2",
+        "bytes": 2612964
+      },
+      {
+        "role": "poster",
+        "name": "posters/V08-06-04-poster-1280.jpg",
+        "sha256": "66242c94f00651c8b64da63f80466713245597d122976981732c4f74f109c609",
+        "bytes": 196159
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“城市微缩移轴意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Miniature tilt-shift city imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-06-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-06-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/#V08-06-04"
+  }
+}

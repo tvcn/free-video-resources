@@ -1,0 +1,142 @@
+{
+  "id": "V01-06-02",
+  "slug": "v01-06-02-clearing-light-after-rain",
+  "parentPack": "VL-V01-06",
+  "parentPackSlug": "vl-v01-06-weather-transition",
+  "domainId": "V01",
+  "subfamilyId": "V01-06",
+  "titleZh": "雨后初晴放光",
+  "titleEn": "Clearing light after rain",
+  "altZh": "雨后初晴放光：天气转场主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Clearing light after rain: AI-generated stock visual for the Weather transitions theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO08",
+      "MO09"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T02",
+      "T08"
+    ],
+    "weather": [
+      "W02",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of clearing light after rain, changing weather mood, layered clouds and clearing light, cinematic wide shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 262301,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#6B6151",
+      "#A18864",
+      "#3A3931",
+      "#C9AC7F",
+      "#E9D6B4"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-06-02-master-1080p.mp4",
+        "sha256": "2a0451afd885d7387e8bdaa4ee18043db4c0a8d22cd8bfe1534e0ef367120fdf",
+        "bytes": 1591698
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-06-02-poster-1280.jpg",
+        "sha256": "6ded50a7121e80c893e76238e707438f07ef77adb3f4dc0559321be4953a8ea1",
+        "bytes": 91656
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-06-02-vertical-1080x1920.mp4",
+        "sha256": "9f9c23810c9b2593ac05e37528eec27f6a4abafecad5a1fb06a9d1807c71c79a",
+        "bytes": 1681171
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 3
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雨后初晴放光” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-06-weather-transition/#V01-06-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Clearing light after rain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-06-weather-transition/#V01-06-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-06-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-06-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-06-weather-transition/#V01-06-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-06-weather-transition/#V01-06-02"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "V07-05-02",
+  "slug": "v07-05-02-moving-light-and-shadow-on-a-wall",
+  "parentPack": "VL-V07-05",
+  "parentPackSlug": "vl-v07-05-time-lapse",
+  "domainId": "V07",
+  "subfamilyId": "V07-05",
+  "titleZh": "光影在墙面移动",
+  "titleEn": "Moving light and shadow on a wall",
+  "altZh": "光影在墙面移动：时间流逝主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Moving light and shadow on a wall: AI-generated stock visual for the Time-lapse theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial stock photograph of soft tree branch shadows slowly moving across a warm sunlit plaster wall, window light and leaf shadow patterns, minimal quiet interior detail, no person, no human silhouette, no human shadow, no figure, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269627,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#DCC8A9",
+      "#2F230E",
+      "#5B4F35",
+      "#93805E",
+      "#4A3C23"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-05-02-master-1080p.mp4",
+        "sha256": "9cfeb886a406ece230a81c3411a46dbccf58081e4cfcbfa851e1ef2466a36807",
+        "bytes": 2883450
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-05-02-poster-1280.jpg",
+        "sha256": "f66541359311ad3cb6dfc36748dbc93a558f3691ca1d4980bc8726d5e081d5de",
+        "bytes": 156885
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“光影在墙面移动” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Moving light and shadow on a wall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-05-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-05-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-05-time-lapse/#V07-05-02"
+  }
+}

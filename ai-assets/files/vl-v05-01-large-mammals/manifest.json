@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-01",
+  "packSlug": "vl-v05-01-large-mammals",
+  "titleZh": "大型陆生哺乳 · 动物与野生生态",
+  "titleEn": "Large land mammals — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-01-01",
+      "slug": "v05-01-01-herd-of-elephants",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "大象群",
+      "titleEn": "Herd of elephants",
+      "altZh": "大象群：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Herd of elephants: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of herd of elephants, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265739,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#715C3F",
+          "#B38E62",
+          "#14140E",
+          "#473D2F",
+          "#302E25"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-01-master-1080p.mp4",
+            "sha256": "6876d00225e4ca6c263fe2dd978521ef7eb280ecca796b000d7214d0f84e29ab",
+            "bytes": 3081646
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-01-poster-1280.jpg",
+            "sha256": "8b84fa6cbb19e9493d3e32c74c860213bfba5335c37cd7d056a7a355563ecd05",
+            "bytes": 205041
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“大象群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Herd of elephants\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-01"
+      }
+    },
+    {
+      "id": "V05-01-02",
+      "slug": "v05-01-02-hippopotamus",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "河马",
+      "titleEn": "Hippopotamus",
+      "altZh": "河马：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Hippopotamus: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of hippopotamus, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265779,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#271C15",
+          "#423531",
+          "#7A6846",
+          "#A08352",
+          "#BB9761"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-02-master-1080p.mp4",
+            "sha256": "fc65058e48ea1c4f66a7e38c0a5cafdfe43641b5fa7e2e4612c0f4b9dd735f3c",
+            "bytes": 2338431
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-02-poster-1280.jpg",
+            "sha256": "35403981a5133eb4af0214aecb90069a4c2747525ba15e7891681860075aec37",
+            "bytes": 181496
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“河马” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Hippopotamus\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-02"
+      }
+    },
+    {
+      "id": "V05-01-03",
+      "slug": "v05-01-03-lion",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "狮子",
+      "titleEn": "Lion",
+      "altZh": "狮子：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Lion: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of lion, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265819,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#846738",
+          "#B88D4C",
+          "#53442D",
+          "#3C2E1C",
+          "#6B4F2A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-03-master-1080p.mp4",
+            "sha256": "6133dfb6e2fe40196248c98159e88c40f55176b11bd250c5e44607b8618e8c69",
+            "bytes": 2521329
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-03-poster-1280.jpg",
+            "sha256": "9776f502f3963993cf542a114cb87dfd4fcc18acaf268b5c2ca0b44523ddf8c3",
+            "bytes": 180552
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“狮子” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Lion\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-03"
+      }
+    },
+    {
+      "id": "V05-01-04",
+      "slug": "v05-01-04-tiger",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "老虎",
+      "titleEn": "Tiger",
+      "altZh": "老虎：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tiger: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tiger, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265859,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#54442A",
+          "#6C5B39",
+          "#322617",
+          "#846F44",
+          "#BA9A69"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-04-master-1080p.mp4",
+            "sha256": "f8cc2fa7e5572ca23cf61f949f42b596b21ca5c33e9cf34bc366530cf558e927",
+            "bytes": 3857086
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-04-poster-1280.jpg",
+            "sha256": "2bf49b1433d989cf8b379accd2c48378a5f35d2ac313a6088a833f766de1648b",
+            "bytes": 205448
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“老虎” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tiger\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-04"
+      }
+    },
+    {
+      "id": "V05-01-05",
+      "slug": "v05-01-05-giraffe",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "长颈鹿",
+      "titleEn": "Giraffe",
+      "altZh": "长颈鹿：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Giraffe: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of giraffe, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265899,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5A462B",
+          "#796441",
+          "#352B1B",
+          "#967E52",
+          "#C3A87D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-05-master-1080p.mp4",
+            "sha256": "1e19236a457ca1dc5948194833a807d3433cba7f830a6d325f3ccb510027833d",
+            "bytes": 2071912
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-05-poster-1280.jpg",
+            "sha256": "bd6b8fb5cbec953d4b90fdd23c820dcbc8f42a70773dd9f610c49ad11a638c2f",
+            "bytes": 152457
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“长颈鹿” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Giraffe\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-05"
+      }
+    },
+    {
+      "id": "V05-01-06",
+      "slug": "v05-01-06-zebra",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "斑马",
+      "titleEn": "Zebra",
+      "altZh": "斑马：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Zebra: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of zebra, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265939,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5E4E35",
+          "#836B46",
+          "#201D18",
+          "#A08154",
+          "#C5A271"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-06-master-1080p.mp4",
+            "sha256": "ebe0260f6c20f61856e98aa09cde64126a18bc43241d0f08ad2e549f9eb0cc22",
+            "bytes": 1749995
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-06-poster-1280.jpg",
+            "sha256": "dddda72959223e8868e514317972fb0b03007045f10410fe43536de30e4e2c05",
+            "bytes": 208869
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“斑马” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Zebra\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-06"
+      }
+    },
+    {
+      "id": "V05-01-07",
+      "slug": "v05-01-07-antelope",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "羚羊",
+      "titleEn": "Antelope",
+      "altZh": "羚羊：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Antelope: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of antelope, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265979,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#614D33",
+          "#44311F",
+          "#7D6845",
+          "#A28356",
+          "#C7A069"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-07-master-1080p.mp4",
+            "sha256": "8700a40045401c35d9f03a1c200b70d5d043bcdbc96945e32c298a7aa3ee66bc",
+            "bytes": 2469755
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-07-poster-1280.jpg",
+            "sha256": "6cc69d29ec89036f89a245ee15e64ad2dcc83c28a957411e6e42cb2894efb4a7",
+            "bytes": 155576
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“羚羊” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Antelope\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-07"
+      }
+    },
+    {
+      "id": "V05-01-08",
+      "slug": "v05-01-08-giant-panda",
+      "parentPack": "VL-V05-01",
+      "parentPackSlug": "vl-v05-01-large-mammals",
+      "domainId": "V05",
+      "subfamilyId": "V05-01",
+      "titleZh": "大熊猫",
+      "titleEn": "Giant panda",
+      "altZh": "大熊猫：大型陆生哺乳主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Giant panda: AI-generated stock visual for the Large land mammals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of giant panda, wildlife documentary photography, natural habitat, realistic anatomy, soft telephoto background, golden natural light, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266019,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#10100B",
+          "#554D2D",
+          "#8A7B47",
+          "#BBA36C",
+          "#DACBAA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-01-08-master-1080p.mp4",
+            "sha256": "521eed3cf05ee016a116eef297f8ebb103b554a0d894382a722f6600bb5f1bd8",
+            "bytes": 2003427
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-01-08-poster-1280.jpg",
+            "sha256": "4c096a07f6b60021787e1110922d1997ff330a220348e6b81765d57738b971a9",
+            "bytes": 155560
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“大熊猫” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Giant panda\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-01-08/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-01-08/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-01-large-mammals/#V05-01-08",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-01-large-mammals/#V05-01-08"
+      }
+    }
+  ]
+}

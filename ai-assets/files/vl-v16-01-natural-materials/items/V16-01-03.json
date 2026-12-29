@@ -1,0 +1,141 @@
+{
+  "id": "V16-01-03",
+  "slug": "v16-01-03-sandstone-surface",
+  "parentPack": "VL-V16-01",
+  "parentPackSlug": "vl-v16-01-natural-materials",
+  "domainId": "V16",
+  "subfamilyId": "V16-01",
+  "titleZh": "砂岩岩石",
+  "titleEn": "Sandstone surface",
+  "altZh": "砂岩岩石：天然材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Sandstone surface: AI-generated stock visual for the Natural materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of sandstone surface, macro material photography, natural tactile texture, soft raking light, full-frame clean composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276697,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#78654D",
+      "#988063",
+      "#433A2D",
+      "#AD9474",
+      "#C1A888"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-01-03-master-1080p.mp4",
+        "sha256": "72b80840febd1fbc8ccc34e835d5a55693e7710b8ce1eb08b75a5b5b6667a8a1",
+        "bytes": 3012196
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-01-03-poster-1280.jpg",
+        "sha256": "2dba2c3500075a75373b42cb686b1757a6301633b1c3c7f363e3b982dd93a0bb",
+        "bytes": 276979
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V16-01-03-vertical-1080x1920.mp4",
+        "sha256": "fb4c1f2bc746f92436f743f3751510a6fb0ea5c9da5a0f365d128ffe71c5ca24",
+        "bytes": 2334190
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“砂岩岩石” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Sandstone surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-01-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-01-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-01-natural-materials/#V16-01-03"
+  }
+}

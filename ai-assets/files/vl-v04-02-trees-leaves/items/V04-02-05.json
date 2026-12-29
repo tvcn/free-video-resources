@@ -1,0 +1,139 @@
+{
+  "id": "V04-02-05",
+  "slug": "v04-02-05-tree-shadows-dancing-on-a-wall",
+  "parentPack": "VL-V04-02",
+  "parentPackSlug": "vl-v04-02-trees-leaves",
+  "domainId": "V04",
+  "subfamilyId": "V04-02",
+  "titleZh": "树影摇墙",
+  "titleEn": "Tree shadows dancing on a wall",
+  "altZh": "树影摇墙：单株与枝叶主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Tree shadows dancing on a wall: AI-generated stock visual for the Trees & leaves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of tree shadows dancing on a wall, elegant branch and leaf detail, natural light through foliage, clean composition, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264974,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#606B4E",
+      "#82896B",
+      "#283219",
+      "#EAE0D3",
+      "#B6B28F"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-02-05-master-1080p.mp4",
+        "sha256": "77f85a6ba8351d383c6645790ca7611e45b8e077d4410d09dd7bbff45bc16862",
+        "bytes": 3202286
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-02-05-poster-1280.jpg",
+        "sha256": "9babe721c6bb2c8bb5efba6ea2989e4bc50500d15baf136a2bf36eb4f9ed50e9",
+        "bytes": 215784
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-02-05-vertical-1080x1920.mp4",
+        "sha256": "d06b9b015c8b4200edebeec825a1f72a8b7d99c904b70414fa6db4c074631fd9",
+        "bytes": 2327010
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“树影摇墙” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Tree shadows dancing on a wall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-02-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-02-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-02-trees-leaves/#V04-02-05"
+  }
+}

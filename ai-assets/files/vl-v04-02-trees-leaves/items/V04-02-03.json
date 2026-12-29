@@ -1,0 +1,136 @@
+{
+  "id": "V04-02-03",
+  "slug": "v04-02-03-falling-autumn-leaves",
+  "parentPack": "VL-V04-02",
+  "parentPackSlug": "vl-v04-02-trees-leaves",
+  "domainId": "V04",
+  "subfamilyId": "V04-02",
+  "titleZh": "秋叶飘落",
+  "titleEn": "Falling autumn leaves",
+  "altZh": "秋叶飘落：单株与枝叶主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Falling autumn leaves: AI-generated stock visual for the Trees & leaves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO10",
+      "MO03"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA01",
+      "PA08"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01",
+      "SE03"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of falling autumn leaves, elegant branch and leaf detail, natural light through foliage, clean composition, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264894,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#524C2B",
+      "#293424",
+      "#756D3B",
+      "#9B9147",
+      "#C6B961"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-02-03-master-1080p.mp4",
+        "sha256": "834e83e77872f7e12724c89e98a9b51ee49838b713dca6e43fd65e2c296e63af",
+        "bytes": 3026977
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-02-03-poster-1280.jpg",
+        "sha256": "527a312d3b61913c92d3e40089d2121f741089559ab15cc0dab6e346930446db",
+        "bytes": 212775
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“秋叶飘落” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Falling autumn leaves\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-02-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-02-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-02-trees-leaves/#V04-02-03"
+  }
+}

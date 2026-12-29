@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V07-05",
+  "packSlug": "vl-v07-05-time-lapse",
+  "titleZh": "时间流逝 · 季节、光影与自然氛围",
+  "titleEn": "Time-lapse — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V07-05-01",
+      "slug": "v07-05-01-time-lapse-flowers-blooming-and-fading",
+      "parentPack": "VL-V07-05",
+      "parentPackSlug": "vl-v07-05-time-lapse",
+      "domainId": "V07",
+      "subfamilyId": "V07-05",
+      "titleZh": "花开花落延时",
+      "titleEn": "Time-lapse flowers blooming and fading",
+      "altZh": "花开花落延时：时间流逝主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Time-lapse flowers blooming and fading: AI-generated stock visual for the Time-lapse theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA02",
+          "PA09",
+          "PA05"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of time-lapse flowers blooming and fading, long-exposure or time-lapse quality, flowing light and motion feel, crisp detail, wide view, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269587,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#393B24",
+          "#765132",
+          "#957049",
+          "#B48A61",
+          "#D7B185"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-05-01-master-1080p.mp4",
+            "sha256": "eef48ead2c46c0abe7e4bea9efb7c70f872c7bb3a532dd9f1645d0c6ee3371a5",
+            "bytes": 2213781
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-05-01-poster-1280.jpg",
+            "sha256": "5804c2deda77c17a192b43a5be54f119cf42abae062eef4ce5dc45a6d69cd7d2",
+            "bytes": 193632
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“花开花落延时” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Time-lapse flowers blooming and fading\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-05-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-05-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-05-time-lapse/#V07-05-01"
+      }
+    },
+    {
+      "id": "V07-05-02",
+      "slug": "v07-05-02-moving-light-and-shadow-on-a-wall",
+      "parentPack": "VL-V07-05",
+      "parentPackSlug": "vl-v07-05-time-lapse",
+      "domainId": "V07",
+      "subfamilyId": "V07-05",
+      "titleZh": "光影在墙面移动",
+      "titleEn": "Moving light and shadow on a wall",
+      "altZh": "光影在墙面移动：时间流逝主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Moving light and shadow on a wall: AI-generated stock visual for the Time-lapse theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial stock photograph of soft tree branch shadows slowly moving across a warm sunlit plaster wall, window light and leaf shadow patterns, minimal quiet interior detail, no person, no human silhouette, no human shadow, no figure, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269627,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DCC8A9",
+          "#2F230E",
+          "#5B4F35",
+          "#93805E",
+          "#4A3C23"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-05-02-master-1080p.mp4",
+            "sha256": "9cfeb886a406ece230a81c3411a46dbccf58081e4cfcbfa851e1ef2466a36807",
+            "bytes": 2883450
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-05-02-poster-1280.jpg",
+            "sha256": "f66541359311ad3cb6dfc36748dbc93a558f3691ca1d4980bc8726d5e081d5de",
+            "bytes": 156885
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“光影在墙面移动” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Moving light and shadow on a wall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-05-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-05-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-05-time-lapse/#V07-05-02"
+      }
+    },
+    {
+      "id": "V07-05-03",
+      "slug": "v07-05-03-tide-washing-over-a-beach",
+      "parentPack": "VL-V07-05",
+      "parentPackSlug": "vl-v07-05-time-lapse",
+      "domainId": "V07",
+      "subfamilyId": "V07-05",
+      "titleZh": "潮水漫过沙滩",
+      "titleEn": "Tide washing over a beach",
+      "altZh": "潮水漫过沙滩：时间流逝主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tide washing over a beach: AI-generated stock visual for the Time-lapse theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO05",
+          "MO06",
+          "MO07"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE02"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tide washing over a beach, long-exposure or time-lapse quality, flowing light and motion feel, crisp detail, wide view, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269667,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#78756D",
+          "#544D44",
+          "#A49888",
+          "#C7B298",
+          "#E6CCA9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-05-03-master-1080p.mp4",
+            "sha256": "91e68b0a14cc9e6d5c5e97f2af4fe16c93ba0596b3daa49770cda9405909a22f",
+            "bytes": 2319561
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-05-03-poster-1280.jpg",
+            "sha256": "e17389229f91eba46f888712b0e6a51d02e94aac3f3b3a22fe10feaa45f0ec4f",
+            "bytes": 234566
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“潮水漫过沙滩” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tide washing over a beach\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-05-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-05-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-05-time-lapse/#V07-05-03"
+      }
+    },
+    {
+      "id": "V07-05-04",
+      "slug": "v07-05-04-snow-accumulating-time-lapse",
+      "parentPack": "VL-V07-05",
+      "parentPackSlug": "vl-v07-05-time-lapse",
+      "domainId": "V07",
+      "subfamilyId": "V07-05",
+      "titleZh": "雪落累积",
+      "titleEn": "Snow accumulating time-lapse",
+      "altZh": "雪落累积：时间流逝主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snow accumulating time-lapse: AI-generated stock visual for the Time-lapse theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA03",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snow accumulating time-lapse, long-exposure or time-lapse quality, flowing light and motion feel, crisp detail, wide view, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269707,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#778790",
+          "#4C4737",
+          "#A7A49F",
+          "#D4C2B0",
+          "#EFDEC7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-05-04-master-1080p.mp4",
+            "sha256": "fba5ec27e103138a7e8fd9ef7ad2a41f0e669f0e0d2eea1f9e6fdd80b6dbbe93",
+            "bytes": 1827658
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-05-04-poster-1280.jpg",
+            "sha256": "aab8195186322c290f6a7e15d2bd65a335b56ce15d969b80af9a7f0311ebcb52",
+            "bytes": 146601
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雪落累积” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snow accumulating time-lapse\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-05-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-05-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-05-time-lapse/#V07-05-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-05-time-lapse/#V07-05-04"
+      }
+    }
+  ]
+}

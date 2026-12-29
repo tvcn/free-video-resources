@@ -1,0 +1,1335 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-07",
+  "packSlug": "vl-v05-07-insects-arachnids",
+  "titleZh": "昆虫与蛛形 · 动物与野生生态",
+  "titleEn": "Insects & arachnids — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-07-01",
+      "slug": "v05-07-01-butterfly-in-flight",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "蝴蝶飞舞",
+      "titleEn": "Butterfly in flight",
+      "altZh": "蝴蝶飞舞：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Butterfly in flight: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of butterfly in flight, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267478,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4A5132",
+          "#313521",
+          "#636541",
+          "#857E4F",
+          "#B4A269"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-01-master-1080p.mp4",
+            "sha256": "3efac79d8d786e96c6f9864ef3a53dec281f002d9e2184a713eea09a53167d37",
+            "bytes": 2490638
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-01-poster-1280.jpg",
+            "sha256": "56321a8f26a36e2656e173cde33bab18e8ec5dc80c656f92659f3132218187ca",
+            "bytes": 139332
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蝴蝶飞舞” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Butterfly in flight\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-01"
+      }
+    },
+    {
+      "id": "V05-07-02",
+      "slug": "v05-07-02-dragonfly-hovering-over-water",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "蜻蜓点水与悬停",
+      "titleEn": "Dragonfly hovering over water",
+      "altZh": "蜻蜓点水与悬停：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dragonfly hovering over water: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dragonfly hovering over water, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267518,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#85784D",
+          "#AA9A6F",
+          "#3C3B27",
+          "#555438",
+          "#6B613E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-02-master-1080p.mp4",
+            "sha256": "958fbdedf9b39e688c2132880aaaaa3973f294b26edda5df6ce02f3ed07a48ee",
+            "bytes": 1583299
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-02-poster-1280.jpg",
+            "sha256": "a742fb6b3909b79b12146c1d6a6c85f2bd9ce7f486ceefdf6f5dc6241b7871a3",
+            "bytes": 128241
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蜻蜓点水与悬停” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dragonfly hovering over water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-02"
+      }
+    },
+    {
+      "id": "V05-07-03",
+      "slug": "v05-07-03-honeybee-collecting-nectar",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "蜜蜂采蜜",
+      "titleEn": "Honeybee collecting nectar",
+      "altZh": "蜜蜂采蜜：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Honeybee collecting nectar: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of honeybee collecting nectar, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267558,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#72623A",
+          "#8D7743",
+          "#402C1A",
+          "#B49257",
+          "#E0BD82"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-03-master-1080p.mp4",
+            "sha256": "242270c2aaa3b42d9e3371394fd8789c024037665877455c4253b09ad68da1d6",
+            "bytes": 2656737
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-03-poster-1280.jpg",
+            "sha256": "19e2f65e8b140ec6ee3aebdf80878b1be77113f4ea7f5469ea757ac0f6654ec6",
+            "bytes": 202722
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蜜蜂采蜜” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Honeybee collecting nectar\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-03"
+      }
+    },
+    {
+      "id": "V05-07-04",
+      "slug": "v05-07-04-ladybug",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "瓢虫",
+      "titleEn": "Ladybug",
+      "altZh": "瓢虫：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ladybug: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ladybug, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267598,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#70552A",
+          "#847742",
+          "#2E3020",
+          "#9F9155",
+          "#BCAE7C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-04-master-1080p.mp4",
+            "sha256": "fe0ba09f653778f848406de3327dbb3611158e22230834a1d10b9cc9a324ca69",
+            "bytes": 2356475
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-04-poster-1280.jpg",
+            "sha256": "9163b92768a0da4ff98d7623d15d3d5910d21e93c401c94976160fd39a5fbff9",
+            "bytes": 150537
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“瓢虫” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ladybug\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-04"
+      }
+    },
+    {
+      "id": "V05-07-05",
+      "slug": "v05-07-05-ant-trail",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "蚂蚁队列",
+      "titleEn": "Ant trail",
+      "altZh": "蚂蚁队列：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ant trail: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ant trail, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267638,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#775535",
+          "#94794E",
+          "#432E1D",
+          "#B29357",
+          "#D6B776"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-05-master-1080p.mp4",
+            "sha256": "abe963503e28a59d5cd453e4582e755bbdda7c5495d13f2206b35840aec1cc08",
+            "bytes": 2303900
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-05-poster-1280.jpg",
+            "sha256": "1237c3a383faea2b869e33d816c178a0d65e1d0de4d3da802bae803376c7dd31",
+            "bytes": 193073
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蚂蚁队列” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ant trail\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-05"
+      }
+    },
+    {
+      "id": "V05-07-06",
+      "slug": "v05-07-06-praying-mantis",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "螳螂",
+      "titleEn": "Praying mantis",
+      "altZh": "螳螂：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Praying mantis: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of praying mantis, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267678,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#716B47",
+          "#615034",
+          "#3F3F2E",
+          "#928255",
+          "#C1AA7C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-06-master-1080p.mp4",
+            "sha256": "2b8d9362a229f32b7a699130a4a3ae8898d48d07b28c090b5e7a60eb011b6823",
+            "bytes": 1757575
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-06-poster-1280.jpg",
+            "sha256": "c3b56bcb2d4d41392aaf9cde8fc60ad83ce307b803baff599f39f77cb3cd6abd",
+            "bytes": 139661
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“螳螂” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Praying mantis\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-06"
+      }
+    },
+    {
+      "id": "V05-07-07",
+      "slug": "v05-07-07-beetle",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "甲虫",
+      "titleEn": "Beetle",
+      "altZh": "甲虫：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Beetle: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of beetle, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267718,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#948758",
+          "#2F2017",
+          "#72664D",
+          "#AC9864",
+          "#CFB891"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-07-master-1080p.mp4",
+            "sha256": "1dc686b61dbb28656d89848a4200015faa3284dea02f781524911cd8660b4c22",
+            "bytes": 2946291
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-07-poster-1280.jpg",
+            "sha256": "c10994912152a7df17839536b994439343071da04f2cbf5828c0aeb5a82ec842",
+            "bytes": 189763
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“甲虫” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Beetle\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-07"
+      }
+    },
+    {
+      "id": "V05-07-08",
+      "slug": "v05-07-08-fireflies-at-night",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "萤火虫",
+      "titleEn": "Fireflies at night",
+      "altZh": "萤火虫：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fireflies at night: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02",
+          "L07",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end macro editorial stock photograph of a firefly beetle at dusk, soft glowing yellow-green abdomen emitting warm bioluminescent light, dark blurred forest background with bokeh, delicate wings and antennae, close-up detail, no bee, no wasp, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267758,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2E372B",
+          "#0C1316",
+          "#867D4E",
+          "#1D2520",
+          "#13201E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-08-master-1080p.mp4",
+            "sha256": "5fae731aa3ce459d845a3255c8ac2a54f1663c4dcf547dd6447de8a65520f386",
+            "bytes": 2076515
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-08-poster-1280.jpg",
+            "sha256": "86b58bdcf4c1b270fc6645370a29cb2d937a0b84669ae293bda3829c36212c9b",
+            "bytes": 166281
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“萤火虫” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fireflies at night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-08/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-08/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-08",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-08"
+      }
+    },
+    {
+      "id": "V05-07-09",
+      "slug": "v05-07-09-spider-web-with-dew-drops",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "蜘蛛结网与露珠蛛网",
+      "titleEn": "Spider web with dew drops",
+      "altZh": "蜘蛛结网与露珠蛛网：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Spider web with dew drops: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of spider web with dew drops, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267798,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#333B29",
+          "#666144",
+          "#504E35",
+          "#807453",
+          "#A7936D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-09-master-1080p.mp4",
+            "sha256": "409765a2650de686ec2ef2d293217da11666cf06d8c4116f7faae6e1de424298",
+            "bytes": 3576327
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-09-poster-1280.jpg",
+            "sha256": "82ea8983bd9a50f9cbfe84a1137b23a799c0a20a6a587bb7e5e957988116d588",
+            "bytes": 247691
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蜘蛛结网与露珠蛛网” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-09），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Spider web with dew drops\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-09), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-09/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-09/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-09",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-09"
+      }
+    },
+    {
+      "id": "V05-07-10",
+      "slug": "v05-07-10-caterpillar",
+      "parentPack": "VL-V05-07",
+      "parentPackSlug": "vl-v05-07-insects-arachnids",
+      "domainId": "V05",
+      "subfamilyId": "V05-07",
+      "titleZh": "毛毛虫",
+      "titleEn": "Caterpillar",
+      "altZh": "毛毛虫：昆虫与蛛形主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Caterpillar: AI-generated stock visual for the Insects & arachnids theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of caterpillar, macro insect photography, sharp anatomical detail, natural bokeh background, soft daylight, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267838,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5D5539",
+          "#2B251A",
+          "#878155",
+          "#AD9F69",
+          "#D1BD82"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-07-10-master-1080p.mp4",
+            "sha256": "6eb08fa615597b83b786a8d56e36675afdbd3b84d004d7d13e604a46ad2a55f4",
+            "bytes": 3635294
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-07-10-poster-1280.jpg",
+            "sha256": "d722eb6609db630f94df9ef4b596f80a39c15c329cb9f4e4e624a861157c5e59",
+            "bytes": 210080
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“毛毛虫” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-10），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Caterpillar\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-10), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-07-10/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-07-10/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-07-insects-arachnids/#V05-07-10",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-07-insects-arachnids/#V05-07-10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "V02-03-03",
+  "slug": "v02-03-03-desert-sand-dunes",
+  "parentPack": "VL-V02-03",
+  "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+  "domainId": "V02",
+  "subfamilyId": "V02-03",
+  "titleZh": "荒漠沙丘",
+  "titleEn": "Desert sand dunes",
+  "altZh": "荒漠沙丘：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Desert sand dunes: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of desert sand dunes, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 262859,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#967B60",
+      "#64574B",
+      "#393530",
+      "#ECEBE2",
+      "#CBB9A0"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V02-03-03-master-1080p.mp4",
+        "sha256": "d6e344b174bbeaafbbc1804f8fd39fcca6f8b00f353ba88c0efbbe3f03bc9eb9",
+        "bytes": 4068807
+      },
+      {
+        "role": "poster",
+        "name": "posters/V02-03-03-poster-1280.jpg",
+        "sha256": "b3fe09503be22b67031152e5f574ecb5bcb34c8c2148c84c1794319cff6268f8",
+        "bytes": 325264
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“荒漠沙丘” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Desert sand dunes\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03"
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V14-04",
+  "packSlug": "vl-v14-04-space-exploration",
+  "titleZh": "太空探索意象 · 太空、星球与宇宙",
+  "titleEn": "Space exploration — Space, planets & cosmos",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V14-04-01",
+      "slug": "v14-04-01-space-station-in-orbit",
+      "parentPack": "VL-V14-04",
+      "parentPackSlug": "vl-v14-04-space-exploration",
+      "domainId": "V14",
+      "subfamilyId": "V14-04",
+      "titleZh": "空间站轨道",
+      "titleEn": "Space station in orbit",
+      "altZh": "空间站轨道：太空探索意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Space station in orbit: AI-generated stock visual for the Space exploration theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T11"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02",
+          "SH08"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of space station in orbit, conceptual space exploration imagery, realistic spacecraft without flags or logos, cinematic lighting, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275470,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#2A2F35",
+          "#04070C",
+          "#66676C",
+          "#070D12",
+          "#0F141A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-04-01-master-1080p.mp4",
+            "sha256": "f7ed68f87d6096dd7b9ae314cd0ac7d8d47276cd52eb7cd92f18663727b063ba",
+            "bytes": 4401639
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-04-01-poster-1280.jpg",
+            "sha256": "0b6fa9633640072edb98b3c0120ad5b26389b0bc5c8d3f34ea2b66b7a36a8a2d",
+            "bytes": 195021
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-04-01-vertical-1080x1920.mp4",
+            "sha256": "1a6c6bd381649d135882ac8f5ff36d4efa3a8f4bef6336d190fc371dfffa5745",
+            "bytes": 2532724
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空间站轨道” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Space station in orbit\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-04-space-exploration/#V14-04-01"
+      }
+    },
+    {
+      "id": "V14-04-02",
+      "slug": "v14-04-02-probe-flyby-of-a-planet",
+      "parentPack": "VL-V14-04",
+      "parentPackSlug": "vl-v14-04-space-exploration",
+      "domainId": "V14",
+      "subfamilyId": "V14-04",
+      "titleZh": "探测器飞掠行星",
+      "titleEn": "Probe flyby of a planet",
+      "altZh": "探测器飞掠行星：太空探索意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Probe flyby of a planet: AI-generated stock visual for the Space exploration theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06",
+          "PA12"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of probe flyby of a planet, conceptual space exploration imagery, realistic spacecraft without flags or logos, cinematic lighting, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275510,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#050709",
+          "#0F1416",
+          "#343739",
+          "#6F6C62",
+          "#B3A791"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-04-02-master-1080p.mp4",
+            "sha256": "90bb51f6e6f427811a08bf66de92759887d692a277d19d23307ed97a33b8bd80",
+            "bytes": 2026206
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-04-02-poster-1280.jpg",
+            "sha256": "62fd68f001d50998dd1e86b77547d42b8a2017d9da30335cb72d63d0823e0142",
+            "bytes": 130279
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-04-02-vertical-1080x1920.mp4",
+            "sha256": "12f966b4394f8c91a9a005a3e3e7692cf87cf99c70d4e6bec68cd284d95740aa",
+            "bytes": 2134662
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“探测器飞掠行星” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Probe flyby of a planet\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-04-space-exploration/#V14-04-02"
+      }
+    },
+    {
+      "id": "V14-04-03",
+      "slug": "v14-04-03-lunar-base-imagery",
+      "parentPack": "VL-V14-04",
+      "parentPackSlug": "vl-v14-04-space-exploration",
+      "domainId": "V14",
+      "subfamilyId": "V14-04",
+      "titleZh": "月面基地意象",
+      "titleEn": "Lunar base imagery",
+      "altZh": "月面基地意象：太空探索意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Lunar base imagery: AI-generated stock visual for the Space exploration theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of lunar base imagery, conceptual space exploration imagery, realistic spacecraft without flags or logos, cinematic lighting, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275550,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#818178",
+          "#03090D",
+          "#1D2325",
+          "#454641",
+          "#0D161B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-04-03-master-1080p.mp4",
+            "sha256": "220247a1d04837caf7b1242fbf822c153482d50243db400dcdce558d9bb1a841",
+            "bytes": 2638321
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-04-03-poster-1280.jpg",
+            "sha256": "93c4fd7a9b63999192e3c6c401afbea91b8406582ecce224a7d33c774c7cffb4",
+            "bytes": 224152
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“月面基地意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Lunar base imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-04-space-exploration/#V14-04-03"
+      }
+    },
+    {
+      "id": "V14-04-04",
+      "slug": "v14-04-04-asteroid-belt",
+      "parentPack": "VL-V14-04",
+      "parentPackSlug": "vl-v14-04-space-exploration",
+      "domainId": "V14",
+      "subfamilyId": "V14-04",
+      "titleZh": "小行星带",
+      "titleEn": "Asteroid belt",
+      "altZh": "小行星带：太空探索意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Asteroid belt: AI-generated stock visual for the Space exploration theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06",
+          "PA12"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of asteroid belt, conceptual space exploration imagery, realistic spacecraft without flags or logos, cinematic lighting, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275590,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#151D22",
+          "#0C1217",
+          "#262E34",
+          "#41484C",
+          "#85847E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-04-04-master-1080p.mp4",
+            "sha256": "53bc2df648247fadcbb48e2f1f81450a1d524f86a49620dc91a92b75d599c05d",
+            "bytes": 3496797
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-04-04-poster-1280.jpg",
+            "sha256": "3584ba15ce5f6f1416c743e21444d4968d46e9380082ce1d14dcf9d8b6dec252",
+            "bytes": 195851
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-04-04-vertical-1080x1920.mp4",
+            "sha256": "b58b0b39ad314a8a610993a674d6cbc059ae05ff37f8293b36b650841c7a9574",
+            "bytes": 2782427
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“小行星带” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Asteroid belt\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-04-space-exploration/#V14-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-04-space-exploration/#V14-04-04"
+      }
+    }
+  ]
+}

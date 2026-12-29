@@ -1,0 +1,140 @@
+{
+  "id": "V08-01-05",
+  "slug": "v08-01-05-illuminated-city-skyline-at-night",
+  "parentPack": "VL-V08-01",
+  "parentPackSlug": "vl-v08-01-skylines-panorama",
+  "domainId": "V08",
+  "subfamilyId": "V08-01",
+  "titleZh": "夜景城市灯光",
+  "titleEn": "Illuminated city skyline at night",
+  "altZh": "夜景城市灯光：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Illuminated city skyline at night: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12",
+      "MO08",
+      "MO01",
+      "MO03",
+      "MO04"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07",
+      "PA10"
+    ],
+    "time": [
+      "T07",
+      "T10",
+      "T11"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05",
+      "L07",
+      "L10",
+      "L08"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of illuminated city skyline at night, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269895,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#0D1C25",
+      "#2F3A3D",
+      "#212626",
+      "#404849",
+      "#6F6252"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V08-01-05-master-1080p.mp4",
+        "sha256": "1952a785a17faf613d22e507ef91d86a0d933f9c8d11e5ccff8ade0b2239922a",
+        "bytes": 2932329
+      },
+      {
+        "role": "poster",
+        "name": "posters/V08-01-05-poster-1280.jpg",
+        "sha256": "79baeb0b295f4fb35d3084f921c13ef4678ced4ae19e465914d7d0d210b688b4",
+        "bytes": 250798
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“夜景城市灯光” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Illuminated city skyline at night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05"
+  }
+}

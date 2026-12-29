@@ -1,0 +1,140 @@
+{
+  "id": "V14-02-01",
+  "slug": "v14-02-01-spiral-galaxy",
+  "parentPack": "VL-V14-02",
+  "parentPackSlug": "vl-v14-02-deep-space",
+  "domainId": "V14",
+  "subfamilyId": "V14-02",
+  "titleZh": "旋涡星系",
+  "titleEn": "Spiral galaxy",
+  "altZh": "旋涡星系：深空天体主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Spiral galaxy: AI-generated stock visual for the Deep space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO08",
+      "MO07",
+      "MO01"
+    ],
+    "palettes": [
+      "PA03",
+      "PA10",
+      "PA06",
+      "PA12"
+    ],
+    "time": [
+      "T11",
+      "T10"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L10",
+      "L07"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF01",
+      "UF03"
+    ],
+    "useCases": [
+      "M03",
+      "M05",
+      "M08",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of spiral galaxy, artistic deep-space visualization, rich star field, glowing nebula gas, no labels or text, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 275137,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#28303E",
+      "#070A0D",
+      "#796E73",
+      "#141B25",
+      "#0C1219"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V14-02-01-master-1080p.mp4",
+        "sha256": "e0cfcdb6ea77ae56209aad7ce086dc8b5036f093f25fd3f50d7ec3edddc6b249",
+        "bytes": 3822240
+      },
+      {
+        "role": "poster",
+        "name": "posters/V14-02-01-poster-1280.jpg",
+        "sha256": "b039fcfe663ced5cf693d6ddb17e9947a3f32091061a1bd35f035a96c36ee13a",
+        "bytes": 213068
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V14-02-01-vertical-1080x1920.mp4",
+        "sha256": "963671e20749a9e819347460870f122e47f1c38b8774263533d1a1bc60ee41ae",
+        "bytes": 2635237
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“旋涡星系” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Spiral galaxy\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-02-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-02-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-02-deep-space/#V14-02-01"
+  }
+}

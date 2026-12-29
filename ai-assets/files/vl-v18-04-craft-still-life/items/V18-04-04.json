@@ -1,0 +1,132 @@
+{
+  "id": "V18-04-04",
+  "slug": "v18-04-04-tea-set-and-tea-liquor",
+  "parentPack": "VL-V18-04",
+  "parentPackSlug": "vl-v18-04-craft-still-life",
+  "domainId": "V18",
+  "subfamilyId": "V18-04",
+  "titleZh": "茶具与茶汤",
+  "titleEn": "Tea set and tea liquor",
+  "altZh": "茶具与茶汤：手艺与日常静物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Tea set and tea liquor: AI-generated stock visual for the Craft still life theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO10",
+      "MO04"
+    ],
+    "palettes": [
+      "PA02",
+      "PA08"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M04",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of tea set and tea liquor, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 279068,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#765D44",
+      "#392414",
+      "#AC967A",
+      "#D0C5AA",
+      "#EEE3CF"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V18-04-04-master-1080p.mp4",
+        "sha256": "a8d6a050011fbd1e72fff308bb3c8bf83632bb046da181c9788f8e3dcfbc6c97",
+        "bytes": 1859206
+      },
+      {
+        "role": "poster",
+        "name": "posters/V18-04-04-poster-1280.jpg",
+        "sha256": "f950e4e005cd61b0b3a82f3ad1e6829dcc926ed5c61a2d80c356c664d032d6a0",
+        "bytes": 136416
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“茶具与茶汤” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Tea set and tea liquor\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-04-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-04-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-04-craft-still-life/#V18-04-04"
+  }
+}

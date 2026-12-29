@@ -1,0 +1,134 @@
+{
+  "id": "V09-02-04",
+  "slug": "v09-02-04-european-stone-arcade",
+  "parentPack": "VL-V09-02",
+  "parentPackSlug": "vl-v09-02-traditional-architecture",
+  "domainId": "V09",
+  "subfamilyId": "V09-02",
+  "titleZh": "欧式石砌拱廊",
+  "titleEn": "European stone arcade",
+  "altZh": "欧式石砌拱廊：传统与地域建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "European stone arcade: AI-generated stock visual for the Traditional & regional architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA11",
+      "PA12"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11",
+      "RS05"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF03"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of european stone arcade, timeless regional architecture, clean decorative detail, natural light, no readable plaques or signs, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 271076,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#745D41",
+      "#241A0D",
+      "#B49A78",
+      "#42311C",
+      "#5B3F1E"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V09-02-04-master-1080p.mp4",
+        "sha256": "5cf88dd83ac1de5826d9795e601d1d8f3058198c813115667e2c2cfff2d4f8bf",
+        "bytes": 2320510
+      },
+      {
+        "role": "poster",
+        "name": "posters/V09-02-04-poster-1280.jpg",
+        "sha256": "1ec7bbfd2ae8c4183228d9eefc05895187db27147c991668cb1bb8765668a8b5",
+        "bytes": 226838
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“欧式石砌拱廊” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"European stone arcade\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-02-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-02-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-02-traditional-architecture/#V09-02-04"
+  }
+}

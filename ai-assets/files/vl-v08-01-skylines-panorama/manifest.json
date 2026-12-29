@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V08-01",
+  "packSlug": "vl-v08-01-skylines-panorama",
+  "titleZh": "天际线与全景 · 城市与聚落",
+  "titleEn": "Skylines & panorama — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V08-01-01",
+      "slug": "v08-01-01-modern-cbd-skyline",
+      "parentPack": "VL-V08-01",
+      "parentPackSlug": "vl-v08-01-skylines-panorama",
+      "domainId": "V08",
+      "subfamilyId": "V08-01",
+      "titleZh": "现代 CBD 天际线",
+      "titleEn": "Modern CBD skyline",
+      "altZh": "现代 CBD 天际线：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Modern CBD skyline: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of modern CBD skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269735,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1F2E34",
+          "#C8D8DC",
+          "#5A5E5C",
+          "#D5DBD8",
+          "#C2C7C4"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-01-01-master-1080p.mp4",
+            "sha256": "0409f22e0ce8b3c3c4eac7f97eb671058051ab069699db359f92a2d7b89b8898",
+            "bytes": 4731793
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-01-01-poster-1280.jpg",
+            "sha256": "c87a2f89a87422bbceb665730c08b27a8e3c231bdcecd11402d583e1684d179d",
+            "bytes": 230569
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“现代 CBD 天际线” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Modern CBD skyline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01"
+      }
+    },
+    {
+      "id": "V08-01-02",
+      "slug": "v08-01-02-waterfront-city-skyline",
+      "parentPack": "VL-V08-01",
+      "parentPackSlug": "vl-v08-01-skylines-panorama",
+      "domainId": "V08",
+      "subfamilyId": "V08-01",
+      "titleZh": "滨水城市天际线",
+      "titleEn": "Waterfront city skyline",
+      "altZh": "滨水城市天际线：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Waterfront city skyline: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of waterfront city skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269775,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6D8084",
+          "#374144",
+          "#B9CAD0",
+          "#D7D8D1",
+          "#CCD3D1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-01-02-master-1080p.mp4",
+            "sha256": "817a2d20eef54384f257efb6739370acd2580963f06176d6c4188b83ab98c4cf",
+            "bytes": 2451339
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-01-02-poster-1280.jpg",
+            "sha256": "62eaac0d4b537831c1e7f4a3132028fdadc00978af5100c06615ca73b93cb664",
+            "bytes": 178313
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“滨水城市天际线” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Waterfront city skyline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-02"
+      }
+    },
+    {
+      "id": "V08-01-03",
+      "slug": "v08-01-03-historic-old-town-skyline",
+      "parentPack": "VL-V08-01",
+      "parentPackSlug": "vl-v08-01-skylines-panorama",
+      "domainId": "V08",
+      "subfamilyId": "V08-01",
+      "titleZh": "古城天际线",
+      "titleEn": "Historic old town skyline",
+      "altZh": "古城天际线：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Historic old town skyline: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of historic old town skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269815,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4E433A",
+          "#141A14",
+          "#C7CFD3",
+          "#DEDDD8",
+          "#A2A9AC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-01-03-master-1080p.mp4",
+            "sha256": "743a2d08849ea82547cce738849566c4f2f65145bc336c19c92167a8a93ef948",
+            "bytes": 2274254
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-01-03-poster-1280.jpg",
+            "sha256": "8297407aedaebe11aa6520e95275d2fd1527c477ae0d9e59fca77d44ae3fef3d",
+            "bytes": 199731
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古城天际线” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Historic old town skyline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-03"
+      }
+    },
+    {
+      "id": "V08-01-04",
+      "slug": "v08-01-04-mountain-city-skyline",
+      "parentPack": "VL-V08-01",
+      "parentPackSlug": "vl-v08-01-skylines-panorama",
+      "domainId": "V08",
+      "subfamilyId": "V08-01",
+      "titleZh": "山城天际线",
+      "titleEn": "Mountain city skyline",
+      "altZh": "山城天际线：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Mountain city skyline: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of mountain city skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269855,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#D4DEE0",
+          "#192322",
+          "#616663",
+          "#414541",
+          "#9BA7A9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-01-04-master-1080p.mp4",
+            "sha256": "bdcc2b093fa1ccec594f194dd3742b8b09cb609a447f8828dfc16280ccb0c4c1",
+            "bytes": 3072050
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-01-04-poster-1280.jpg",
+            "sha256": "c77446ad314a2d0aa3d7ec6a00f2affa1b5ecbc025b6d671f5922a679f099113",
+            "bytes": 184824
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“山城天际线” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Mountain city skyline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-04"
+      }
+    },
+    {
+      "id": "V08-01-05",
+      "slug": "v08-01-05-illuminated-city-skyline-at-night",
+      "parentPack": "VL-V08-01",
+      "parentPackSlug": "vl-v08-01-skylines-panorama",
+      "domainId": "V08",
+      "subfamilyId": "V08-01",
+      "titleZh": "夜景城市灯光",
+      "titleEn": "Illuminated city skyline at night",
+      "altZh": "夜景城市灯光：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Illuminated city skyline at night: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01",
+          "MO03",
+          "MO04"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA10"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L07",
+          "L10",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of illuminated city skyline at night, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269895,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0D1C25",
+          "#2F3A3D",
+          "#212626",
+          "#404849",
+          "#6F6252"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-01-05-master-1080p.mp4",
+            "sha256": "1952a785a17faf613d22e507ef91d86a0d933f9c8d11e5ccff8ade0b2239922a",
+            "bytes": 2932329
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-01-05-poster-1280.jpg",
+            "sha256": "79baeb0b295f4fb35d3084f921c13ef4678ced4ae19e465914d7d0d210b688b4",
+            "bytes": 250798
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“夜景城市灯光” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Illuminated city skyline at night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-05"
+      }
+    }
+  ]
+}

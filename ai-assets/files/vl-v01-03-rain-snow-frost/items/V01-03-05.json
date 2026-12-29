@@ -1,0 +1,144 @@
+{
+  "id": "V01-03-05",
+  "slug": "v01-03-05-gently-falling-snowflakes",
+  "parentPack": "VL-V01-03",
+  "parentPackSlug": "vl-v01-03-rain-snow-frost",
+  "domainId": "V01",
+  "subfamilyId": "V01-03",
+  "titleZh": "雪花飘落",
+  "titleEn": "Gently falling snowflakes",
+  "altZh": "雪花飘落：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Gently falling snowflakes: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO09",
+      "MO04",
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA11",
+      "PA02",
+      "PA09",
+      "PA05",
+      "PA12"
+    ],
+    "time": [
+      "T02",
+      "T08"
+    ],
+    "weather": [
+      "W02",
+      "W09",
+      "W14"
+    ],
+    "season": [
+      "SE05",
+      "SE04",
+      "SE01"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial stock photograph of gentle snowfall in cold winter air, many small soft snowflakes drifting down, blurred frosted forest background, shallow depth of field, cinematic bokeh, delicate seasonal atmosphere, no single large snowflake, no graphic icon, no illustration, ultra detailed, 8k, professional photography",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261681,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#47616F",
+      "#253940",
+      "#678292",
+      "#7F9BAC",
+      "#A5BBCB"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-03-05-master-1080p.mp4",
+        "sha256": "da6a34944c2c5df5b1bcf9453cff6513c0f9293712dc7bf515c724c8910b5f4b",
+        "bytes": 2289080
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-03-05-poster-1280.jpg",
+        "sha256": "f5fc8853604ee4d06a535a04b33bba96123df8f9c4b67feef52187e7660922ec",
+        "bytes": 123382
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雪花飘落” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Gently falling snowflakes\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05"
+  }
+}

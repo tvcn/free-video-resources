@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V19-01",
+  "packSlug": "vl-v19-01-courts-venues",
+  "titleZh": "球场与场馆 · 运动、场地与活力",
+  "titleEn": "Courts & venues — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V19-01-01",
+      "slug": "v19-01-01-empty-basketball-court",
+      "parentPack": "VL-V19-01",
+      "parentPackSlug": "vl-v19-01-courts-venues",
+      "domainId": "V19",
+      "subfamilyId": "V19-01",
+      "titleZh": "空篮球场",
+      "titleEn": "Empty basketball court",
+      "altZh": "空篮球场：球场与场馆主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty basketball court: AI-generated stock visual for the Courts & venues theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty basketball court, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279281,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3E4445",
+          "#242B2F",
+          "#605F5B",
+          "#998C78",
+          "#E3D1B5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-01-01-master-1080p.mp4",
+            "sha256": "b53c6798d1bf500276c070c617a79aef79bed42198646b9dff8c90c66b29e284",
+            "bytes": 3449996
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-01-01-poster-1280.jpg",
+            "sha256": "af356d8016e4063f2a75831fd082065a0de420ddf616d47f48c66cfda9a59131",
+            "bytes": 256186
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空篮球场” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty basketball court\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-01-courts-venues/#V19-01-01"
+      }
+    },
+    {
+      "id": "V19-01-02",
+      "slug": "v19-01-02-empty-football-pitch",
+      "parentPack": "VL-V19-01",
+      "parentPackSlug": "vl-v19-01-courts-venues",
+      "domainId": "V19",
+      "subfamilyId": "V19-01",
+      "titleZh": "空足球场草坪",
+      "titleEn": "Empty football pitch",
+      "altZh": "空足球场草坪：球场与场馆主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty football pitch: AI-generated stock visual for the Courts & venues theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty football pitch, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279321,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#394633",
+          "#576246",
+          "#1A2019",
+          "#EFEEE7",
+          "#93905B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-01-02-master-1080p.mp4",
+            "sha256": "44163fe8931b4a001f2da102c5a7b5e5aa7ec759e61950f50360ba2ff940477d",
+            "bytes": 2946964
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-01-02-poster-1280.jpg",
+            "sha256": "b41bfe0af153ccfc941ad1d097999d7e7066b04b6b3530bb6a836fd26fed1033",
+            "bytes": 262788
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空足球场草坪” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty football pitch\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-01-courts-venues/#V19-01-02"
+      }
+    },
+    {
+      "id": "V19-01-03",
+      "slug": "v19-01-03-empty-swimming-pool-lanes",
+      "parentPack": "VL-V19-01",
+      "parentPackSlug": "vl-v19-01-courts-venues",
+      "domainId": "V19",
+      "subfamilyId": "V19-01",
+      "titleZh": "空游泳馆泳道",
+      "titleEn": "Empty swimming pool lanes",
+      "altZh": "空游泳馆泳道：球场与场馆主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty swimming pool lanes: AI-generated stock visual for the Courts & venues theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty swimming pool lanes, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279361,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3D5256",
+          "#1D2728",
+          "#617877",
+          "#F6EDDD",
+          "#CBC4B4"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-01-03-master-1080p.mp4",
+            "sha256": "a2627a4337f4de11cd0d5af1d770f7cbd8de6629ec27733c3e8784e8d4422a2b",
+            "bytes": 3692354
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-01-03-poster-1280.jpg",
+            "sha256": "a006f86baccf2208355e58362889842d86edc14770b0788556b05896b360641e",
+            "bytes": 267828
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空游泳馆泳道” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty swimming pool lanes\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-01-courts-venues/#V19-01-03"
+      }
+    },
+    {
+      "id": "V19-01-04",
+      "slug": "v19-01-04-tennis-court",
+      "parentPack": "VL-V19-01",
+      "parentPackSlug": "vl-v19-01-courts-venues",
+      "domainId": "V19",
+      "subfamilyId": "V19-01",
+      "titleZh": "网球场",
+      "titleEn": "Tennis court",
+      "altZh": "网球场：球场与场馆主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tennis court: AI-generated stock visual for the Courts & venues theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tennis court, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279401,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#817B63",
+          "#565B48",
+          "#2E3527",
+          "#F8F6F1",
+          "#C7B290"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-01-04-master-1080p.mp4",
+            "sha256": "b6d7a5902fb13714da293469453565be442a29a2dc344847b3d9279e527d74f2",
+            "bytes": 2927254
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-01-04-poster-1280.jpg",
+            "sha256": "606a0654b0a88a2b14c934e9c2fca78e6accac954ba8b88d1fdf0c3bd3fd8744",
+            "bytes": 192180
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“网球场” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tennis court\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-01-courts-venues/#V19-01-04"
+      }
+    },
+    {
+      "id": "V19-01-05",
+      "slug": "v19-01-05-stadium-stands",
+      "parentPack": "VL-V19-01",
+      "parentPackSlug": "vl-v19-01-courts-venues",
+      "domainId": "V19",
+      "subfamilyId": "V19-01",
+      "titleZh": "体育馆看台",
+      "titleEn": "Stadium stands",
+      "altZh": "体育馆看台：球场与场馆主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Stadium stands: AI-generated stock visual for the Courts & venues theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of stadium stands, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279441,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#171B14",
+          "#353E3A",
+          "#6B6C5E",
+          "#AF997A",
+          "#E0D3C1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-01-05-master-1080p.mp4",
+            "sha256": "0100ea534efcc8a88568cc0b46ed1987444ba239d003b40cf211e2ba64072d01",
+            "bytes": 3344006
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-01-05-poster-1280.jpg",
+            "sha256": "75c1df8b8ed920276b32d2a4b95002247f74fbfe3b61ad19188f94726d44364c",
+            "bytes": 331977
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“体育馆看台” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Stadium stands\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-01-courts-venues/#V19-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-01-courts-venues/#V19-01-05"
+      }
+    }
+  ]
+}

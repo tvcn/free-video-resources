@@ -1,0 +1,133 @@
+{
+  "id": "V18-03-01",
+  "slug": "v18-03-01-eastern-tea-ceremony-table",
+  "parentPack": "VL-V18-03",
+  "parentPackSlug": "vl-v18-03-regional-cultures",
+  "domainId": "V18",
+  "subfamilyId": "V18-03",
+  "titleZh": "东方茶席",
+  "titleEn": "Eastern tea ceremony table",
+  "altZh": "东方茶席：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Eastern tea ceremony table: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO10",
+      "MO04"
+    ],
+    "palettes": [
+      "PA02",
+      "PA08"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11",
+      "RS01"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M04",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of eastern tea ceremony table, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 278763,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#775336",
+      "#CDAF8C",
+      "#1C0F07",
+      "#4E301A",
+      "#3B2110"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V18-03-01-master-1080p.mp4",
+        "sha256": "2f2c1db394c9e4267ccee0aab3a13caade4995b7603ee7870305a03649ba542d",
+        "bytes": 2419192
+      },
+      {
+        "role": "poster",
+        "name": "posters/V18-03-01-poster-1280.jpg",
+        "sha256": "788d5acfa52baa76eaca4d59e29681e72cf1dfeb1df5876469921938fed1d8ba",
+        "bytes": 197184
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“东方茶席” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Eastern tea ceremony table\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-01"
+  }
+}

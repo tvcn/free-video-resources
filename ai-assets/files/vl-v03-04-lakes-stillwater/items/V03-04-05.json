@@ -1,0 +1,138 @@
+{
+  "id": "V03-04-05",
+  "slug": "v03-04-05-ripples-on-a-lake-surface",
+  "parentPack": "VL-V03-04",
+  "parentPackSlug": "vl-v03-04-lakes-stillwater",
+  "domainId": "V03",
+  "subfamilyId": "V03-04",
+  "titleZh": "湖面涟漪",
+  "titleEn": "Ripples on a lake surface",
+  "altZh": "湖面涟漪：湖泊与静水主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Ripples on a lake surface: AI-generated stock visual for the Lakes & still water theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial stock photograph of concentric circular ripples spreading across a calm lake surface after a single raindrop, distinct curved water rings, reflected sky bending across the ripples, fine water texture, close-up detail, soft natural light, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264234,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#596D78",
+      "#2A424D",
+      "#869BA7",
+      "#ABBBC3",
+      "#CBD3D4"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-04-05-master-1080p.mp4",
+        "sha256": "1451a362906b8481e4c7aeee19768d8cc3e7977e4a9f365b183546af7b9f226e",
+        "bytes": 1847800
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-04-05-poster-1280.jpg",
+        "sha256": "19ea71ab00a8b67c099b4bda489a1271dd941cd5103744c04f0e406e6594fc23",
+        "bytes": 213093
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V03-04-05-vertical-1080x1920.mp4",
+        "sha256": "db9683a30c5078239fd291e0d1f68cc6278a6bed83ba0e4b5cc2ba3df79f4118",
+        "bytes": 1840436
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“湖面涟漪” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Ripples on a lake surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-04-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-04-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-05"
+  }
+}

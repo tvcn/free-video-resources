@@ -1,0 +1,131 @@
+{
+  "id": "V05-04-12",
+  "slug": "v05-04-12-migrating-geese",
+  "parentPack": "VL-V05-04",
+  "parentPackSlug": "vl-v05-04-birds",
+  "domainId": "V05",
+  "subfamilyId": "V05-04",
+  "titleZh": "大雁候鸟",
+  "titleEn": "Migrating geese",
+  "altZh": "大雁候鸟：鸟类主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Migrating geese: AI-generated stock visual for the Birds theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO02"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM01"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of migrating geese, wildlife bird photography, detailed feathers, natural habitat, clean background, realistic wings, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 266993,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#7C6644",
+      "#5E4E35",
+      "#322C22",
+      "#A4855B",
+      "#6E593B"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V05-04-12-master-1080p.mp4",
+        "sha256": "2640510098d95217ccd82ef5d13ce29aae6c8f1cb00d3c4a0f65f80fc448fa02",
+        "bytes": 1878290
+      },
+      {
+        "role": "poster",
+        "name": "posters/V05-04-12-poster-1280.jpg",
+        "sha256": "a7d3a20a84529aa4d1e4bd56b879ca09ad2e2f01e8d8f3d5a3ea899550d289de",
+        "bytes": 135151
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“大雁候鸟” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-12），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Migrating geese\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-12), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-04-12/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-04-12/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v05-04-birds/#V05-04-12",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-04-birds/#V05-04-12"
+  }
+}

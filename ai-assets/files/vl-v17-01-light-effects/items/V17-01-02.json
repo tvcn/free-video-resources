@@ -1,0 +1,136 @@
+{
+  "id": "V17-01-02",
+  "slug": "v17-01-02-cool-blue-lens-glow",
+  "parentPack": "VL-V17-01",
+  "parentPackSlug": "vl-v17-01-light-effects",
+  "domainId": "V17",
+  "subfamilyId": "V17-01",
+  "titleZh": "冷蓝光晕",
+  "titleEn": "Cool blue lens glow",
+  "altZh": "冷蓝光晕：光效与氛围层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Cool blue lens glow: AI-generated stock visual for the Light effects theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12"
+    ],
+    "palettes": [
+      "PA01",
+      "PA07",
+      "PA12"
+    ],
+    "time": [
+      "T10"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM08",
+      "CM02"
+    ],
+    "functions": [
+      "UF04",
+      "UF05",
+      "UF03"
+    ],
+    "useCases": [
+      "M05",
+      "M07",
+      "M08",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of cool blue lens glow, abstract cinematic light effect, smooth gradients, clean dark background, no text, suitable for overlay, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 277545,
+    "generatedAt": "2026-12-29",
+    "motion": "seamlessLoop"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "seamless",
+    "loopVerified": true,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#07101F",
+      "#122846",
+      "#1E436D",
+      "#2D6294",
+      "#5B9DC7"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V17-01-02-master-1080p.mp4",
+        "sha256": "7c7a98f6c1de1acea48214359f132ff2c67a5d1e2b9f3243326ed64f0489c2f7",
+        "bytes": 1368483
+      },
+      {
+        "role": "poster",
+        "name": "posters/V17-01-02-poster-1280.jpg",
+        "sha256": "ac31ec3e47e3a365d59d468f45ab5e35df9f4f5599c72e46e85851833aeb4e57",
+        "bytes": 56724
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V17-01-02-vertical-1080x1920.mp4",
+        "sha256": "9e25f8f3dfef2e667f417f61069a5eaca98dd5bc44ff1d5e7612400ba1c82976",
+        "bytes": 1541865
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 3
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“冷蓝光晕” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Cool blue lens glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-01-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-01-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v17-01-light-effects/#V17-01-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-01-light-effects/#V17-01-02"
+  }
+}

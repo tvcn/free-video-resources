@@ -1,0 +1,128 @@
+{
+  "id": "V06-05-02",
+  "slug": "v06-05-02-insect-compound-eye-imagery",
+  "parentPack": "VL-V06-05",
+  "parentPackSlug": "vl-v06-05-macro-ecology",
+  "domainId": "V06",
+  "subfamilyId": "V06-05",
+  "titleZh": "昆虫复眼意象",
+  "titleEn": "Insect compound eye imagery",
+  "altZh": "昆虫复眼意象：微距生态主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Insect compound eye imagery: AI-generated stock visual for the Macro ecology theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO08"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of insect compound eye imagery, extreme macro nature detail, delicate structures, soft natural light, clean bokeh, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 268813,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#5B6850",
+      "#505340",
+      "#282219",
+      "#7B7B6D",
+      "#BBB2A6"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V06-05-02-master-1080p.mp4",
+        "sha256": "e8c1444b521196f7c9e2fbac1f569e63399fe4978868dfdfd3c484a9b9e641c4",
+        "bytes": 2723160
+      },
+      {
+        "role": "poster",
+        "name": "posters/V06-05-02-poster-1280.jpg",
+        "sha256": "9d48104dd7a64eb3610926200aae819fd9d4086c48ffd1d9f46670dc7db0f3b9",
+        "bytes": 193546
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“昆虫复眼意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-05-macro-ecology/#V06-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Insect compound eye imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-05-macro-ecology/#V06-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-05-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-05-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v06-05-macro-ecology/#V06-05-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-05-macro-ecology/#V06-05-02"
+  }
+}

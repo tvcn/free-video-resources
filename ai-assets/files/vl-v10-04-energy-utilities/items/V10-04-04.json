@@ -1,0 +1,131 @@
+{
+  "id": "V10-04-04",
+  "slug": "v10-04-04-hydroelectric-dam",
+  "parentPack": "VL-V10-04",
+  "parentPackSlug": "vl-v10-04-energy-utilities",
+  "domainId": "V10",
+  "subfamilyId": "V10-04",
+  "titleZh": "水电大坝",
+  "titleEn": "Hydroelectric dam",
+  "altZh": "水电大坝：能源与管廊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Hydroelectric dam: AI-generated stock visual for the Energy & utilities theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12"
+    ],
+    "palettes": [
+      "PA03",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T07",
+      "T10"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM07",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M06",
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of hydroelectric dam, clean infrastructure in open landscape, geometric repetition, soft natural light, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 272519,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#E4E1DA",
+      "#212825",
+      "#7D837C",
+      "#515548",
+      "#384542"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V10-04-04-master-1080p.mp4",
+        "sha256": "d7bdd875de797ceb414f3aefe969cbac8087adc6c7eb007fa8196d5540d5c626",
+        "bytes": 3063603
+      },
+      {
+        "role": "poster",
+        "name": "posters/V10-04-04-poster-1280.jpg",
+        "sha256": "1069f436ca57a6d9915fa53beb2c752a441e965c2f03259a42a1045f527299a2",
+        "bytes": 192295
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“水电大坝” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-04-energy-utilities/#V10-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Hydroelectric dam\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-04-energy-utilities/#V10-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-04-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-04-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v10-04-energy-utilities/#V10-04-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-04-energy-utilities/#V10-04-04"
+  }
+}

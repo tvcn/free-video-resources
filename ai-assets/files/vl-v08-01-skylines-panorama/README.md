@@ -1,0 +1,42 @@
+# 天际线与全景 · 城市与聚落 / Skylines & panorama — Cities & settlements
+
+- Pack ID: `VL-V08-01` · slug: `vl-v08-01-skylines-panorama` · wave: W3 · license: **CC BY 4.0** · AI generated: yes
+- 5 master clips · 1920×1080 · 24fps · 6–8s · H.264 High · no audio · 2.5D motion (not video diffusion)
+- 0 native 9:16 vertical cut(s) at 1080×1920 · 6s
+- Source model: **Qwen-Image 2512** (Apache-2.0, TVCN local allowed zero-condition list) · Tool: **FFmpeg 9.0.1**
+
+## 中文说明
+
+5 条 1080p 无音轨母镜（6–8 秒、24fps、H.264，3 张色板/条），覆盖「天际线与全景」全部 5 个原子母题。Qwen-Image 2512 零条件模型生成关键帧，FFmpeg 2.5D 缓慢推拉/平移，无人物、无文字、无品牌、无音轨；并非视频扩散生成。
+
+每条母镜均含 1920×1080 母带、1280×720 海报、480×270 WebP 小缩略图、单条 JSON 元数据与 5 色色板；母镜带完整 prompt / 负向 prompt / seed / workflow 记录，可复现。所有素材按 **CC BY 4.0** 提供：可免费商用、改编与再分发，但必须署名 TVCN、附许可链接并注明是否修改。
+
+**推荐署名（包）**：“天际线与全景 · 城市与聚落” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。
+
+**单条署名示例**：“现代 CBD 天际线” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。
+
+## English
+
+5 silent 1080p master clips (6–8s, 24fps, H.264; 5-colour palette per clip) covering all 5 motifs of “Skylines & panorama”. Keyframes generated with zero-condition Qwen-Image 2512 and motion added with FFmpeg 2.5D slow push/pan; no people, text, brands or audio; not video-diffusion output.
+
+Every clip ships with a 1920×1080 master MP4, 1280×720 poster JPG, 480×270 WebP thumbnail, per-clip JSON metadata and a five-colour palette; each master records the full prompt, negative prompt, seed and workflow ID for reproduction. All files are licensed **CC BY 4.0** (free for commercial use, adaptation and redistribution with credit, licence link and change notice).
+
+**Pack attribution**: "Skylines & panorama — Cities & settlements" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).
+
+**Clip attribution example**: "Modern CBD skyline" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).
+
+## Clips
+
+| ID | 中文标题 | English title | Duration | Motion | Safe aspects |
+|---|---|---|---:|---|---|
+| V08-01-01 | 现代 CBD 天际线 | Modern CBD skyline | 8s | panRight | 16:9 |
+| V08-01-02 | 滨水城市天际线 | Waterfront city skyline | 6s | panLeft | 16:9 |
+| V08-01-03 | 古城天际线 | Historic old town skyline | 7s | driftUp | 16:9 |
+| V08-01-04 | 山城天际线 | Mountain city skyline | 8s | diag | 16:9 |
+| V08-01-05 | 夜景城市灯光 | Illuminated city skyline at night | 6s | push | 16:9 |
+
+## Provenance & boundaries
+
+- 只收 TVCN 本地许可登记 `allowed` 零条件桶模型（Qwen-Image 2512、FFmpeg）；附条件/禁用模型 0 命中。
+- 关键帧为 Qwen-Image 2512 生成后以 FFmpeg 2.5D 缓慢推拉/平移合成，不包含真实摄影素材、可识别真人、商标、品牌或受版权保护角色。
+- 局部母题（尤其动物、昆虫、食物、手工艺）当前为静帧 2.5D 微动，未声称真实动态或真实科学观测；详见站点验收报告。

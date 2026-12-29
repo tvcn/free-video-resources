@@ -1,0 +1,138 @@
+{
+  "id": "V04-02-02",
+  "slug": "v04-02-02-weeping-willow-over-water",
+  "parentPack": "VL-V04-02",
+  "parentPackSlug": "vl-v04-02-trees-leaves",
+  "domainId": "V04",
+  "subfamilyId": "V04-02",
+  "titleZh": "垂柳拂水",
+  "titleEn": "Weeping willow over water",
+  "altZh": "垂柳拂水：单株与枝叶主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Weeping willow over water: AI-generated stock visual for the Trees & leaves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of weeping willow over water, elegant branch and leaf detail, natural light through foliage, clean composition, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264854,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#647645",
+      "#88945C",
+      "#394B28",
+      "#A6AD73",
+      "#D0D1B1"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-02-02-master-1080p.mp4",
+        "sha256": "a5679ad10908a6e113f83af5106bce195c6affd4855b75c8fbc23a5c6d9ef25c",
+        "bytes": 3577717
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-02-02-poster-1280.jpg",
+        "sha256": "10003ef32cef1a79929c354742df80c718d221cf6646772c8d6ce4a5047f011b",
+        "bytes": 335030
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-02-02-vertical-1080x1920.mp4",
+        "sha256": "23bb5bd921a5af2ef9e3497fe87df8db5e83314c314c0d10306444769255dc6c",
+        "bytes": 3005966
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“垂柳拂水” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Weeping willow over water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-02-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-02-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-02-trees-leaves/#V04-02-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-02-trees-leaves/#V04-02-02"
+  }
+}

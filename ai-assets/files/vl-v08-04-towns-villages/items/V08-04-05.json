@@ -1,0 +1,135 @@
+{
+  "id": "V08-04-05",
+  "slug": "v08-04-05-desert-oasis-settlement-imagery",
+  "parentPack": "VL-V08-04",
+  "parentPackSlug": "vl-v08-04-towns-villages",
+  "domainId": "V08",
+  "subfamilyId": "V08-04",
+  "titleZh": "沙漠绿洲聚落意象",
+  "titleEn": "Desert oasis settlement imagery",
+  "altZh": "沙漠绿洲聚落意象：小城、乡村与聚落主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Desert oasis settlement imagery: AI-generated stock visual for the Towns & villages theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12",
+      "MO07",
+      "MO01",
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07"
+    ],
+    "time": [
+      "T07",
+      "T10"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of desert oasis settlement imagery, picturesque small settlement, stylized regional imagery, no readable signs, soft natural light, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 270450,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#856D5F",
+      "#4C4333",
+      "#26281C",
+      "#F2ECDF",
+      "#C3B8B1"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V08-04-05-master-1080p.mp4",
+        "sha256": "2fd1ca055bf401cc5dfbb44f64e20605dc0d64f5e625cce96768059c59cddf2a",
+        "bytes": 2534521
+      },
+      {
+        "role": "poster",
+        "name": "posters/V08-04-05-poster-1280.jpg",
+        "sha256": "d8a43aec2bd7301ce34ce89ae6952d1a746e03cd8158ab3d64014931938a4647",
+        "bytes": 232237
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“沙漠绿洲聚落意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-04-towns-villages/#V08-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Desert oasis settlement imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-04-towns-villages/#V08-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-04-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-04-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v08-04-towns-villages/#V08-04-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-04-towns-villages/#V08-04-05"
+  }
+}

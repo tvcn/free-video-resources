@@ -1,0 +1,130 @@
+{
+  "id": "V03-06-03",
+  "slug": "v03-06-03-underwater-sunbeams",
+  "parentPack": "VL-V03-06",
+  "parentPackSlug": "vl-v03-06-water-macro-light",
+  "domainId": "V03",
+  "subfamilyId": "V03-06",
+  "titleZh": "海底光柱",
+  "titleEn": "Underwater sunbeams",
+  "altZh": "海底光柱：微观水与光主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Underwater sunbeams: AI-generated stock visual for the Water macro & underwater light theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end underwater editorial stock photograph of deep blue ocean water with bright sunbeams penetrating from the surface above, visible god rays descending into the depths, suspended particles and soft caustic light, deep blue gradient, no surface splash, no breaking wave, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264487,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#072E4A",
+      "#03172B",
+      "#1A5473",
+      "#4A849B",
+      "#99B6BE"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-06-03-master-1080p.mp4",
+        "sha256": "e44c9d97c6cfa70231709da308514ae1cadb39c6847b9d46663ec1f8670e7b9f",
+        "bytes": 1880600
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-06-03-poster-1280.jpg",
+        "sha256": "efcd45121b32fe7c38eb4404031168ea6404e9ec219d540fc5365167beae407a",
+        "bytes": 103227
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“海底光柱” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/#V03-06-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Underwater sunbeams\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/#V03-06-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-06-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-06-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/#V03-06-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-06-water-macro-light/#V03-06-03"
+  }
+}

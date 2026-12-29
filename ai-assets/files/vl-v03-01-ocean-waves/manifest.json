@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V03-01",
+  "packSlug": "vl-v03-01-ocean-waves",
+  "titleZh": "海面与海浪 · 海洋、水体与水文",
+  "titleEn": "Ocean & waves — Ocean, water & hydrology",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V03-01-01",
+      "slug": "v03-01-01-calm-sea-at-sunrise",
+      "parentPack": "VL-V03-01",
+      "parentPackSlug": "vl-v03-01-ocean-waves",
+      "domainId": "V03",
+      "subfamilyId": "V03-01",
+      "titleZh": "平静海面日出",
+      "titleEn": "Calm sea at sunrise",
+      "altZh": "平静海面日出：海面与海浪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Calm sea at sunrise: AI-generated stock visual for the Ocean & waves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO03",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA01",
+          "PA02",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07",
+          "T02"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02",
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of calm sea at sunrise, natural ocean swell, foam and reflection, wide seascape, crisp horizon, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263445,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#6E8B92",
+          "#2F5254",
+          "#ABB5B2",
+          "#DFD6C6",
+          "#F8EDD9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-01-01-master-1080p.mp4",
+            "sha256": "3323a33b1cd2733189117a1e6b0896c1a603762e62dcd94dc2baa17fa730fae2",
+            "bytes": 2507277
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-01-01-poster-1280.jpg",
+            "sha256": "981c490030e5bb26fdea9b552e38f32eb1b0fc7aa1871914c229b560b77f8310",
+            "bytes": 237564
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-01-01-vertical-1080x1920.mp4",
+            "sha256": "62d788c260f061920d95d79cf6de513b489ef9d69508541d11e4f4a53d43ad9a",
+            "bytes": 2350859
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“平静海面日出” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Calm sea at sunrise\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-01-ocean-waves/#V03-01-01"
+      }
+    },
+    {
+      "id": "V03-01-02",
+      "slug": "v03-01-02-waves-reaching-the-shoreline",
+      "parentPack": "VL-V03-01",
+      "parentPackSlug": "vl-v03-01-ocean-waves",
+      "domainId": "V03",
+      "subfamilyId": "V03-01",
+      "titleZh": "海浪拍岸",
+      "titleEn": "Waves reaching the shoreline",
+      "altZh": "海浪拍岸：海面与海浪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Waves reaching the shoreline: AI-generated stock visual for the Ocean & waves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of waves reaching the shoreline, natural ocean swell, foam and reflection, wide seascape, crisp horizon, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263485,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6B7F82",
+          "#899A9C",
+          "#3D5756",
+          "#E6DECF",
+          "#B4BAB6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-01-02-master-1080p.mp4",
+            "sha256": "0080ce688b959d608b3f9f4d1e34a0589a74394fce2afecb1c9d409f49484d14",
+            "bytes": 3554372
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-01-02-poster-1280.jpg",
+            "sha256": "0019d3489631b9f1e87c1ede239ef204ab965125142cc76fb1c44522dd88c2e9",
+            "bytes": 264386
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“海浪拍岸” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Waves reaching the shoreline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-01-ocean-waves/#V03-01-02"
+      }
+    },
+    {
+      "id": "V03-01-03",
+      "slug": "v03-01-03-foamy-waves-on-coastal-rocks",
+      "parentPack": "VL-V03-01",
+      "parentPackSlug": "vl-v03-01-ocean-waves",
+      "domainId": "V03",
+      "subfamilyId": "V03-01",
+      "titleZh": "礁石浪花",
+      "titleEn": "Foamy waves on coastal rocks",
+      "altZh": "礁石浪花：海面与海浪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Foamy waves on coastal rocks: AI-generated stock visual for the Ocean & waves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO04",
+          "MO02"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA02",
+          "PA09",
+          "PA05"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of foamy waves on coastal rocks, natural ocean swell, foam and reflection, wide seascape, crisp horizon, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263525,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#5B7A80",
+          "#8DA2A4",
+          "#2B3836",
+          "#ECE5D6",
+          "#C3C4BC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-01-03-master-1080p.mp4",
+            "sha256": "1beaa4b58833d48c763d66384f653483859ea61f0fad50f1c1cf2dbb20ca66d7",
+            "bytes": 3193988
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-01-03-poster-1280.jpg",
+            "sha256": "eaaffba0ed7c04deee81f2cb5be4992701567b7f09c65aaadb5f88bc5afd1d5c",
+            "bytes": 279294
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-01-03-vertical-1080x1920.mp4",
+            "sha256": "e93db9be793c34b0fb6b015db0e942e010abe21d73a6888d65dcfd37b0b4a2bc",
+            "bytes": 2808044
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“礁石浪花” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Foamy waves on coastal rocks\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-01-ocean-waves/#V03-01-03"
+      }
+    },
+    {
+      "id": "V03-01-04",
+      "slug": "v03-01-04-stormy-ocean-surface",
+      "parentPack": "VL-V03-01",
+      "parentPackSlug": "vl-v03-01-ocean-waves",
+      "domainId": "V03",
+      "subfamilyId": "V03-01",
+      "titleZh": "风暴海面",
+      "titleEn": "Stormy ocean surface",
+      "altZh": "风暴海面：海面与海浪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Stormy ocean surface: AI-generated stock visual for the Ocean & waves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO08",
+          "MO09",
+          "MO07",
+          "MO02"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of stormy ocean surface, natural ocean swell, foam and reflection, wide seascape, crisp horizon, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263565,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#4D6B71",
+          "#234244",
+          "#829292",
+          "#BAB9AD",
+          "#ECE1CC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-01-04-master-1080p.mp4",
+            "sha256": "61e5835d3146ec22f4c699fece1eccd491b46c7fa2c359e3b6e8a1f39b109c51",
+            "bytes": 2987696
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-01-04-poster-1280.jpg",
+            "sha256": "36ad0b8dffa1757d19b9499026433dbeac90ccc499f1b9dd9d1a803e57eb65f7",
+            "bytes": 241547
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-01-04-vertical-1080x1920.mp4",
+            "sha256": "098830db56101a7aeac5ba0b29630dac54c29095d515159cf1942863edf0a022",
+            "bytes": 2709329
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“风暴海面” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Stormy ocean surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-01-ocean-waves/#V03-01-04"
+      }
+    },
+    {
+      "id": "V03-01-05",
+      "slug": "v03-01-05-tide-receding-across-wet-sand",
+      "parentPack": "VL-V03-01",
+      "parentPackSlug": "vl-v03-01-ocean-waves",
+      "domainId": "V03",
+      "subfamilyId": "V03-01",
+      "titleZh": "潮汐退去",
+      "titleEn": "Tide receding across wet sand",
+      "altZh": "潮汐退去：海面与海浪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tide receding across wet sand: AI-generated stock visual for the Ocean & waves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO08",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tide receding across wet sand, natural ocean swell, foam and reflection, wide seascape, crisp horizon, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263605,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6B8283",
+          "#99A4A0",
+          "#3F5554",
+          "#C5C3B7",
+          "#EBE5D8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-01-05-master-1080p.mp4",
+            "sha256": "f6eac50db11dd6c879145e6eaf0822c4698a4084053482a5402b7738571199f7",
+            "bytes": 2626837
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-01-05-poster-1280.jpg",
+            "sha256": "3b8926e916c8fe53fbdeb31bf9b227999b93a63dd1d9b3b1484739b4e5952782",
+            "bytes": 236586
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“潮汐退去” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tide receding across wet sand\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-01-ocean-waves/#V03-01-05"
+      }
+    },
+    {
+      "id": "V03-01-06",
+      "slug": "v03-01-06-moonlight-on-the-sea-surface",
+      "parentPack": "VL-V03-01",
+      "parentPackSlug": "vl-v03-01-ocean-waves",
+      "domainId": "V03",
+      "subfamilyId": "V03-01",
+      "titleZh": "海面月光",
+      "titleEn": "Moonlight on the sea surface",
+      "altZh": "海面月光：海面与海浪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Moonlight on the sea surface: AI-generated stock visual for the Ocean & waves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO08",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA10"
+        ],
+        "time": [
+          "T03",
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02",
+          "L07",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of moonlight on the sea surface, natural ocean swell, foam and reflection, wide seascape, crisp horizon, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263645,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#244856",
+          "#102C38",
+          "#7C9599",
+          "#4F6F79",
+          "#B2B8B3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-01-06-master-1080p.mp4",
+            "sha256": "a45f265998948b11f32fdf15760e0562a976dd813a8cf85b201408070b9056ca",
+            "bytes": 3551844
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-01-06-poster-1280.jpg",
+            "sha256": "919fe59768b971107b0c97ae2a3fbaa0ecca88a946bc75f24f74531155d4801d",
+            "bytes": 239929
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-01-06-vertical-1080x1920.mp4",
+            "sha256": "b4892aec73cf57bb6540dcbf2e5100f27f9371a9ddcbed755b5a6f97a6a67533",
+            "bytes": 2920348
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“海面月光” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Moonlight on the sea surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-01-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-01-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-01-ocean-waves/#V03-01-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-01-ocean-waves/#V03-01-06"
+      }
+    }
+  ]
+}

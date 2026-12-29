@@ -1,0 +1,130 @@
+{
+  "id": "V07-02-03",
+  "slug": "v07-02-03-sparkling-water-surface",
+  "parentPack": "VL-V07-02",
+  "parentPackSlug": "vl-v07-02-light-atmosphere",
+  "domainId": "V07",
+  "subfamilyId": "V07-02",
+  "titleZh": "水面波光",
+  "titleEn": "Sparkling water surface",
+  "altZh": "水面波光：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Sparkling water surface: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of sparkling water surface, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269186,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#5E665B",
+      "#2D3126",
+      "#99947F",
+      "#C8B99D",
+      "#EEDFC5"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-02-03-master-1080p.mp4",
+        "sha256": "8ccdfca1cfd665c1beb6fa60b4bbbc46dda65a360ed4a8ad5694c800977f07ef",
+        "bytes": 1570672
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-02-03-poster-1280.jpg",
+        "sha256": "ac52ccf2f0d3c322fde6715159b9695b8699c34002d9d47309dfd956b34f3fe7",
+        "bytes": 160885
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“水面波光” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Sparkling water surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03"
+  }
+}

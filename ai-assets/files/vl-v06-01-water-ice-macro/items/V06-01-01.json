@@ -1,0 +1,141 @@
+{
+  "id": "V06-01-01",
+  "slug": "v06-01-01-raindrop-on-a-leaf-macro",
+  "parentPack": "VL-V06-01",
+  "parentPackSlug": "vl-v06-01-water-ice-macro",
+  "domainId": "V06",
+  "subfamilyId": "V06-01",
+  "titleZh": "雨滴叶面微距",
+  "titleEn": "Raindrop on a leaf macro",
+  "altZh": "雨滴叶面微距：水与冰微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Raindrop on a leaf macro: AI-generated stock visual for the Water & ice macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO08",
+      "MO09",
+      "MO01"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA03",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W01",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of raindrop on a leaf macro, extreme macro photography, crystal clear detail, soft luminous bokeh, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 268107,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#202F1D",
+      "#44553D",
+      "#6F7D70",
+      "#9DA397",
+      "#D4D3CA"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V06-01-01-master-1080p.mp4",
+        "sha256": "87eaf4140799536a56413a159bb5a0c4d406eef29d910333ed4e5043bfcf7ed1",
+        "bytes": 2353197
+      },
+      {
+        "role": "poster",
+        "name": "posters/V06-01-01-poster-1280.jpg",
+        "sha256": "49c91ab657c72ff94c7b9fedcdfe2de64a3116eb53bb0781f94238f82f824945",
+        "bytes": 150242
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V06-01-01-vertical-1080x1920.mp4",
+        "sha256": "d5510d92edc1b0e6cedcf8f422e8f4c871f110d3e71aa5c8fda33ea4e53fdc9e",
+        "bytes": 1674822
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雨滴叶面微距” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Raindrop on a leaf macro\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-01-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-01-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01"
+  }
+}

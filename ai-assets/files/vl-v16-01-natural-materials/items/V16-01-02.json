@@ -1,0 +1,140 @@
+{
+  "id": "V16-01-02",
+  "slug": "v16-01-02-marble-veining",
+  "parentPack": "VL-V16-01",
+  "parentPackSlug": "vl-v16-01-natural-materials",
+  "domainId": "V16",
+  "subfamilyId": "V16-01",
+  "titleZh": "大理石纹",
+  "titleEn": "Marble veining",
+  "altZh": "大理石纹：天然材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Marble veining: AI-generated stock visual for the Natural materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of marble veining, macro material photography, natural tactile texture, soft raking light, full-frame clean composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276657,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#6D695C",
+      "#423F34",
+      "#A29681",
+      "#C0B6A4",
+      "#D8D1C4"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-01-02-master-1080p.mp4",
+        "sha256": "81a441190a103accf8d70ead4f014c55682fd271785dde469c97008007e81270",
+        "bytes": 1912292
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-01-02-poster-1280.jpg",
+        "sha256": "c1e65d4817d88a17d9fffed77ced9398d5f933e059a6a092e77a2be4f020c013",
+        "bytes": 166868
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V16-01-02-vertical-1080x1920.mp4",
+        "sha256": "ac12dc40f75b7f3707888fd56dea4721bd3c1d50f931e459a11b0cf1371e22cb",
+        "bytes": 2077115
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“大理石纹” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Marble veining\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-01-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-01-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-01-natural-materials/#V16-01-02"
+  }
+}

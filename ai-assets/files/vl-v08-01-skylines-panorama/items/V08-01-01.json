@@ -1,0 +1,131 @@
+{
+  "id": "V08-01-01",
+  "slug": "v08-01-01-modern-cbd-skyline",
+  "parentPack": "VL-V08-01",
+  "parentPackSlug": "vl-v08-01-skylines-panorama",
+  "domainId": "V08",
+  "subfamilyId": "V08-01",
+  "titleZh": "现代 CBD 天际线",
+  "titleEn": "Modern CBD skyline",
+  "altZh": "现代 CBD 天际线：天际线与全景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Modern CBD skyline: AI-generated stock visual for the Skylines & panorama theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO06",
+      "MO12"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07"
+    ],
+    "time": [
+      "T07",
+      "T10"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of modern CBD skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269735,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#1F2E34",
+      "#C8D8DC",
+      "#5A5E5C",
+      "#D5DBD8",
+      "#C2C7C4"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V08-01-01-master-1080p.mp4",
+        "sha256": "0409f22e0ce8b3c3c4eac7f97eb671058051ab069699db359f92a2d7b89b8898",
+        "bytes": 4731793
+      },
+      {
+        "role": "poster",
+        "name": "posters/V08-01-01-poster-1280.jpg",
+        "sha256": "c87a2f89a87422bbceb665730c08b27a8e3c231bdcecd11402d583e1684d179d",
+        "bytes": 230569
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“现代 CBD 天际线” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Modern CBD skyline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-01-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-01-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-01-skylines-panorama/#V08-01-01"
+  }
+}

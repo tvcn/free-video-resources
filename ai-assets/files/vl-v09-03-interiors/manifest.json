@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V09-03",
+  "packSlug": "vl-v09-03-interiors",
+  "titleZh": "内部空间 · 建筑与室内空间",
+  "titleEn": "Interiors — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V09-03-01",
+      "slug": "v09-03-01-empty-library-interior",
+      "parentPack": "VL-V09-03",
+      "parentPackSlug": "vl-v09-03-interiors",
+      "domainId": "V09",
+      "subfamilyId": "V09-03",
+      "titleZh": "空图书馆",
+      "titleEn": "Empty library interior",
+      "altZh": "空图书馆：内部空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty library interior: AI-generated stock visual for the Interiors theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty library interior, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271178,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#17130C",
+          "#A28863",
+          "#BAA484",
+          "#624D33",
+          "#DACEBD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-03-01-master-1080p.mp4",
+            "sha256": "29463e32e5d59ba1004e875e77696fdd769f573c890c26463d944f3f8ce78b52",
+            "bytes": 2658486
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-03-01-poster-1280.jpg",
+            "sha256": "071e2f5f540827e86d13ecb0c14cfd96b0d4f5bab0dac9fa55f3a6d8224e955f",
+            "bytes": 193696
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空图书馆” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty library interior\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-03-interiors/#V09-03-01"
+      }
+    },
+    {
+      "id": "V09-03-02",
+      "slug": "v09-03-02-empty-theater-and-concert-hall",
+      "parentPack": "VL-V09-03",
+      "parentPackSlug": "vl-v09-03-interiors",
+      "domainId": "V09",
+      "subfamilyId": "V09-03",
+      "titleZh": "空剧场音乐厅",
+      "titleEn": "Empty theater and concert hall",
+      "altZh": "空剧场音乐厅：内部空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty theater and concert hall: AI-generated stock visual for the Interiors theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty theater and concert hall, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271218,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5A3F29",
+          "#A58B6D",
+          "#0D0C08",
+          "#342013",
+          "#221811"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-03-02-master-1080p.mp4",
+            "sha256": "a145435d0f20cdfdd71214a4b1311d7322dbb2874e657b91d7ca9afa31b38acb",
+            "bytes": 2697199
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-03-02-poster-1280.jpg",
+            "sha256": "79649423cd2192889a29cced1c96968ffc354fd4e4cf377db1ef69baf5a0cafc",
+            "bytes": 220976
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空剧场音乐厅” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty theater and concert hall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-03-interiors/#V09-03-02"
+      }
+    },
+    {
+      "id": "V09-03-03",
+      "slug": "v09-03-03-empty-museum-gallery",
+      "parentPack": "VL-V09-03",
+      "parentPackSlug": "vl-v09-03-interiors",
+      "domainId": "V09",
+      "subfamilyId": "V09-03",
+      "titleZh": "空博物馆展厅",
+      "titleEn": "Empty museum gallery",
+      "altZh": "空博物馆展厅：内部空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty museum gallery: AI-generated stock visual for the Interiors theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11",
+          "MO10"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty museum gallery, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271258,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#9D8668",
+          "#D0BD9D",
+          "#73624A",
+          "#544531",
+          "#866F52"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-03-03-master-1080p.mp4",
+            "sha256": "5426e9fe5c3989e4b03733fcaa785898788dabf8f857a40e472d584b5992e8ac",
+            "bytes": 1684847
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-03-03-poster-1280.jpg",
+            "sha256": "4747b48403b0d780d2513c18add41365c75d43b5ccf913765d89a04c484bbb5b",
+            "bytes": 125565
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空博物馆展厅” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty museum gallery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-03-interiors/#V09-03-03"
+      }
+    },
+    {
+      "id": "V09-03-04",
+      "slug": "v09-03-04-tall-atrium-lobby",
+      "parentPack": "VL-V09-03",
+      "parentPackSlug": "vl-v09-03-interiors",
+      "domainId": "V09",
+      "subfamilyId": "V09-03",
+      "titleZh": "高挑大堂",
+      "titleEn": "Tall atrium lobby",
+      "altZh": "高挑大堂：内部空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tall atrium lobby: AI-generated stock visual for the Interiors theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tall atrium lobby, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271298,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#8B7B64",
+          "#C5B7A1",
+          "#312518",
+          "#514332",
+          "#6E5639"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-03-04-master-1080p.mp4",
+            "sha256": "a30e2869c8a3e50670719cb48d31368cbb0816615de36b1ff5cebcb1bc3cb61a",
+            "bytes": 2500610
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-03-04-poster-1280.jpg",
+            "sha256": "1f585996c9be79fc64c5c0dac1716530b7c3438199a2d45e04e8c4029ac2ae53",
+            "bytes": 206211
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“高挑大堂” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tall atrium lobby\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-03-interiors/#V09-03-04"
+      }
+    },
+    {
+      "id": "V09-03-05",
+      "slug": "v09-03-05-spiral-staircase",
+      "parentPack": "VL-V09-03",
+      "parentPackSlug": "vl-v09-03-interiors",
+      "domainId": "V09",
+      "subfamilyId": "V09-03",
+      "titleZh": "旋转楼梯",
+      "titleEn": "Spiral staircase",
+      "altZh": "旋转楼梯：内部空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Spiral staircase: AI-generated stock visual for the Interiors theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of spiral staircase, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271338,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#AB9982",
+          "#D6CCB9",
+          "#463A2B",
+          "#716350",
+          "#8B775E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-03-05-master-1080p.mp4",
+            "sha256": "411972f4aca42913f576cac10866b93cd43632f44e7fb33413bdf78279b502b1",
+            "bytes": 2166766
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-03-05-poster-1280.jpg",
+            "sha256": "0889052a9b90356c54e993670c165e74f1c63f1d3c8b1bbe23fdffdf130cddd4",
+            "bytes": 119162
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“旋转楼梯” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Spiral staircase\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-03-interiors/#V09-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-03-interiors/#V09-03-05"
+      }
+    }
+  ]
+}

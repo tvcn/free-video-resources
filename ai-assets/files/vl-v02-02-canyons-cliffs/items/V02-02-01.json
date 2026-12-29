@@ -1,0 +1,129 @@
+{
+  "id": "V02-02-01",
+  "slug": "v02-02-01-grand-canyon-vista",
+  "parentPack": "VL-V02-02",
+  "parentPackSlug": "vl-v02-02-canyons-cliffs",
+  "domainId": "V02",
+  "subfamilyId": "V02-02",
+  "titleZh": "大峡谷",
+  "titleEn": "Grand canyon vista",
+  "altZh": "大峡谷：峡谷与岩壁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Grand canyon vista: AI-generated stock visual for the Canyons & cliffs theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA08"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of grand canyon vista, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 262594,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#685E5C",
+      "#1F2228",
+      "#B7A692",
+      "#39363A",
+      "#52413D"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V02-02-01-master-1080p.mp4",
+        "sha256": "19343995d5b4df55e6f345c7e2967ffe6ed16d5e152eb1262df20da08a3ef07a",
+        "bytes": 4750364
+      },
+      {
+        "role": "poster",
+        "name": "posters/V02-02-01-poster-1280.jpg",
+        "sha256": "7bbeb93d74452ae4c6b7d76e6a711f76b793df8c3dded28991e38c80f5fbdc2b",
+        "bytes": 326408
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“大峡谷” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Grand canyon vista\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-02-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-02-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-02-canyons-cliffs/#V02-02-01"
+  }
+}

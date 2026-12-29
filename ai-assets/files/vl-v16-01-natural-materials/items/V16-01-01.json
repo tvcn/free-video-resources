@@ -1,0 +1,140 @@
+{
+  "id": "V16-01-01",
+  "slug": "v16-01-01-wood-grain",
+  "parentPack": "VL-V16-01",
+  "parentPackSlug": "vl-v16-01-natural-materials",
+  "domainId": "V16",
+  "subfamilyId": "V16-01",
+  "titleZh": "木纹",
+  "titleEn": "Wood grain",
+  "altZh": "木纹：天然材质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Wood grain: AI-generated stock visual for the Natural materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11",
+      "MO08",
+      "MO09"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08",
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of wood grain, macro material photography, natural tactile texture, soft raking light, full-frame clean composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276617,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#6F5E49",
+      "#423527",
+      "#95856F",
+      "#B7AB97",
+      "#DAD1BF"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-01-01-master-1080p.mp4",
+        "sha256": "78328c907681bb58f9ad7bebb7fa3ceec56128140b0ad39cea9da91e431a4c68",
+        "bytes": 2775150
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-01-01-poster-1280.jpg",
+        "sha256": "6051fdad4ea2ba994569ff3ce79a1fa883b5a49bf7d4a505cd32e51e1a70eb19",
+        "bytes": 220242
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“木纹” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Wood grain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-01-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-01-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-01-natural-materials/#V16-01-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-01-natural-materials/#V16-01-01"
+  }
+}

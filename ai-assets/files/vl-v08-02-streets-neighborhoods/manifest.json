@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V08-02",
+  "packSlug": "vl-v08-02-streets-neighborhoods",
+  "titleZh": "街巷与街区 · 城市与聚落",
+  "titleEn": "Streets & neighborhoods — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V08-02-01",
+      "slug": "v08-02-01-early-morning-old-street",
+      "parentPack": "VL-V08-02",
+      "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+      "domainId": "V08",
+      "subfamilyId": "V08-02",
+      "titleZh": "清晨老街",
+      "titleEn": "Early morning old street",
+      "altZh": "清晨老街：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Early morning old street: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO03",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA01",
+          "PA02",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T02",
+          "T03"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of early morning old street, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269920,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#363A38",
+          "#55544E",
+          "#151918",
+          "#7B7164",
+          "#CBBBAA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-02-01-master-1080p.mp4",
+            "sha256": "bd97f05a8d0e52e89f477e815074360f5e6bc7349826f34a412e37c8a173117c",
+            "bytes": 3339328
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-02-01-poster-1280.jpg",
+            "sha256": "08fde1ec4578f6c57e64aec67739db35efafef536f69a7a6176cbbbcda08e250",
+            "bytes": 235082
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“清晨老街” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Early morning old street\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-01"
+      }
+    },
+    {
+      "id": "V08-02-02",
+      "slug": "v08-02-02-neon-lit-street-on-a-rainy-night",
+      "parentPack": "VL-V08-02",
+      "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+      "domainId": "V08",
+      "subfamilyId": "V08-02",
+      "titleZh": "雨夜霓虹街道",
+      "titleEn": "Neon-lit street on a rainy night",
+      "altZh": "雨夜霓虹街道：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Neon-lit street on a rainy night: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA10",
+          "PA04"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L07",
+          "L10",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of neon-lit street on a rainy night, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269960,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#42464C",
+          "#0E1418",
+          "#868688",
+          "#1D272F",
+          "#2F2F30"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-02-02-master-1080p.mp4",
+            "sha256": "5c6ebd3322e65eb131e18b7f2fd847b328ee78bab351e62bf9b5b8177daf084a",
+            "bytes": 4130358
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-02-02-poster-1280.jpg",
+            "sha256": "a660b315686fd0a45fa586c1c2da8d284489079d4cbaa5e10c9284d99244899a",
+            "bytes": 272417
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雨夜霓虹街道” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Neon-lit street on a rainy night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-02"
+      }
+    },
+    {
+      "id": "V08-02-03",
+      "slug": "v08-02-03-stone-paved-alley",
+      "parentPack": "VL-V08-02",
+      "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+      "domainId": "V08",
+      "subfamilyId": "V08-02",
+      "titleZh": "石板巷",
+      "titleEn": "Stone-paved alley",
+      "altZh": "石板巷：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Stone-paved alley: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of stone-paved alley, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270000,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#36322C",
+          "#111311",
+          "#4F4C47",
+          "#6D665C",
+          "#9A8E7E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-02-03-master-1080p.mp4",
+            "sha256": "24ac49f535377e3d6b08294d395d1a548dda75cfee4549b38d0a3d3aadf5f5a2",
+            "bytes": 2876501
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-02-03-poster-1280.jpg",
+            "sha256": "c7c42360d6ea911012b93c49e461c421eca2eb4941bd9b68ff85ceaf6daaf312",
+            "bytes": 253564
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“石板巷” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Stone-paved alley\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-03"
+      }
+    },
+    {
+      "id": "V08-02-04",
+      "slug": "v08-02-04-modern-shopping-street-without-signage",
+      "parentPack": "VL-V08-02",
+      "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+      "domainId": "V08",
+      "subfamilyId": "V08-02",
+      "titleZh": "现代商业街",
+      "titleEn": "Modern shopping street without signage",
+      "altZh": "现代商业街：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Modern shopping street without signage: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of modern shopping street without signage, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270040,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#33322F",
+          "#131516",
+          "#575149",
+          "#7F7669",
+          "#D0CEC9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-02-04-master-1080p.mp4",
+            "sha256": "961df6469115d2ca96c71e911fe566dde62beaeb542cdb48589b9dc5b67f9b2f",
+            "bytes": 2245872
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-02-04-poster-1280.jpg",
+            "sha256": "14c3547b291a74376b136cd7310d264966043b84bc1be030c6ba373057c2d064",
+            "bytes": 218772
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“现代商业街” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Modern shopping street without signage\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-04"
+      }
+    },
+    {
+      "id": "V08-02-05",
+      "slug": "v08-02-05-quiet-residential-lane",
+      "parentPack": "VL-V08-02",
+      "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+      "domainId": "V08",
+      "subfamilyId": "V08-02",
+      "titleZh": "居民区小巷",
+      "titleEn": "Quiet residential lane",
+      "altZh": "居民区小巷：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Quiet residential lane: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of quiet residential lane, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270080,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#323732",
+          "#121713",
+          "#535146",
+          "#746B5B",
+          "#C5BBAB"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-02-05-master-1080p.mp4",
+            "sha256": "72c93d7159f9328dbe45af2af7bddd9796fab73ad6581744c19d34bc1a915848",
+            "bytes": 2912862
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-02-05-poster-1280.jpg",
+            "sha256": "8c00badca88ec7a0a95aa56e5ad9dadc01d929e74bdac6d3b5096d95e2dfc4ab",
+            "bytes": 246823
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“居民区小巷” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Quiet residential lane\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-05"
+      }
+    },
+    {
+      "id": "V08-02-06",
+      "slug": "v08-02-06-night-market-lantern-glow",
+      "parentPack": "VL-V08-02",
+      "parentPackSlug": "vl-v08-02-streets-neighborhoods",
+      "domainId": "V08",
+      "subfamilyId": "V08-02",
+      "titleZh": "夜市灯光",
+      "titleEn": "Night market lantern glow",
+      "altZh": "夜市灯光：街巷与街区主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Night market lantern glow: AI-generated stock visual for the Streets & neighborhoods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01",
+          "MO03",
+          "MO04"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA10"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L07",
+          "L10",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of night market lantern glow, empty atmospheric street, clean facades, no readable signs or store names, cinematic perspective, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270120,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#45372A",
+          "#0C1416",
+          "#8B6D51",
+          "#1D1D19",
+          "#2D251C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-02-06-master-1080p.mp4",
+            "sha256": "3ae4a38178f6f3b2a6297b8a1a3a108eb69d35cc71614010df87b9cc67abc1c0",
+            "bytes": 3448602
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-02-06-poster-1280.jpg",
+            "sha256": "5c3f6eb09c292778352fb5e967185bb98a1e3ea0195dc35eed17fb1262b9e67f",
+            "bytes": 264761
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“夜市灯光” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Night market lantern glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-02-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-02-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-02-streets-neighborhoods/#V08-02-06"
+      }
+    }
+  ]
+}

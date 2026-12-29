@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V17-04",
+  "packSlug": "vl-v17-04-transitions-mattes",
+  "titleZh": "转场与遮罩层 · 抽象背景、特效与转场",
+  "titleEn": "Transitions & mattes — Abstract, FX & transitions",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V17-04-01",
+      "slug": "v17-04-01-black-and-white-light-sweep",
+      "parentPack": "VL-V17-04",
+      "parentPackSlug": "vl-v17-04-transitions-mattes",
+      "domainId": "V17",
+      "subfamilyId": "V17-04",
+      "titleZh": "黑白场光扫",
+      "titleEn": "Black and white light sweep",
+      "altZh": "黑白场光扫：转场与遮罩层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Black and white light sweep: AI-generated stock visual for the Transitions & mattes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of black and white light sweep, abstract transition element on black background, high contrast clean edges, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278060,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#222324",
+          "#010202",
+          "#7D7F7F",
+          "#090A0A",
+          "#030505"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-04-01-master-1080p.mp4",
+            "sha256": "f27441b0548183a6298606d3c3e98e3b4f094116e0b51ebecc000a539fe0cdad",
+            "bytes": 1395684
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-04-01-poster-1280.jpg",
+            "sha256": "fc8c49e3fe70b60333c0ab02296c8121335b006f808d875a8770506360905b20",
+            "bytes": 103700
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-04-01-vertical-1080x1920.mp4",
+            "sha256": "30ede8bc998f8b005d76bfbc67b1fe7e234b73be79fc0619a6891d189abb043f",
+            "bytes": 1437534
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“黑白场光扫” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Black and white light sweep\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/#V17-04-01"
+      }
+    },
+    {
+      "id": "V17-04-02",
+      "slug": "v17-04-02-particle-dissolve-transition",
+      "parentPack": "VL-V17-04",
+      "parentPackSlug": "vl-v17-04-transitions-mattes",
+      "domainId": "V17",
+      "subfamilyId": "V17-04",
+      "titleZh": "粒子消散转场",
+      "titleEn": "Particle dissolve transition",
+      "altZh": "粒子消散转场：转场与遮罩层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Particle dissolve transition: AI-generated stock visual for the Transitions & mattes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of particle dissolve transition, abstract transition element on black background, high contrast clean edges, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278100,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#20272E",
+          "#05080B",
+          "#5A5E62",
+          "#10151A",
+          "#090E13"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-04-02-master-1080p.mp4",
+            "sha256": "90f06269f86bd63f72de66326a20ca7500148374777fd8025601b79df0e5ef5c",
+            "bytes": 3273582
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-04-02-poster-1280.jpg",
+            "sha256": "ec5394239a11d67e9a035f2c8da811faf07fe76345ecb20b10a4b6bb69224e9a",
+            "bytes": 257362
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-04-02-vertical-1080x1920.mp4",
+            "sha256": "96c910568bd28b60d82126189899741843539ac02e1700cc254bee0e5e951e4b",
+            "bytes": 2993400
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“粒子消散转场” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Particle dissolve transition\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/#V17-04-02"
+      }
+    },
+    {
+      "id": "V17-04-03",
+      "slug": "v17-04-03-liquid-ripple-transition",
+      "parentPack": "VL-V17-04",
+      "parentPackSlug": "vl-v17-04-transitions-mattes",
+      "domainId": "V17",
+      "subfamilyId": "V17-04",
+      "titleZh": "液体波纹转场",
+      "titleEn": "Liquid ripple transition",
+      "altZh": "液体波纹转场：转场与遮罩层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Liquid ripple transition: AI-generated stock visual for the Transitions & mattes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of liquid ripple transition, abstract transition element on black background, high contrast clean edges, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278140,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1A2228",
+          "#030505",
+          "#748189",
+          "#090E12",
+          "#05080A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-04-03-master-1080p.mp4",
+            "sha256": "b82f918d19f1debc07b56e4366b550fd8fe66da53d4947613674c592afdc1c79",
+            "bytes": 1315853
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-04-03-poster-1280.jpg",
+            "sha256": "5f41a6a48c8290e79d4fdbc64c76801186bbbad440dbf41fee261a42afa55100",
+            "bytes": 88518
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“液体波纹转场” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Liquid ripple transition\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/#V17-04-03"
+      }
+    },
+    {
+      "id": "V17-04-04",
+      "slug": "v17-04-04-film-burn-transition",
+      "parentPack": "VL-V17-04",
+      "parentPackSlug": "vl-v17-04-transitions-mattes",
+      "domainId": "V17",
+      "subfamilyId": "V17-04",
+      "titleZh": "胶片灼烧转场",
+      "titleEn": "Film burn transition",
+      "altZh": "胶片灼烧转场：转场与遮罩层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Film burn transition: AI-generated stock visual for the Transitions & mattes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end abstract editorial stock visual of burning film edge and warm golden light leak transition, organic glowing burn marks creeping across dark blank film frame, amber orange embers and dissolving edges, completely abstract, no person, no face, no portrait, no people, no text, ultra detailed, 8k, cinematic, seamless transition asset",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278180,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#090B0D",
+          "#4A2B19",
+          "#201510",
+          "#824B25",
+          "#D59F57"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-04-04-master-1080p.mp4",
+            "sha256": "0fcc53980808b36453dce57940e18ee9402d63cd9a9e61c98761e831978eced0",
+            "bytes": 2080760
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-04-04-poster-1280.jpg",
+            "sha256": "b260c0fa2f6fd8450aaafe2252b47c1473f67b83f66942601cde011b5399795c",
+            "bytes": 165003
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-04-04-vertical-1080x1920.mp4",
+            "sha256": "9ce042bc781ad4de22a135a4171e971e9d04e2a74ce1a655983deeab9bcf91ed",
+            "bytes": 2122558
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“胶片灼烧转场” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Film burn transition\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/#V17-04-04"
+      }
+    },
+    {
+      "id": "V17-04-05",
+      "slug": "v17-04-05-curtain-and-paper-wipe",
+      "parentPack": "VL-V17-04",
+      "parentPackSlug": "vl-v17-04-transitions-mattes",
+      "domainId": "V17",
+      "subfamilyId": "V17-04",
+      "titleZh": "幕布纸片划过",
+      "titleEn": "Curtain and paper wipe",
+      "altZh": "幕布纸片划过：转场与遮罩层主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Curtain and paper wipe: AI-generated stock visual for the Transitions & mattes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of curtain and paper wipe, abstract transition element on black background, high contrast clean edges, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278220,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#111417",
+          "#050809",
+          "#242729",
+          "#555550",
+          "#A2A39E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-04-05-master-1080p.mp4",
+            "sha256": "3ad894eb68cf7f08bafec83080482227953f09dc9b75c826364ef1889cffed16",
+            "bytes": 1711400
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-04-05-poster-1280.jpg",
+            "sha256": "cfccafdd2d6dab05b7532e6af5b6fcd1b5f4cb58ce43f8c5b9cd21901bc2a35c",
+            "bytes": 108914
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-04-05-vertical-1080x1920.mp4",
+            "sha256": "f5064758390d3edd47be99131218cac3c4b4ccacf4fd88d8188d5ce5cfb9fd91",
+            "bytes": 1683657
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“幕布纸片划过” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Curtain and paper wipe\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-04-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-04-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-04-transitions-mattes/#V17-04-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-04-transitions-mattes/#V17-04-05"
+      }
+    }
+  ]
+}

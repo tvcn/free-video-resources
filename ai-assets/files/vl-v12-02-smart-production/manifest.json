@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V12-02",
+  "packSlug": "vl-v12-02-smart-production",
+  "titleZh": "智能产线 · 工业、能源与制造",
+  "titleEn": "Smart production — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V12-02-01",
+      "slug": "v12-02-01-robotic-arm-welding",
+      "parentPack": "VL-V12-02",
+      "parentPackSlug": "vl-v12-02-smart-production",
+      "domainId": "V12",
+      "subfamilyId": "V12-02",
+      "titleZh": "机械臂焊接",
+      "titleEn": "Robotic arm welding",
+      "altZh": "机械臂焊接：智能产线主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Robotic arm welding: AI-generated stock visual for the Smart production theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of robotic arm welding, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273620,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#21333F",
+          "#0C161E",
+          "#3C5362",
+          "#5A7788",
+          "#90A8B6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-02-01-master-1080p.mp4",
+            "sha256": "071c4caa7c5ba5fca53c994e45f561d1194f0dacbc7105e4dddd3908c9a6bbc5",
+            "bytes": 2219447
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-02-01-poster-1280.jpg",
+            "sha256": "484347a561dc17a1fbdf0bddfec08d21144e41b66fe656cec780a62c2ac74e7a",
+            "bytes": 201327
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“机械臂焊接” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Robotic arm welding\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/#V12-02-01"
+      }
+    },
+    {
+      "id": "V12-02-02",
+      "slug": "v12-02-02-automated-assembly-line",
+      "parentPack": "VL-V12-02",
+      "parentPackSlug": "vl-v12-02-smart-production",
+      "domainId": "V12",
+      "subfamilyId": "V12-02",
+      "titleZh": "自动化流水线",
+      "titleEn": "Automated assembly line",
+      "altZh": "自动化流水线：智能产线主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Automated assembly line: AI-generated stock visual for the Smart production theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of automated assembly line, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273660,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2C3C43",
+          "#121C22",
+          "#46585F",
+          "#62767C",
+          "#8FA1A5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-02-02-master-1080p.mp4",
+            "sha256": "cc5bebf0eb1ebfb8f01af3435b2a7dc67a9a10f0266fdb009ff9da798b44ae1a",
+            "bytes": 2840527
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-02-02-poster-1280.jpg",
+            "sha256": "2e4f6e28b5667420bc94041c8974fe034916c50faa2dff37d33ecd8ae326cd1e",
+            "bytes": 240267
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“自动化流水线” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Automated assembly line\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/#V12-02-02"
+      }
+    },
+    {
+      "id": "V12-02-03",
+      "slug": "v12-02-03-logistics-sorting-center",
+      "parentPack": "VL-V12-02",
+      "parentPackSlug": "vl-v12-02-smart-production",
+      "domainId": "V12",
+      "subfamilyId": "V12-02",
+      "titleZh": "物流分拣中心",
+      "titleEn": "Logistics sorting center",
+      "altZh": "物流分拣中心：智能产线主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Logistics sorting center: AI-generated stock visual for the Smart production theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of logistics sorting center, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273700,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#25343C",
+          "#0E171D",
+          "#3E5057",
+          "#5D6E75",
+          "#85989E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-02-03-master-1080p.mp4",
+            "sha256": "9098d5d8874c9cd27618dda4c7f62e0b086b47ae8be75319c1537d7a7123d71e",
+            "bytes": 3320850
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-02-03-poster-1280.jpg",
+            "sha256": "f3afefd8d56fac7d4008a167e31d1085f6f0ff57921f9299513d3db6dfce788b",
+            "bytes": 214574
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“物流分拣中心” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Logistics sorting center\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/#V12-02-03"
+      }
+    },
+    {
+      "id": "V12-02-04",
+      "slug": "v12-02-04-laser-cutting-sparks",
+      "parentPack": "VL-V12-02",
+      "parentPackSlug": "vl-v12-02-smart-production",
+      "domainId": "V12",
+      "subfamilyId": "V12-02",
+      "titleZh": "激光切割火花",
+      "titleEn": "Laser cutting sparks",
+      "altZh": "激光切割火花：智能产线主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Laser cutting sparks: AI-generated stock visual for the Smart production theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA02",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of laser cutting sparks, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273740,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#778588",
+          "#080E13",
+          "#344249",
+          "#0F1A23",
+          "#192026"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-02-04-master-1080p.mp4",
+            "sha256": "cb94afb7213bbae851bb7c033b5fb028cadc7d4a934565f71788a1fad8f3fbfe",
+            "bytes": 2583174
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-02-04-poster-1280.jpg",
+            "sha256": "51e912904c0e07398db8a347daedc31503eaaa4754f25c374c8c484a5767ac74",
+            "bytes": 202289
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“激光切割火花” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Laser cutting sparks\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/#V12-02-04"
+      }
+    },
+    {
+      "id": "V12-02-05",
+      "slug": "v12-02-05-cleanroom-workshop",
+      "parentPack": "VL-V12-02",
+      "parentPackSlug": "vl-v12-02-smart-production",
+      "domainId": "V12",
+      "subfamilyId": "V12-02",
+      "titleZh": "无尘车间",
+      "titleEn": "Cleanroom workshop",
+      "altZh": "无尘车间：智能产线主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Cleanroom workshop: AI-generated stock visual for the Smart production theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of cleanroom workshop, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273780,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1D2E36",
+          "#0D171E",
+          "#32464E",
+          "#4D6269",
+          "#819295"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-02-05-master-1080p.mp4",
+            "sha256": "39a17b1d2998f4a9440e33ca228f4a668550b682c512692aff4e79f3f973ecdc",
+            "bytes": 1870835
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-02-05-poster-1280.jpg",
+            "sha256": "205cc7fb1f70bc72d2963acae5e4fc02faea05f103e20cc73988d25a97d58134",
+            "bytes": 173285
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“无尘车间” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Cleanroom workshop\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/#V12-02-05"
+      }
+    }
+  ]
+}

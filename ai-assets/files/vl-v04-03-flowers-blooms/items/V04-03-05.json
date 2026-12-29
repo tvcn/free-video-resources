@@ -1,0 +1,142 @@
+{
+  "id": "V04-03-05",
+  "slug": "v04-03-05-lavender-field",
+  "parentPack": "VL-V04-03",
+  "parentPackSlug": "vl-v04-03-flowers-blooms",
+  "domainId": "V04",
+  "subfamilyId": "V04-03",
+  "titleZh": "薰衣草田",
+  "titleEn": "Lavender field",
+  "altZh": "薰衣草田：花卉与花境主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Lavender field: AI-generated stock visual for the Flowers & blooms theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO04"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA02",
+      "PA09",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of lavender field, lush natural flowers, crisp petals, soft natural light, shallow depth of field, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 265159,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#66605A",
+      "#3B3A44",
+      "#8E7E76",
+      "#B4989C",
+      "#D4B9BA"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-03-05-master-1080p.mp4",
+        "sha256": "075904017e49d2c0618544abfeec028a116f162ccf5b4abf1bcfe5e94f4130d6",
+        "bytes": 3952428
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-03-05-poster-1280.jpg",
+        "sha256": "f4fc33cc875633b54cdad3473ee52d64e470810810264008a9d4367b146a228e",
+        "bytes": 229728
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-03-05-vertical-1080x1920.mp4",
+        "sha256": "786b2af9955015ed33c4813b98e3d4146f509c94920f2301c844168ce276e8ad",
+        "bytes": 2260991
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“薰衣草田” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Lavender field\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-03-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-03-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-03-flowers-blooms/#V04-03-05"
+  }
+}

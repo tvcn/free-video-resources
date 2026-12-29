@@ -1,0 +1,131 @@
+{
+  "id": "V05-08-07",
+  "slug": "v05-08-07-flock-of-ducks",
+  "parentPack": "VL-V05-08",
+  "parentPackSlug": "vl-v05-08-farm-companion-animals",
+  "domainId": "V05",
+  "subfamilyId": "V05-08",
+  "titleZh": "鸭群",
+  "titleEn": "Flock of ducks",
+  "altZh": "鸭群：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Flock of ducks: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO02"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM01"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of flock of ducks, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 268088,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#503F2F",
+      "#23221B",
+      "#706148",
+      "#978863",
+      "#BEAD78"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V05-08-07-master-1080p.mp4",
+        "sha256": "c504e396de04166b5fcc206d722d303383d6df6622e40aff2b4d0c555d5c870a",
+        "bytes": 2106550
+      },
+      {
+        "role": "poster",
+        "name": "posters/V05-08-07-poster-1280.jpg",
+        "sha256": "e5d9fc0c376397b62260a29b07097609302283df8a0a36b54811ba22d3dfef95",
+        "bytes": 217749
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“鸭群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Flock of ducks\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-07/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-07/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07"
+  }
+}

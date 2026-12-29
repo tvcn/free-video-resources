@@ -1,0 +1,693 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V06-02",
+  "packSlug": "vl-v06-02-plant-macro",
+  "titleZh": "植物微距 · 微距与微观",
+  "titleEn": "Plant macro — Macro & micro",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V06-02-01",
+      "slug": "v06-02-01-flower-stamens-macro",
+      "parentPack": "VL-V06-02",
+      "parentPackSlug": "vl-v06-02-plant-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-02",
+      "titleZh": "花蕊微距",
+      "titleEn": "Flower stamens macro",
+      "altZh": "花蕊微距：植物微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flower stamens macro: AI-generated stock visual for the Plant macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO04",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA02",
+          "PA09",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flower stamens macro, extreme macro botanical detail, translucent backlight, dewdrops, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268292,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#3C4033",
+          "#A5A8A4",
+          "#837B61",
+          "#C3BFB2",
+          "#E5DCCD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-02-01-master-1080p.mp4",
+            "sha256": "bc986127be25dd0b92eed6a84881b2de0d5e4e6caa3272a9a8cb3f54a287cf8b",
+            "bytes": 1815802
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-02-01-poster-1280.jpg",
+            "sha256": "4bf003bc809559fd2a2875bc9087344170e10fa3d419da62ed205a2212d8a3f2",
+            "bytes": 146029
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-02-01-vertical-1080x1920.mp4",
+            "sha256": "5a7c4e9ca680b4093da44517875c45fa1c57388696fca47bd47f6ed2963da492",
+            "bytes": 1714672
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“花蕊微距” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flower stamens macro\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/#V06-02-01"
+      }
+    },
+    {
+      "id": "V06-02-02",
+      "slug": "v06-02-02-backlit-leaf-veins",
+      "parentPack": "VL-V06-02",
+      "parentPackSlug": "vl-v06-02-plant-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-02",
+      "titleZh": "叶脉逆光",
+      "titleEn": "Backlit leaf veins",
+      "altZh": "叶脉逆光：植物微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Backlit leaf veins: AI-generated stock visual for the Plant macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of backlit leaf veins, extreme macro botanical detail, translucent backlight, dewdrops, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268332,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#677B2D",
+          "#7A8B3A",
+          "#3C4A26",
+          "#8C994E",
+          "#ACB174"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-02-02-master-1080p.mp4",
+            "sha256": "82be3fbe947e9caf2669181224c569e9c678c840bafc8d4abebcc7027f8083af",
+            "bytes": 5957676
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-02-02-poster-1280.jpg",
+            "sha256": "e25a64108c7a6c69379bcc9d74d5d6e6e215517932b02924d2700f846047743c",
+            "bytes": 522754
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-02-02-vertical-1080x1920.mp4",
+            "sha256": "70c321a82759f0229544d1605fa97bc895cca187b92d89de7599a2af43e6deee",
+            "bytes": 4088317
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“叶脉逆光” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Backlit leaf veins\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/#V06-02-02"
+      }
+    },
+    {
+      "id": "V06-02-03",
+      "slug": "v06-02-03-dandelion-fluff",
+      "parentPack": "VL-V06-02",
+      "parentPackSlug": "vl-v06-02-plant-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-02",
+      "titleZh": "蒲公英绒毛",
+      "titleEn": "Dandelion fluff",
+      "altZh": "蒲公英绒毛：植物微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dandelion fluff: AI-generated stock visual for the Plant macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dandelion fluff, extreme macro botanical detail, translucent backlight, dewdrops, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268372,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#454332",
+          "#90856C",
+          "#BAAD94",
+          "#D5C8B2",
+          "#EBE1CF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-02-03-master-1080p.mp4",
+            "sha256": "ce24c3bfd9217574b60fb0203fe0f5c2e2cb89e2cfd0af5be9ec67d8756bc764",
+            "bytes": 4149674
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-02-03-poster-1280.jpg",
+            "sha256": "ee7f45819f0c4a8ecb728880f2ac143803a87023a520fa1386ea35e1735a64ed",
+            "bytes": 262954
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蒲公英绒毛” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dandelion fluff\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/#V06-02-03"
+      }
+    },
+    {
+      "id": "V06-02-04",
+      "slug": "v06-02-04-dew-on-moss",
+      "parentPack": "VL-V06-02",
+      "parentPackSlug": "vl-v06-02-plant-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-02",
+      "titleZh": "苔藓露珠",
+      "titleEn": "Dew on moss",
+      "altZh": "苔藓露珠：植物微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dew on moss: AI-generated stock visual for the Plant macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dew on moss, extreme macro botanical detail, translucent backlight, dewdrops, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268412,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#51543B",
+          "#2F3424",
+          "#7C744A",
+          "#AD9D64",
+          "#DACDA2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-02-04-master-1080p.mp4",
+            "sha256": "ffa20790a70995331e9bb78e923dfaae94f26211386eb173a2d9ea598e48e9de",
+            "bytes": 2345340
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-02-04-poster-1280.jpg",
+            "sha256": "3f540e911665b69164feca699ff7fd1c47f93fce08aa22b7d47f531a34ce6af4",
+            "bytes": 191360
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-02-04-vertical-1080x1920.mp4",
+            "sha256": "fe6614684824c8045b6b1685f2bbd4e2ac09f42b512d2efa61bf08959c4608ff",
+            "bytes": 2023823
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“苔藓露珠” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dew on moss\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/#V06-02-04"
+      }
+    },
+    {
+      "id": "V06-02-05",
+      "slug": "v06-02-05-seed-germinating-macro",
+      "parentPack": "VL-V06-02",
+      "parentPackSlug": "vl-v06-02-plant-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-02",
+      "titleZh": "种子发芽微距",
+      "titleEn": "Seed germinating macro",
+      "altZh": "种子发芽微距：植物微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Seed germinating macro: AI-generated stock visual for the Plant macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of seed germinating macro, extreme macro botanical detail, translucent backlight, dewdrops, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268452,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#5C5F4C",
+          "#7D8068",
+          "#3C372B",
+          "#A59F7A",
+          "#D0C99E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-02-05-master-1080p.mp4",
+            "sha256": "f276644785b1dd45c2134a053aeb2e6ef29f3a16a227a90c2c21e6be17f92c49",
+            "bytes": 1670650
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-02-05-poster-1280.jpg",
+            "sha256": "bf7de317f47283e6e1a4f6b8dd3aa87e4c4cff5afc89b308f7c13b984d9f03be",
+            "bytes": 138679
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-02-05-vertical-1080x1920.mp4",
+            "sha256": "5d63099eb068bb67d403658f5b52fe113c625e5235c226bc718004eb9d4020f7",
+            "bytes": 1958103
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“种子发芽微距” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Seed germinating macro\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-02-plant-macro/#V06-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-02-plant-macro/#V06-02-05"
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "V03-02-04",
+  "slug": "v03-02-04-tide-pool-on-a-rocky-shore",
+  "parentPack": "VL-V03-02",
+  "parentPackSlug": "vl-v03-02-coasts-underwater",
+  "domainId": "V03",
+  "subfamilyId": "V03-02",
+  "titleZh": "潮池",
+  "titleEn": "Tide pool on a rocky shore",
+  "altZh": "潮池：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Tide pool on a rocky shore: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of tide pool on a rocky shore, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 263787,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#191D18",
+      "#65868A",
+      "#BDD0D4",
+      "#594D35",
+      "#21474E"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-02-04-master-1080p.mp4",
+        "sha256": "41996d43e7ebce0e0d8662f10f204bc36073aa7d939730393a39f8afb6629365",
+        "bytes": 3327178
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-02-04-poster-1280.jpg",
+        "sha256": "86f1200e7a5c22974f4b0e261e4797f2b9cd144c528d143a579421400db1cdbd",
+        "bytes": 326710
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V03-02-04-vertical-1080x1920.mp4",
+        "sha256": "4692139a2cc4bb3e8c36e84a3d99992d03e5a5e92e337bfc277a4bb2c6565ce3",
+        "bytes": 2981558
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“潮池” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Tide pool on a rocky shore\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04"
+  }
+}

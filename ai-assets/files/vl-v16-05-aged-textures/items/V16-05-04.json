@@ -1,0 +1,141 @@
+{
+  "id": "V16-05-04",
+  "slug": "v16-05-04-moss-covered-stone-steps",
+  "parentPack": "VL-V16-05",
+  "parentPackSlug": "vl-v16-05-aged-textures",
+  "domainId": "V16",
+  "subfamilyId": "V16-05",
+  "titleZh": "苔痕石阶",
+  "titleEn": "Moss-covered stone steps",
+  "altZh": "苔痕石阶：复古与时间质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Moss-covered stone steps: AI-generated stock visual for the Aged textures theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of moss-covered stone steps, macro aged surface texture, patina and wear detail, soft side light, full-frame composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 277440,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#393D22",
+      "#1B1F0F",
+      "#63633D",
+      "#918D6C",
+      "#BAB398"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-05-04-master-1080p.mp4",
+        "sha256": "bc71a7159de9083e1baa364f058134342bc8d0450b66d7a5293c5d0d5cccdb9d",
+        "bytes": 2631246
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-05-04-poster-1280.jpg",
+        "sha256": "bc47ed875a5b6c3bb85cfdab0bdd716a8efcc38a65da4a1769f509a4af1f9dc4",
+        "bytes": 245283
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V16-05-04-vertical-1080x1920.mp4",
+        "sha256": "ef3d01b251fc184ceb37f6c3e6d01d4b6329144579401333f48bbf6264efaa68",
+        "bytes": 2454493
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“苔痕石阶” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-05-aged-textures/#V16-05-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Moss-covered stone steps\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-05-aged-textures/#V16-05-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-05-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-05-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-05-aged-textures/#V16-05-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-05-aged-textures/#V16-05-04"
+  }
+}

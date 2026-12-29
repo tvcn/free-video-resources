@@ -1,0 +1,137 @@
+{
+  "id": "V03-03-01",
+  "slug": "v03-03-01-wide-curtain-waterfall",
+  "parentPack": "VL-V03-03",
+  "parentPackSlug": "vl-v03-03-waterfalls-streams",
+  "domainId": "V03",
+  "subfamilyId": "V03-03",
+  "titleZh": "宽幅瀑布",
+  "titleEn": "Wide curtain waterfall",
+  "altZh": "宽幅瀑布：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Wide curtain waterfall: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of wide curtain waterfall, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 263852,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#1B2016",
+      "#3B493E",
+      "#5B7579",
+      "#8FA2A5",
+      "#C1CFD5"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-03-01-master-1080p.mp4",
+        "sha256": "d80e24605ad361291ea55460acc3f7999adc116ea202e0ce648ec3c2a8a739f6",
+        "bytes": 3668978
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-03-01-poster-1280.jpg",
+        "sha256": "9019bc93e9eec8d03094f35002e6dff23468ef50f073de1b7792dad2123c913c",
+        "bytes": 249076
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V03-03-01-vertical-1080x1920.mp4",
+        "sha256": "6b2d4c01d059ff719b5421d3475c5831a108fa0a304effc83086f4960dbbb174",
+        "bytes": 2693349
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“宽幅瀑布” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Wide curtain waterfall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01"
+  }
+}

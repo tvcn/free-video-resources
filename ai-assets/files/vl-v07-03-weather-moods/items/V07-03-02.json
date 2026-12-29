@@ -1,0 +1,136 @@
+{
+  "id": "V07-03-02",
+  "slug": "v07-03-02-wet-street-after-rain",
+  "parentPack": "VL-V07-03",
+  "parentPackSlug": "vl-v07-03-weather-moods",
+  "domainId": "V07",
+  "subfamilyId": "V07-03",
+  "titleZh": "雨后湿润街道",
+  "titleEn": "Wet street after rain",
+  "altZh": "雨后湿润街道：气象氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Wet street after rain: AI-generated stock visual for the Weather moods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03",
+      "MO08",
+      "MO09"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04",
+      "PA03",
+      "PA12"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of wet street after rain, evocative natural atmosphere, fine mist or rain detail, cinematic color, clean frame, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269331,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#826F4A",
+      "#D2BD9A",
+      "#1A1D11",
+      "#53482C",
+      "#363621"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-03-02-master-1080p.mp4",
+        "sha256": "b1f5eaefe0eddb21d359b8d38740d6c854349938b831043caf61023eb65379ed",
+        "bytes": 2600347
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-03-02-poster-1280.jpg",
+        "sha256": "8091f4890991678b76224dd1a3b0c6ce2ed07d3ee2431a89d97b7b1625f9396a",
+        "bytes": 170696
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雨后湿润街道” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-03-weather-moods/#V07-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Wet street after rain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-03-weather-moods/#V07-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-03-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-03-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-03-weather-moods/#V07-03-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-03-weather-moods/#V07-03-02"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "V03-02-02",
+  "slug": "v03-02-02-white-sand-beach-and-turquoise-sea",
+  "parentPack": "VL-V03-02",
+  "parentPackSlug": "vl-v03-02-coasts-underwater",
+  "domainId": "V03",
+  "subfamilyId": "V03-02",
+  "titleZh": "白沙滩碧海",
+  "titleEn": "White sand beach and turquoise sea",
+  "altZh": "白沙滩碧海：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "White sand beach and turquoise sea: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO06",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05",
+      "SE02"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of white sand beach and turquoise sea, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 263707,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#99B0AD",
+      "#D7CABB",
+      "#4794A0",
+      "#BAC3BD",
+      "#E4DECF"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-02-02-master-1080p.mp4",
+        "sha256": "fd41c4b89cbdd5a9da8410f675a6de74a27e7824bdc5a29a0318bb5337b6c9dd",
+        "bytes": 2921148
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-02-02-poster-1280.jpg",
+        "sha256": "b5874beb4c23c4549177c9c48a5811f182691ef3314e1de48cee918e21bcd3a1",
+        "bytes": 231963
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“白沙滩碧海” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"White sand beach and turquoise sea\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02"
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V15-04",
+  "packSlug": "vl-v15-04-dining-tables",
+  "titleZh": "餐桌与宴席 · 食物、饮品与餐桌",
+  "titleEn": "Dining tables — Food, drinks & table",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V15-04-01",
+      "slug": "v15-04-01-chinese-round-table-dishes",
+      "parentPack": "VL-V15-04",
+      "parentPackSlug": "vl-v15-04-dining-tables",
+      "domainId": "V15",
+      "subfamilyId": "V15-04",
+      "titleZh": "中式圆桌菜肴",
+      "titleEn": "Chinese round table dishes",
+      "altZh": "中式圆桌菜肴：餐桌与宴席主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Chinese round table dishes: AI-generated stock visual for the Dining tables theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of chinese round table dishes, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276432,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#705136",
+          "#261B10",
+          "#9F896A",
+          "#C6BBA3",
+          "#E7E0D3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-04-01-master-1080p.mp4",
+            "sha256": "e062269bcda7e068eecc98edc6f97c878cd5ecc09439af1929f0566421276f7e",
+            "bytes": 3338279
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-04-01-poster-1280.jpg",
+            "sha256": "ebc0baf37d508fc090c2f70d61ef21189e2dffb050118c8e69b3ea31b66256e3",
+            "bytes": 236300
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“中式圆桌菜肴” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Chinese round table dishes\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-04-dining-tables/#V15-04-01"
+      }
+    },
+    {
+      "id": "V15-04-02",
+      "slug": "v15-04-02-western-long-table-still-life",
+      "parentPack": "VL-V15-04",
+      "parentPackSlug": "vl-v15-04-dining-tables",
+      "domainId": "V15",
+      "subfamilyId": "V15-04",
+      "titleZh": "西式长桌静物",
+      "titleEn": "Western long table still life",
+      "altZh": "西式长桌静物：餐桌与宴席主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Western long table still life: AI-generated stock visual for the Dining tables theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of western long table still life, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276472,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#867050",
+          "#20170A",
+          "#C9C0AC",
+          "#685032",
+          "#54341C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-04-02-master-1080p.mp4",
+            "sha256": "fbeb8f7684a514677adec31f3070f0d1977e71681280bb570828a4b9ff2b61c5",
+            "bytes": 2484938
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-04-02-poster-1280.jpg",
+            "sha256": "ec324557af82a3e6227c3d98775608de876cfe35fb71e288bf857f4b4e1239f6",
+            "bytes": 265897
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“西式长桌静物” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Western long table still life\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-04-dining-tables/#V15-04-02"
+      }
+    },
+    {
+      "id": "V15-04-03",
+      "slug": "v15-04-03-picnic-setting",
+      "parentPack": "VL-V15-04",
+      "parentPackSlug": "vl-v15-04-dining-tables",
+      "domainId": "V15",
+      "subfamilyId": "V15-04",
+      "titleZh": "野餐布景",
+      "titleEn": "Picnic setting",
+      "altZh": "野餐布景：餐桌与宴席主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Picnic setting: AI-generated stock visual for the Dining tables theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of picnic setting, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276512,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#7A502D",
+          "#332710",
+          "#A38A5D",
+          "#C8B68D",
+          "#E5DBC7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-04-03-master-1080p.mp4",
+            "sha256": "9fba23c6d0b6cfef2cad624660f833ddb95d6f669ee0538eb277da00df769f06",
+            "bytes": 2892318
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-04-03-poster-1280.jpg",
+            "sha256": "9b4c73533c65a5db46c1bcbe4b2cff9fdaa43e1d70243897003befbe7c57c61e",
+            "bytes": 272173
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“野餐布景” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Picnic setting\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-04-dining-tables/#V15-04-03"
+      }
+    },
+    {
+      "id": "V15-04-04",
+      "slug": "v15-04-04-breakfast-table",
+      "parentPack": "VL-V15-04",
+      "parentPackSlug": "vl-v15-04-dining-tables",
+      "domainId": "V15",
+      "subfamilyId": "V15-04",
+      "titleZh": "早餐桌面",
+      "titleEn": "Breakfast table",
+      "altZh": "早餐桌面：餐桌与宴席主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Breakfast table: AI-generated stock visual for the Dining tables theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of breakfast table, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276552,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#28190D",
+          "#6E4A2E",
+          "#A2845D",
+          "#C1AB84",
+          "#DED5C1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-04-04-master-1080p.mp4",
+            "sha256": "a5099769f267121833554ffefd4c3d6647f861edf3fe4d75e92290bb718bcba8",
+            "bytes": 2990313
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-04-04-poster-1280.jpg",
+            "sha256": "5e124ceb69171bcba1cd7b0176ce559700026b82ded92d090a5db4781518d055",
+            "bytes": 239548
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“早餐桌面” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Breakfast table\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-04-dining-tables/#V15-04-04"
+      }
+    },
+    {
+      "id": "V15-04-05",
+      "slug": "v15-04-05-festive-dining-table",
+      "parentPack": "VL-V15-04",
+      "parentPackSlug": "vl-v15-04-dining-tables",
+      "domainId": "V15",
+      "subfamilyId": "V15-04",
+      "titleZh": "节庆餐桌",
+      "titleEn": "Festive dining table",
+      "altZh": "节庆餐桌：餐桌与宴席主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Festive dining table: AI-generated stock visual for the Dining tables theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO04"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of festive dining table, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276592,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2E1D0C",
+          "#70492B",
+          "#A0815B",
+          "#C3B391",
+          "#E6D9C3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-04-05-master-1080p.mp4",
+            "sha256": "4e064c4b9e895ef94ba819d5b7020fe3c4e896c10b9fe4fca80b6ad9bc65f2c7",
+            "bytes": 2574958
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-04-05-poster-1280.jpg",
+            "sha256": "97b9af42456a788ab86df9aa0dd1bf53777df21c1592f5442b5c3d0fb58adaaa",
+            "bytes": 264843
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“节庆餐桌” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Festive dining table\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-04-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-04-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-04-dining-tables/#V15-04-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-04-dining-tables/#V15-04-05"
+      }
+    }
+  ]
+}

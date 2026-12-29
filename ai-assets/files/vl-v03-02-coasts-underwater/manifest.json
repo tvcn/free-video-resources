@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V03-02",
+  "packSlug": "vl-v03-02-coasts-underwater",
+  "titleZh": "海岸与海底 · 海洋、水体与水文",
+  "titleEn": "Coasts & underwater — Ocean, water & hydrology",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V03-02-01",
+      "slug": "v03-02-01-shoreline-wave-lines-on-a-beach",
+      "parentPack": "VL-V03-02",
+      "parentPackSlug": "vl-v03-02-coasts-underwater",
+      "domainId": "V03",
+      "subfamilyId": "V03-02",
+      "titleZh": "沙滩浪线",
+      "titleEn": "Shoreline wave lines on a beach",
+      "altZh": "沙滩浪线：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Shoreline wave lines on a beach: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO06",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE02"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of shoreline wave lines on a beach, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263667,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#3B5753",
+          "#61807F",
+          "#93A7A6",
+          "#C2C4BC",
+          "#EADFD1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-02-01-master-1080p.mp4",
+            "sha256": "4218e96acda834c7d52fc69c9d73b2bb79cf2d168ee45ec38211679e636f6183",
+            "bytes": 2469027
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-02-01-poster-1280.jpg",
+            "sha256": "7dc55619217d6e104c603ea9aedb7a92bb98a43c73232df536b205a92e35bbd6",
+            "bytes": 253545
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-02-01-vertical-1080x1920.mp4",
+            "sha256": "6a72d5c71ac68d493a91b85df5975702532cd65104633413ba6b84aee20cee7e",
+            "bytes": 2592726
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“沙滩浪线” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Shoreline wave lines on a beach\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-01"
+      }
+    },
+    {
+      "id": "V03-02-02",
+      "slug": "v03-02-02-white-sand-beach-and-turquoise-sea",
+      "parentPack": "VL-V03-02",
+      "parentPackSlug": "vl-v03-02-coasts-underwater",
+      "domainId": "V03",
+      "subfamilyId": "V03-02",
+      "titleZh": "白沙滩碧海",
+      "titleEn": "White sand beach and turquoise sea",
+      "altZh": "白沙滩碧海：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "White sand beach and turquoise sea: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO06",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE02"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of white sand beach and turquoise sea, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263707,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#99B0AD",
+          "#D7CABB",
+          "#4794A0",
+          "#BAC3BD",
+          "#E4DECF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-02-02-master-1080p.mp4",
+            "sha256": "fd41c4b89cbdd5a9da8410f675a6de74a27e7824bdc5a29a0318bb5337b6c9dd",
+            "bytes": 2921148
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-02-02-poster-1280.jpg",
+            "sha256": "b5874beb4c23c4549177c9c48a5811f182691ef3314e1de48cee918e21bcd3a1",
+            "bytes": 231963
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“白沙滩碧海” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"White sand beach and turquoise sea\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-02"
+      }
+    },
+    {
+      "id": "V03-02-03",
+      "slug": "v03-02-03-fjord-with-steep-cliffs",
+      "parentPack": "VL-V03-02",
+      "parentPackSlug": "vl-v03-02-coasts-underwater",
+      "domainId": "V03",
+      "subfamilyId": "V03-02",
+      "titleZh": "峡湾",
+      "titleEn": "Fjord with steep cliffs",
+      "altZh": "峡湾：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fjord with steep cliffs: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fjord with steep cliffs, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263747,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#142928",
+          "#27464A",
+          "#4D7B82",
+          "#D8DFE0",
+          "#8DB5C4"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-02-03-master-1080p.mp4",
+            "sha256": "aa1dd848de4ae278d3921cef2af29a71fe10811480f47da5dd5bf320bc53f5b4",
+            "bytes": 3255136
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-02-03-poster-1280.jpg",
+            "sha256": "7c43165e74cb1a79280b18672cafc7570a8366f025772f389e56d00b33997020",
+            "bytes": 228872
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-02-03-vertical-1080x1920.mp4",
+            "sha256": "79737c54fce14b066ead2f9b63e12534388458feb2f9697689f915efd2a57534",
+            "bytes": 2177023
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“峡湾” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fjord with steep cliffs\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-03"
+      }
+    },
+    {
+      "id": "V03-02-04",
+      "slug": "v03-02-04-tide-pool-on-a-rocky-shore",
+      "parentPack": "VL-V03-02",
+      "parentPackSlug": "vl-v03-02-coasts-underwater",
+      "domainId": "V03",
+      "subfamilyId": "V03-02",
+      "titleZh": "潮池",
+      "titleEn": "Tide pool on a rocky shore",
+      "altZh": "潮池：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tide pool on a rocky shore: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tide pool on a rocky shore, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263787,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#191D18",
+          "#65868A",
+          "#BDD0D4",
+          "#594D35",
+          "#21474E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-02-04-master-1080p.mp4",
+            "sha256": "41996d43e7ebce0e0d8662f10f204bc36073aa7d939730393a39f8afb6629365",
+            "bytes": 3327178
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-02-04-poster-1280.jpg",
+            "sha256": "86f1200e7a5c22974f4b0e261e4797f2b9cd144c528d143a579421400db1cdbd",
+            "bytes": 326710
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-02-04-vertical-1080x1920.mp4",
+            "sha256": "4692139a2cc4bb3e8c36e84a3d99992d03e5a5e92e337bfc277a4bb2c6565ce3",
+            "bytes": 2981558
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“潮池” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tide pool on a rocky shore\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-04"
+      }
+    },
+    {
+      "id": "V03-02-05",
+      "slug": "v03-02-05-coral-reef-underwater",
+      "parentPack": "VL-V03-02",
+      "parentPackSlug": "vl-v03-02-coasts-underwater",
+      "domainId": "V03",
+      "subfamilyId": "V03-02",
+      "titleZh": "珊瑚礁",
+      "titleEn": "Coral reef underwater",
+      "altZh": "珊瑚礁：海岸与海底主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Coral reef underwater: AI-generated stock visual for the Coasts & underwater theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of coral reef underwater, crystal clear water, natural coastal or underwater light, vivid but natural colors, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263827,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3A5650",
+          "#537C74",
+          "#1C201C",
+          "#E1D3BD",
+          "#6FA4A7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-02-05-master-1080p.mp4",
+            "sha256": "c60cd7038982447870d44244b9e6bdb7b3014d2fd809b29ee8415b5c91df4274",
+            "bytes": 3676078
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-02-05-poster-1280.jpg",
+            "sha256": "cde828c2bb0443de6d5dac3a5f2b921dc9e19153320988855756d46727b060d5",
+            "bytes": 311064
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“珊瑚礁” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Coral reef underwater\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-02-coasts-underwater/#V03-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-02-coasts-underwater/#V03-02-05"
+      }
+    }
+  ]
+}

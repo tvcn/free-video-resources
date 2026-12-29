@@ -1,0 +1,131 @@
+{
+  "id": "V10-05-02",
+  "slug": "v10-05-02-boat-wake-on-the-sea",
+  "parentPack": "VL-V10-05",
+  "parentPackSlug": "vl-v10-05-transport-light-trails",
+  "domainId": "V10",
+  "subfamilyId": "V10-05",
+  "titleZh": "船迹海面",
+  "titleEn": "Boat wake on the sea",
+  "altZh": "船迹海面：交通光迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Boat wake on the sea: AI-generated stock visual for the Transport light trails theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12",
+      "MO01"
+    ],
+    "palettes": [
+      "PA03",
+      "PA08"
+    ],
+    "time": [
+      "T07",
+      "T10"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM07",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M06",
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of boat wake on the sea, long exposure light trails, clean night scene, smooth flowing lines, no readable signs, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 272587,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#556674",
+      "#8D96A0",
+      "#172935",
+      "#29455D",
+      "#3C4E5D"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V10-05-02-master-1080p.mp4",
+        "sha256": "1cb7d1d2b2a9365061b4317d3135e75fea556ac8629b180331a7ac57f0f56506",
+        "bytes": 2050539
+      },
+      {
+        "role": "poster",
+        "name": "posters/V10-05-02-poster-1280.jpg",
+        "sha256": "92ddfc56da88d4e0cdc494621ce486f93890d124dc88663d6c817ea1c356af27",
+        "bytes": 138418
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“船迹海面” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-05-transport-light-trails/#V10-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Boat wake on the sea\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-05-transport-light-trails/#V10-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-05-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-05-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v10-05-transport-light-trails/#V10-05-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-05-transport-light-trails/#V10-05-02"
+  }
+}

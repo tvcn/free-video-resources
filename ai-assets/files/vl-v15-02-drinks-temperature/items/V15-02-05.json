@@ -1,0 +1,128 @@
+{
+  "id": "V15-02-05",
+  "slug": "v15-02-05-milk-swirling-into-coffee",
+  "parentPack": "VL-V15-02",
+  "parentPackSlug": "vl-v15-02-drinks-temperature",
+  "domainId": "V15",
+  "subfamilyId": "V15-02",
+  "titleZh": "牛奶旋入",
+  "titleEn": "Milk swirling into coffee",
+  "altZh": "牛奶旋入：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Milk swirling into coffee: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO05"
+    ],
+    "palettes": [
+      "PA01",
+      "PA09"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH04",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of milk swirling into coffee, editorial beverage photography, glass texture and steam or bubbles, clean background, no logos or text, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276185,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#84725C",
+      "#ADA089",
+      "#4A2E17",
+      "#C8BCA6",
+      "#E2D6BE"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V15-02-05-master-1080p.mp4",
+        "sha256": "f3bc973ddc7d3c1f5692c25c6298a4b65d4c8aa42691fee7b569f8702eccaaab",
+        "bytes": 1749101
+      },
+      {
+        "role": "poster",
+        "name": "posters/V15-02-05-poster-1280.jpg",
+        "sha256": "852ebd446bf0210883791ce138d26e7328ad20a87901bf27dab8b691246474ba",
+        "bytes": 121615
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“牛奶旋入” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Milk swirling into coffee\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05"
+  }
+}

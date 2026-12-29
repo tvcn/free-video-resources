@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V14-01",
+  "packSlug": "vl-v14-01-solar-system",
+  "titleZh": "恒星与太阳系 · 太空、星球与宇宙",
+  "titleEn": "Solar system — Space, planets & cosmos",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V14-01-01",
+      "slug": "v14-01-01-sun-corona-and-solar-flare",
+      "parentPack": "VL-V14-01",
+      "parentPackSlug": "vl-v14-01-solar-system",
+      "domainId": "V14",
+      "subfamilyId": "V14-01",
+      "titleZh": "太阳日冕耀斑",
+      "titleEn": "Sun corona and solar flare",
+      "altZh": "太阳日冕耀斑：恒星与太阳系主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sun corona and solar flare: AI-generated stock visual for the Solar system theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T11"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sun corona and solar flare, artistic astrophotography visualization, deep black space, physically plausible colors and structure, no labels or logos, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274915,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#211B1A",
+          "#0D1014",
+          "#03080D",
+          "#8E6246",
+          "#060C11"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-01-01-master-1080p.mp4",
+            "sha256": "937c400aee37d8f6f07aa50960db68393c4def8741f08a539e1060dc201e68cf",
+            "bytes": 2399047
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-01-01-poster-1280.jpg",
+            "sha256": "ccda04fa3168c91db16362dd7a93854cdd5a37f225403eae8d275a33e9a99fea",
+            "bytes": 104736
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-01-01-vertical-1080x1920.mp4",
+            "sha256": "8c3d05773a557f02a222d750be2569bdb6027d44a243a84c691c3a94c85ad880",
+            "bytes": 2047339
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“太阳日冕耀斑” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sun corona and solar flare\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-01-solar-system/#V14-01-01"
+      }
+    },
+    {
+      "id": "V14-01-02",
+      "slug": "v14-01-02-lunar-surface",
+      "parentPack": "VL-V14-01",
+      "parentPackSlug": "vl-v14-01-solar-system",
+      "domainId": "V14",
+      "subfamilyId": "V14-01",
+      "titleZh": "月球表面",
+      "titleEn": "Lunar surface",
+      "altZh": "月球表面：恒星与太阳系主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Lunar surface: AI-generated stock visual for the Solar system theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of lunar surface, artistic astrophotography visualization, deep black space, physically plausible colors and structure, no labels or logos, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274955,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#363C3F",
+          "#8C8D86",
+          "#030609",
+          "#060B10",
+          "#131B20"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-01-02-master-1080p.mp4",
+            "sha256": "2ba8cafd88449dfdbce8866002fd5837d981ee736ede42360fc06ea926c81ad2",
+            "bytes": 2889366
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-01-02-poster-1280.jpg",
+            "sha256": "97b6c884bccf1f33418be869874c8e499a799a27a8f7a3a093176bdd83713f9b",
+            "bytes": 158321
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-01-02-vertical-1080x1920.mp4",
+            "sha256": "d97c4bc02fef12d989145b2c06222dc439e24809577de00af23be3a24457758a",
+            "bytes": 1918767
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“月球表面” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Lunar surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-01-solar-system/#V14-01-02"
+      }
+    },
+    {
+      "id": "V14-01-03",
+      "slug": "v14-01-03-martian-terrain",
+      "parentPack": "VL-V14-01",
+      "parentPackSlug": "vl-v14-01-solar-system",
+      "domainId": "V14",
+      "subfamilyId": "V14-01",
+      "titleZh": "火星地貌",
+      "titleEn": "Martian terrain",
+      "altZh": "火星地貌：恒星与太阳系主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Martian terrain: AI-generated stock visual for the Solar system theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA04",
+          "PA06"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of martian terrain, artistic astrophotography visualization, deep black space, physically plausible colors and structure, no labels or logos, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274995,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1E1C1C",
+          "#0B1418",
+          "#453028",
+          "#7D4C33",
+          "#A46843"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-01-03-master-1080p.mp4",
+            "sha256": "ae47d97a78701c4f21dc7830616f5a686a7d8e20e4f162aea2218eb3e5676a82",
+            "bytes": 3200982
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-01-03-poster-1280.jpg",
+            "sha256": "b1d048e051430c9fd4d4b391448f266a324aac7f09bae81ff93af373d8bb002d",
+            "bytes": 267067
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“火星地貌” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Martian terrain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-01-solar-system/#V14-01-03"
+      }
+    },
+    {
+      "id": "V14-01-04",
+      "slug": "v14-01-04-jupiter-storms",
+      "parentPack": "VL-V14-01",
+      "parentPackSlug": "vl-v14-01-solar-system",
+      "domainId": "V14",
+      "subfamilyId": "V14-01",
+      "titleZh": "木星风暴",
+      "titleEn": "Jupiter storms",
+      "altZh": "木星风暴：恒星与太阳系主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Jupiter storms: AI-generated stock visual for the Solar system theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01",
+          "MO09",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA04",
+          "PA06",
+          "PA12"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of jupiter storms, artistic astrophotography visualization, deep black space, physically plausible colors and structure, no labels or logos, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275035,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#03070D",
+          "#02060A",
+          "#6E6259",
+          "#10151C",
+          "#B2A89E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-01-04-master-1080p.mp4",
+            "sha256": "f51456c35685523456002439c00d6609b2fb35f5528025c44da41412015cf295",
+            "bytes": 2540648
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-01-04-poster-1280.jpg",
+            "sha256": "70f1828417e1d7c7bbf2983dc001de4f67884f6ee7a70891e9129eaf5039af81",
+            "bytes": 117211
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-01-04-vertical-1080x1920.mp4",
+            "sha256": "cf1c01d44238143d918f3d2b34327957b1bd93d22f28812d59d3542f0b0119e1",
+            "bytes": 2104994
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“木星风暴” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Jupiter storms\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-01-solar-system/#V14-01-04"
+      }
+    },
+    {
+      "id": "V14-01-05",
+      "slug": "v14-01-05-saturn-rings",
+      "parentPack": "VL-V14-01",
+      "parentPackSlug": "vl-v14-01-solar-system",
+      "domainId": "V14",
+      "subfamilyId": "V14-01",
+      "titleZh": "土星环",
+      "titleEn": "Saturn rings",
+      "altZh": "土星环：恒星与太阳系主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Saturn rings: AI-generated stock visual for the Solar system theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of saturn rings, artistic astrophotography visualization, deep black space, physically plausible colors and structure, no labels or logos, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275075,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#040607",
+          "#928267",
+          "#36332B",
+          "#0E0F0D",
+          "#060B0E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-01-05-master-1080p.mp4",
+            "sha256": "2ddad72e855b6db78dede12b9fe9bf16ac783f4f0c8d79bbee9b41877ad56673",
+            "bytes": 1755496
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-01-05-poster-1280.jpg",
+            "sha256": "90eca5bc06be225e95c403c3e60d56b95045da5291afa85e33ebd9f440cdb321",
+            "bytes": 120410
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-01-05-vertical-1080x1920.mp4",
+            "sha256": "4926d05a2082bf190b75575b45d35572a84c51a42a5a4b6feb870763e7b01f8e",
+            "bytes": 2117517
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“土星环” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Saturn rings\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-01-solar-system/#V14-01-05"
+      }
+    },
+    {
+      "id": "V14-01-06",
+      "slug": "v14-01-06-comet",
+      "parentPack": "VL-V14-01",
+      "parentPackSlug": "vl-v14-01-solar-system",
+      "domainId": "V14",
+      "subfamilyId": "V14-01",
+      "titleZh": "彗星",
+      "titleEn": "Comet",
+      "altZh": "彗星：恒星与太阳系主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Comet: AI-generated stock visual for the Solar system theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06",
+          "PA12"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of comet, artistic astrophotography visualization, deep black space, physically plausible colors and structure, no labels or logos, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275115,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0A1013",
+          "#060A0A",
+          "#161E24",
+          "#323C44",
+          "#7C8088"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-01-06-master-1080p.mp4",
+            "sha256": "040579648c8f2602f212e968d1a6b6345f16cb9294bc518bb1790d59a680f6d5",
+            "bytes": 2815612
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-01-06-poster-1280.jpg",
+            "sha256": "0e3aa6fccbe1035d0b7eb76c6d99d42e42fafe7eb359c1127d4b2ddd03725147",
+            "bytes": 157556
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“彗星” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Comet\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-01-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-01-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-01-solar-system/#V14-01-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-01-solar-system/#V14-01-06"
+      }
+    }
+  ]
+}

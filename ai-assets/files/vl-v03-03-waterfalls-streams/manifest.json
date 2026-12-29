@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V03-03",
+  "packSlug": "vl-v03-03-waterfalls-streams",
+  "titleZh": "瀑布与溪流 · 海洋、水体与水文",
+  "titleEn": "Waterfalls & streams — Ocean, water & hydrology",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V03-03-01",
+      "slug": "v03-03-01-wide-curtain-waterfall",
+      "parentPack": "VL-V03-03",
+      "parentPackSlug": "vl-v03-03-waterfalls-streams",
+      "domainId": "V03",
+      "subfamilyId": "V03-03",
+      "titleZh": "宽幅瀑布",
+      "titleEn": "Wide curtain waterfall",
+      "altZh": "宽幅瀑布：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Wide curtain waterfall: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of wide curtain waterfall, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263852,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#1B2016",
+          "#3B493E",
+          "#5B7579",
+          "#8FA2A5",
+          "#C1CFD5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-03-01-master-1080p.mp4",
+            "sha256": "d80e24605ad361291ea55460acc3f7999adc116ea202e0ce648ec3c2a8a739f6",
+            "bytes": 3668978
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-03-01-poster-1280.jpg",
+            "sha256": "9019bc93e9eec8d03094f35002e6dff23468ef50f073de1b7792dad2123c913c",
+            "bytes": 249076
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-03-01-vertical-1080x1920.mp4",
+            "sha256": "6b2d4c01d059ff719b5421d3475c5831a108fa0a304effc83086f4960dbbb174",
+            "bytes": 2693349
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“宽幅瀑布” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Wide curtain waterfall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-01"
+      }
+    },
+    {
+      "id": "V03-03-02",
+      "slug": "v03-03-02-silky-long-exposure-waterfall",
+      "parentPack": "VL-V03-03",
+      "parentPackSlug": "vl-v03-03-waterfalls-streams",
+      "domainId": "V03",
+      "subfamilyId": "V03-03",
+      "titleZh": "丝绢瀑布",
+      "titleEn": "Silky long-exposure waterfall",
+      "altZh": "丝绢瀑布：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Silky long-exposure waterfall: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of silky long-exposure waterfall, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263892,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#343F35",
+          "#121610",
+          "#89B2C5",
+          "#617B7E",
+          "#B7D2E0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-03-02-master-1080p.mp4",
+            "sha256": "fdb74565683ecb62e9da7715f3302941215f40eb99a9b0321f04bbf1033f6e07",
+            "bytes": 2923077
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-03-02-poster-1280.jpg",
+            "sha256": "a512d97268dc8ac54b68ffea12c7a8af4550da708cbca2a1d1a3978e618c8f3d",
+            "bytes": 251296
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-03-02-vertical-1080x1920.mp4",
+            "sha256": "d5ce946b8686501ddea8d9fb01bc7ef7f1eedcc8f83892c63ebf523e7fb6f044",
+            "bytes": 2572104
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“丝绢瀑布” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Silky long-exposure waterfall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-02"
+      }
+    },
+    {
+      "id": "V03-03-03",
+      "slug": "v03-03-03-alpine-snowmelt-stream",
+      "parentPack": "VL-V03-03",
+      "parentPackSlug": "vl-v03-03-waterfalls-streams",
+      "domainId": "V03",
+      "subfamilyId": "V03-03",
+      "titleZh": "高山融雪溪",
+      "titleEn": "Alpine snowmelt stream",
+      "altZh": "高山融雪溪：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Alpine snowmelt stream: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO09",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of alpine snowmelt stream, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263932,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#141910",
+          "#3A4335",
+          "#687A75",
+          "#98ACB2",
+          "#CED5DA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-03-03-master-1080p.mp4",
+            "sha256": "13cd016e1bc99a3fe75ea1c3a4689a5d1bae793338d72b088bf8112422f29406",
+            "bytes": 2779236
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-03-03-poster-1280.jpg",
+            "sha256": "a3738298cfa14bd13f6735aeee872684933e36a9f6c2e429ce5bb39df3784004",
+            "bytes": 288496
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“高山融雪溪” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Alpine snowmelt stream\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-03"
+      }
+    },
+    {
+      "id": "V03-03-04",
+      "slug": "v03-03-04-forest-creek",
+      "parentPack": "VL-V03-03",
+      "parentPackSlug": "vl-v03-03-waterfalls-streams",
+      "domainId": "V03",
+      "subfamilyId": "V03-03",
+      "titleZh": "林间溪流",
+      "titleEn": "Forest creek",
+      "altZh": "林间溪流：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Forest creek: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO07",
+          "MO02"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of forest creek, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263972,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#353F31",
+          "#171C12",
+          "#576A61",
+          "#87A2A8",
+          "#BBCAD3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-03-04-master-1080p.mp4",
+            "sha256": "5d62502592644b07be402d64bb05d1388454cda725177e5f0dcb508e30ad8755",
+            "bytes": 3087004
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-03-04-poster-1280.jpg",
+            "sha256": "53b9c5f1d36b4004bb5180fd160c138d4de88cf825fb67b6903cc22558a6f3b6",
+            "bytes": 276892
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-03-04-vertical-1080x1920.mp4",
+            "sha256": "64f61582e490fa0e39a21e18453ba068a9a5248e3b95128fefb9af456c009010",
+            "bytes": 2553393
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“林间溪流” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Forest creek\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-04"
+      }
+    },
+    {
+      "id": "V03-03-05",
+      "slug": "v03-03-05-tiered-cascade-waterfall",
+      "parentPack": "VL-V03-03",
+      "parentPackSlug": "vl-v03-03-waterfalls-streams",
+      "domainId": "V03",
+      "subfamilyId": "V03-03",
+      "titleZh": "叠瀑",
+      "titleEn": "Tiered cascade waterfall",
+      "altZh": "叠瀑：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tiered cascade waterfall: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tiered cascade waterfall, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 264012,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#212114",
+          "#424A3E",
+          "#5B6E6E",
+          "#81949D",
+          "#B4C6D3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-03-05-master-1080p.mp4",
+            "sha256": "1f4d99f74c8106589e5ff10a41e25848e5d9043cf513812b79aa431fd8de2846",
+            "bytes": 3662239
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-03-05-poster-1280.jpg",
+            "sha256": "5c76e84bbf273c198b77542c04e94463790ae3b68e24c28d452b02c6f1007bce",
+            "bytes": 279228
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V03-03-05-vertical-1080x1920.mp4",
+            "sha256": "b906ac40090e1727e38d5b5dba21399cded75d71fe29d798f4bcb9bd7ba22d43",
+            "bytes": 2907432
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“叠瀑” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tiered cascade waterfall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-05"
+      }
+    },
+    {
+      "id": "V03-03-06",
+      "slug": "v03-03-06-frozen-ice-waterfall",
+      "parentPack": "VL-V03-03",
+      "parentPackSlug": "vl-v03-03-waterfalls-streams",
+      "domainId": "V03",
+      "subfamilyId": "V03-03",
+      "titleZh": "冰瀑",
+      "titleEn": "Frozen ice waterfall",
+      "altZh": "冰瀑：瀑布与溪流主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Frozen ice waterfall: AI-generated stock visual for the Waterfalls & streams theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO05",
+          "MO09",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA04",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of frozen ice waterfall, flowing fresh water, soft silky or lively motion feel, mossy rocks, forest or mountain setting, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 264052,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#171B13",
+          "#61726D",
+          "#98B5C2",
+          "#434532",
+          "#263735"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V03-03-06-master-1080p.mp4",
+            "sha256": "d66482e11c4c4235ce5974ba65ae5556fb843c329e2e4de16eb404173aa379d4",
+            "bytes": 4222934
+          },
+          {
+            "role": "poster",
+            "name": "posters/V03-03-06-poster-1280.jpg",
+            "sha256": "8e3241626a8593c8b2de7a8c217ff5fc2822c4903a212b8cdb5231fba71411b1",
+            "bytes": 302173
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冰瀑” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Frozen ice waterfall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-03-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-03-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-03-waterfalls-streams/#V03-03-06"
+      }
+    }
+  ]
+}

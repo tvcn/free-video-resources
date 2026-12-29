@@ -1,0 +1,142 @@
+{
+  "id": "V01-04-02",
+  "slug": "v01-04-02-double-rainbow-after-rain",
+  "parentPack": "VL-V01-04",
+  "parentPackSlug": "vl-v01-04-optical-phenomena",
+  "domainId": "V01",
+  "subfamilyId": "V01-04",
+  "titleZh": "双彩虹",
+  "titleEn": "Double rainbow after rain",
+  "altZh": "双彩虹：光学天象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Double rainbow after rain: AI-generated stock visual for the Optical sky phenomena theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO08",
+      "MO09"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA04"
+    ],
+    "time": [
+      "T02",
+      "T08"
+    ],
+    "weather": [
+      "W02",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of double rainbow after rain, rare atmospheric optics, deep sky or dramatic twilight, high dynamic range, natural colors, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261857,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#5C4E40",
+      "#6B5D51",
+      "#32342F",
+      "#AF7D4D",
+      "#7A6A5E"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-04-02-master-1080p.mp4",
+        "sha256": "7fdbd67d7c28644e5ea53525dd2ddfa09a3be877b3e0b90aef28d98916f5be80",
+        "bytes": 1401843
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-04-02-poster-1280.jpg",
+        "sha256": "ad8a993d289a1d44b39f7f9a47f733c162a2e58b1404855f8ce0d63e0a07331d",
+        "bytes": 72031
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-04-02-vertical-1080x1920.mp4",
+        "sha256": "49c6a16488ddbbf8adb67a763be904a98f1f96ca787bb38d0787d28fadedd2cc",
+        "bytes": 1699080
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 3
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“双彩虹” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-04-optical-phenomena/#V01-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Double rainbow after rain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-04-optical-phenomena/#V01-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-04-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-04-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-04-optical-phenomena/#V01-04-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-04-optical-phenomena/#V01-04-02"
+  }
+}

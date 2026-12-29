@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V02-05",
+  "packSlug": "vl-v02-05-caves-geology",
+  "titleZh": "谷地、洞穴与地质 · 山岳与陆地形貌",
+  "titleEn": "Caves & geology — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V02-05-01",
+      "slug": "v02-05-01-limestone-cave-stalactites",
+      "parentPack": "VL-V02-05",
+      "parentPackSlug": "vl-v02-05-caves-geology",
+      "domainId": "V02",
+      "subfamilyId": "V02-05",
+      "titleZh": "溶洞钟乳石",
+      "titleEn": "Limestone cave stalactites",
+      "altZh": "溶洞钟乳石：谷地、洞穴与地质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Limestone cave stalactites: AI-generated stock visual for the Caves & geology theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of limestone cave stalactites, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263149,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5A462E",
+          "#100D07",
+          "#A48F75",
+          "#382918",
+          "#251D13"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-05-01-master-1080p.mp4",
+            "sha256": "32e553c75fa02104d05e39dcb4b484075307aa152130635d57a45d391ca20442",
+            "bytes": 4583159
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-05-01-poster-1280.jpg",
+            "sha256": "1a0c8a7af4c05d2e68046961a5bec1af18ae2c1a35868e23b35b6e8b264eb04f",
+            "bytes": 287362
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“溶洞钟乳石” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Limestone cave stalactites\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-05-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-05-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-05-caves-geology/#V02-05-01"
+      }
+    },
+    {
+      "id": "V02-05-02",
+      "slug": "v02-05-02-tiankeng-sinkhole-and-gorge",
+      "parentPack": "VL-V02-05",
+      "parentPackSlug": "vl-v02-05-caves-geology",
+      "domainId": "V02",
+      "subfamilyId": "V02-05",
+      "titleZh": "天坑地缝",
+      "titleEn": "Tiankeng sinkhole and gorge",
+      "altZh": "天坑地缝：谷地、洞穴与地质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tiankeng sinkhole and gorge: AI-generated stock visual for the Caves & geology theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO08",
+          "MO12",
+          "MO06"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA01",
+          "PA07",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF04",
+          "UF05"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tiankeng sinkhole and gorge, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263189,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#403B30",
+          "#1A1C16",
+          "#706352",
+          "#A7937E",
+          "#E0D2C0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-05-02-master-1080p.mp4",
+            "sha256": "b3ada8ca986afc79333a5870f5a3ab11fabbcf34e81c9ecf3c0353bdb55e5cb7",
+            "bytes": 5772028
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-05-02-poster-1280.jpg",
+            "sha256": "d9728d8abcd88ee519e60a36a932c40ae96c71ab3b4437b520ef17b143264380",
+            "bytes": 347356
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“天坑地缝” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tiankeng sinkhole and gorge\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-05-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-05-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-05-caves-geology/#V02-05-02"
+      }
+    },
+    {
+      "id": "V02-05-03",
+      "slug": "v02-05-03-stone-forest-pinnacles",
+      "parentPack": "VL-V02-05",
+      "parentPackSlug": "vl-v02-05-caves-geology",
+      "domainId": "V02",
+      "subfamilyId": "V02-05",
+      "titleZh": "石林",
+      "titleEn": "Stone forest pinnacles",
+      "altZh": "石林：谷地、洞穴与地质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Stone forest pinnacles: AI-generated stock visual for the Caves & geology theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of stone forest pinnacles, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263229,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#69563F",
+          "#120F09",
+          "#BCA992",
+          "#2D2415",
+          "#423521"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-05-03-master-1080p.mp4",
+            "sha256": "99766c9cb6de5102340d8772da40301a68a09a15f9f7fce52a9d6534e86644ff",
+            "bytes": 4755395
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-05-03-poster-1280.jpg",
+            "sha256": "d47991e6ce19cb43613117b90831c7fa408af7580924e3d00e2caca737639982",
+            "bytes": 336335
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“石林” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Stone forest pinnacles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-05-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-05-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-05-caves-geology/#V02-05-03"
+      }
+    },
+    {
+      "id": "V02-05-04",
+      "slug": "v02-05-04-geothermal-hot-spring-landforms",
+      "parentPack": "VL-V02-05",
+      "parentPackSlug": "vl-v02-05-caves-geology",
+      "domainId": "V02",
+      "subfamilyId": "V02-05",
+      "titleZh": "地热温泉地貌",
+      "titleEn": "Geothermal hot spring landforms",
+      "altZh": "地热温泉地貌：谷地、洞穴与地质主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Geothermal hot spring landforms: AI-generated stock visual for the Caves & geology theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA02",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of geothermal hot spring landforms, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263269,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#625A45",
+          "#363326",
+          "#90836A",
+          "#EAE5DE",
+          "#C5B6A0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-05-04-master-1080p.mp4",
+            "sha256": "9d5c9a778999527e0dae2e4b83b4475e59c3e3058f4585f08e1ef4a30bd51218",
+            "bytes": 3596595
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-05-04-poster-1280.jpg",
+            "sha256": "c51d5712b8c6a67567b8522aa2af0eb2156ca433dd817a667018dda218f18c3b",
+            "bytes": 324460
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“地热温泉地貌” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Geothermal hot spring landforms\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-05-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-05-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-05-caves-geology/#V02-05-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-05-caves-geology/#V02-05-04"
+      }
+    }
+  ]
+}

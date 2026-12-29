@@ -1,0 +1,147 @@
+{
+  "id": "V01-01-06",
+  "slug": "v01-01-06-starry-sky-turning-into-pre-dawn-glow",
+  "parentPack": "VL-V01-01",
+  "parentPackSlug": "vl-v01-01-dawn-dusk",
+  "domainId": "V01",
+  "subfamilyId": "V01-01",
+  "titleZh": "黎明前星空转晨光",
+  "titleEn": "Starry sky turning into pre-dawn glow",
+  "altZh": "黎明前星空转晨光：昼夜与晨昏主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Starry sky turning into pre-dawn glow: AI-generated stock visual for the Dawn & dusk theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO03",
+      "MO08"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA02",
+      "PA10",
+      "PA06",
+      "PA12"
+    ],
+    "time": [
+      "T02",
+      "T08",
+      "T03",
+      "T10",
+      "T11"
+    ],
+    "weather": [
+      "W02"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05",
+      "L07",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of starry sky turning into pre-dawn glow, dramatic sky gradient, crisp horizon, calm atmosphere, wide establishing shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261203,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#223041",
+      "#0F161C",
+      "#434A54",
+      "#6A6666",
+      "#B0967C"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-01-06-master-1080p.mp4",
+        "sha256": "565583ef6f67c9b222cf6e94bf5a6b485c6021aad22cdccdd3d424f2e87e62aa",
+        "bytes": 3115570
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-01-06-poster-1280.jpg",
+        "sha256": "34be928f3e376b0e681ca7d9dafe6feb3ec183bf7c11a5aed57a91a68e5f8c1e",
+        "bytes": 204591
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-01-06-vertical-1080x1920.mp4",
+        "sha256": "7d61f11f40f50e4764a4a9e7f913347dc222e6e0a9eb065b86f9258e3a7cb0ea",
+        "bytes": 2880909
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“黎明前星空转晨光” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-01-dawn-dusk/#V01-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Starry sky turning into pre-dawn glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-01-dawn-dusk/#V01-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-01-06/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-01-06/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-01-dawn-dusk/#V01-01-06",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-01-dawn-dusk/#V01-01-06"
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V10-03",
+  "packSlug": "vl-v10-03-aviation-ports",
+  "titleZh": "航空与港口 · 交通、桥路与基础设施",
+  "titleEn": "Aviation & ports — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V10-03-01",
+      "slug": "v10-03-01-empty-airport-runway-at-sunrise",
+      "parentPack": "VL-V10-03",
+      "parentPackSlug": "vl-v10-03-aviation-ports",
+      "domainId": "V10",
+      "subfamilyId": "V10-03",
+      "titleZh": "空机场跑道日出",
+      "titleEn": "Empty airport runway at sunrise",
+      "altZh": "空机场跑道日出：航空与港口主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty airport runway at sunrise: AI-generated stock visual for the Aviation & ports theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO03",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA01",
+          "PA02"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T02",
+          "T03"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty airport runway at sunrise, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272214,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DDCEBA",
+          "#151E23",
+          "#3C393A",
+          "#272D33",
+          "#96877E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-03-01-master-1080p.mp4",
+            "sha256": "797729a5a0a0d93537a3156ad1fc861ebe33910abae4cce1fa2f161de9732fb7",
+            "bytes": 1954975
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-03-01-poster-1280.jpg",
+            "sha256": "1d55c4717c8c3cf88e8d774e03fbdde22065b57d4d8fe1227da7a7e9209a2270",
+            "bytes": 132746
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空机场跑道日出” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty airport runway at sunrise\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-03-aviation-ports/#V10-03-01"
+      }
+    },
+    {
+      "id": "V10-03-02",
+      "slug": "v10-03-02-airplane-above-the-clouds",
+      "parentPack": "VL-V10-03",
+      "parentPackSlug": "vl-v10-03-aviation-ports",
+      "domainId": "V10",
+      "subfamilyId": "V10-03",
+      "titleZh": "飞机云海",
+      "titleEn": "Airplane above the clouds",
+      "altZh": "飞机云海：航空与港口主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Airplane above the clouds: AI-generated stock visual for the Aviation & ports theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO08",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02",
+          "SH08"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of airplane above the clouds, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272254,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DAD8CC",
+          "#B6B9B3",
+          "#4D585D",
+          "#999995",
+          "#777F82"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-03-02-master-1080p.mp4",
+            "sha256": "9365cf06267f3f816d1f2eb92f2301128909fdf7e62f1ad7bfad438912b36116",
+            "bytes": 2037365
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-03-02-poster-1280.jpg",
+            "sha256": "84167242394a68313fe5ec948389e7a22a74bee76888b5a5da48cf6d9d0b8d3b",
+            "bytes": 85646
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“飞机云海” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Airplane above the clouds\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-03-aviation-ports/#V10-03-02"
+      }
+    },
+    {
+      "id": "V10-03-03",
+      "slug": "v10-03-03-container-port",
+      "parentPack": "VL-V10-03",
+      "parentPackSlug": "vl-v10-03-aviation-ports",
+      "domainId": "V10",
+      "subfamilyId": "V10-03",
+      "titleZh": "港口集装箱码头",
+      "titleEn": "Container port",
+      "altZh": "港口集装箱码头：航空与港口主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Container port: AI-generated stock visual for the Aviation & ports theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of container port, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272294,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#C2BEB4",
+          "#242124",
+          "#787C7B",
+          "#47494B",
+          "#2E3C44"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-03-03-master-1080p.mp4",
+            "sha256": "d696f36c4e703428b8f8288348ab7e2f16448103bd1f88e52bb26acaa00f8204",
+            "bytes": 2383081
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-03-03-poster-1280.jpg",
+            "sha256": "1f9162f2b2e5398401328addb67ab9f898aa8b1e813da99ec75120b434f231ca",
+            "bytes": 209195
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“港口集装箱码头” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Container port\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-03-aviation-ports/#V10-03-03"
+      }
+    },
+    {
+      "id": "V10-03-04",
+      "slug": "v10-03-04-lighthouse",
+      "parentPack": "VL-V10-03",
+      "parentPackSlug": "vl-v10-03-aviation-ports",
+      "domainId": "V10",
+      "subfamilyId": "V10-03",
+      "titleZh": "灯塔",
+      "titleEn": "Lighthouse",
+      "altZh": "灯塔：航空与港口主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Lighthouse: AI-generated stock visual for the Aviation & ports theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO06",
+          "MO03",
+          "MO04"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of lighthouse, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272334,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#13181A",
+          "#63727F",
+          "#868D91",
+          "#38444D",
+          "#BBB5AB"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-03-04-master-1080p.mp4",
+            "sha256": "4ac5c3f7000e40d534fcb5cafb6fc6376fafcf37e8a8d80dc0f8346bc984013c",
+            "bytes": 2265274
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-03-04-poster-1280.jpg",
+            "sha256": "ce8f8b80256d67257d3ca9cae80c1d33dea8a7215e893c9a1119df86e1aca682",
+            "bytes": 126468
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“灯塔” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Lighthouse\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-03-aviation-ports/#V10-03-04"
+      }
+    },
+    {
+      "id": "V10-03-05",
+      "slug": "v10-03-05-sailboat-and-cargo-ship-at-sea",
+      "parentPack": "VL-V10-03",
+      "parentPackSlug": "vl-v10-03-aviation-ports",
+      "domainId": "V10",
+      "subfamilyId": "V10-03",
+      "titleZh": "帆船与货轮海面",
+      "titleEn": "Sailboat and cargo ship at sea",
+      "altZh": "帆船与货轮海面：航空与港口主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sailboat and cargo ship at sea: AI-generated stock visual for the Aviation & ports theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sailboat and cargo ship at sea, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272374,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#919592",
+          "#323D3E",
+          "#676E6C",
+          "#B4B6AD",
+          "#DAD3C1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-03-05-master-1080p.mp4",
+            "sha256": "5297748c0410a37b2b7e8b9c7a8667668138ea2f885e66e0822874faa8be587e",
+            "bytes": 2692841
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-03-05-poster-1280.jpg",
+            "sha256": "8371caa664e2fee4437b9ab888ada164ae1837f3f581a37c3751ef89f3cf1c57",
+            "bytes": 177305
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“帆船与货轮海面” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sailboat and cargo ship at sea\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-03-aviation-ports/#V10-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-03-aviation-ports/#V10-03-05"
+      }
+    }
+  ]
+}

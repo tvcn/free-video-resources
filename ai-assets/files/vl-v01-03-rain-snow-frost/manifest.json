@@ -1,0 +1,1159 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V01-03",
+  "packSlug": "vl-v01-03-rain-snow-frost",
+  "titleZh": "降水与凝冻 · 天空、天象与天气",
+  "titleEn": "Rain, snow & frost — Sky, celestial & weather",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V01-03-01",
+      "slug": "v01-03-01-rain-streaks-on-a-lake-surface",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "雨丝落湖面",
+      "titleEn": "Rain streaks on a lake surface",
+      "altZh": "雨丝落湖面：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rain streaks on a lake surface: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO08",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rain streaks on a lake surface, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261521,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#68777A",
+          "#384342",
+          "#9BA19F",
+          "#BFBBB0",
+          "#DED7C7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-01-master-1080p.mp4",
+            "sha256": "db2aed285caf23c7cc900533c84e133134329eadde3f0cc4a394857fb0316d68",
+            "bytes": 2865009
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-01-poster-1280.jpg",
+            "sha256": "448383d6f5352e37be9de0e23c3af680d5cf789a8918c38acadd1e62b9cc3727",
+            "bytes": 227339
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V01-03-01-vertical-1080x1920.mp4",
+            "sha256": "b5a22bece1c29897d2441680a892fbf64424f3cc222e268e2ebed72cb9cbc38c",
+            "bytes": 2327716
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雨丝落湖面” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rain streaks on a lake surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-01"
+      }
+    },
+    {
+      "id": "V01-03-02",
+      "slug": "v01-03-02-raindrops-on-lotus-leaves",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "雨打荷叶",
+      "titleEn": "Raindrops on lotus leaves",
+      "altZh": "雨打荷叶：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Raindrops on lotus leaves: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO08",
+          "MO09",
+          "MO10",
+          "MO03"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05",
+          "SE03"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of raindrops on lotus leaves, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261561,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3D5048",
+          "#19251F",
+          "#62726A",
+          "#8A938B",
+          "#B7BAB6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-02-master-1080p.mp4",
+            "sha256": "9907b7109d2fe97c97f05d92d88f63d4e64fd9393e006b18e1462b2f707d95d4",
+            "bytes": 3654089
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-02-poster-1280.jpg",
+            "sha256": "ae4b1f4f2fbe37bf5ad99f39f6cbd8778f0dba88bb0220137db55cd1ece5068b",
+            "bytes": 211605
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雨打荷叶” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Raindrops on lotus leaves\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-02"
+      }
+    },
+    {
+      "id": "V01-03-03",
+      "slug": "v01-03-03-raindrops-on-window-glass",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "窗上雨滴",
+      "titleEn": "Raindrops on window glass",
+      "altZh": "窗上雨滴：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Raindrops on window glass: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO08",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of raindrops on window glass, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261601,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#1F2528",
+          "#A1A7A6",
+          "#60615D",
+          "#CAC4B4",
+          "#EFE3C6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-03-master-1080p.mp4",
+            "sha256": "71132a51de5eef0f8dd0e3a8cb6f4b5f551be6e01453b075ba703e4f59b6d6d0",
+            "bytes": 4140132
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-03-poster-1280.jpg",
+            "sha256": "919751a84ca530dfecc18b55d862807f1d6e6e05859561b0d4ef023c75d47df0",
+            "bytes": 260741
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V01-03-03-vertical-1080x1920.mp4",
+            "sha256": "07410ec7dd0a5df9d392c38aad29c81073060a497741a6a71c31742d62cb4296",
+            "bytes": 3387888
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“窗上雨滴” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Raindrops on window glass\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-03"
+      }
+    },
+    {
+      "id": "V01-03-04",
+      "slug": "v01-03-04-dark-storm-rain-curtain",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "暴雨云幕",
+      "titleEn": "Dark storm rain curtain",
+      "altZh": "暴雨云幕：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dark storm rain curtain: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO08",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA04"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W06",
+          "W07",
+          "W12",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dark storm rain curtain, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261641,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#666761",
+          "#1B2324",
+          "#C5B190",
+          "#304552",
+          "#4B4941"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-04-master-1080p.mp4",
+            "sha256": "9994d71790f1b75b513a7e856606201ece946cb10eba27be0a9e42e81c3e033f",
+            "bytes": 2237109
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-04-poster-1280.jpg",
+            "sha256": "0eccc1bbb3a9f7d8cb3e35ff2e9188f689b1096eb1aef0d69e2a5ef18c0e4395",
+            "bytes": 196962
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V01-03-04-vertical-1080x1920.mp4",
+            "sha256": "c6a6e308756973bf4300712e5062615782cc3cc949479dbcb4360ace8c0b5612",
+            "bytes": 2361889
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“暴雨云幕” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dark storm rain curtain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-04"
+      }
+    },
+    {
+      "id": "V01-03-05",
+      "slug": "v01-03-05-gently-falling-snowflakes",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "雪花飘落",
+      "titleEn": "Gently falling snowflakes",
+      "altZh": "雪花飘落：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Gently falling snowflakes: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA11",
+          "PA02",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04",
+          "SE01"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial stock photograph of gentle snowfall in cold winter air, many small soft snowflakes drifting down, blurred frosted forest background, shallow depth of field, cinematic bokeh, delicate seasonal atmosphere, no single large snowflake, no graphic icon, no illustration, ultra detailed, 8k, professional photography",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261681,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#47616F",
+          "#253940",
+          "#678292",
+          "#7F9BAC",
+          "#A5BBCB"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-05-master-1080p.mp4",
+            "sha256": "da6a34944c2c5df5b1bcf9453cff6513c0f9293712dc7bf515c724c8910b5f4b",
+            "bytes": 2289080
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-05-poster-1280.jpg",
+            "sha256": "f5fc8853604ee4d06a535a04b33bba96123df8f9c4b67feef52187e7660922ec",
+            "bytes": 123382
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雪花飘落” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Gently falling snowflakes\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-05"
+      }
+    },
+    {
+      "id": "V01-03-06",
+      "slug": "v01-03-06-blizzard-on-a-forest-road",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "暴风雪林道",
+      "titleEn": "Blizzard on a forest road",
+      "altZh": "暴风雪林道：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Blizzard on a forest road: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of blizzard on a forest road, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261721,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#879093",
+          "#202A27",
+          "#565B55",
+          "#ECE6DA",
+          "#BFBEB8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-06-master-1080p.mp4",
+            "sha256": "bbd0b87400d79f8303c025aebacea696c679bda0ccd39683d19864fc3dd9526d",
+            "bytes": 2992563
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-06-poster-1280.jpg",
+            "sha256": "a760aba98c16a9a521375221002cabf7c34d6553cfcdcddb0e47619b3b317493",
+            "bytes": 255747
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V01-03-06-vertical-1080x1920.mp4",
+            "sha256": "b8de1ddabe89a5458bc864f2f38f2fbd52b28d72d53e4016eaa8b4bfeef7ee80",
+            "bytes": 2890120
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“暴风雪林道” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Blizzard on a forest road\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-06"
+      }
+    },
+    {
+      "id": "V01-03-07",
+      "slug": "v01-03-07-rime-frost-crystals-on-branches",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "雾凇冰晶",
+      "titleEn": "Rime frost crystals on branches",
+      "altZh": "雾凇冰晶：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rime frost crystals on branches: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W09",
+          "W14",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rime frost crystals on branches, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261761,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#555B62",
+          "#2F3339",
+          "#9A8E86",
+          "#E4E5DA",
+          "#D1CCBE"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-07-master-1080p.mp4",
+            "sha256": "2cc4df6551bbd71deb0a807c7b1af38ded898c45808a3b0f9afaa3d3db5f0a4d",
+            "bytes": 3009636
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-07-poster-1280.jpg",
+            "sha256": "0fb948216f08b02639ccba985c769b9b8a54424d55ff559406669186cdbe7768",
+            "bytes": 207561
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V01-03-07-vertical-1080x1920.mp4",
+            "sha256": "992c3755c793878dec3beb8e4cfef5b23756245f8f535509d3915bf93145af12",
+            "bytes": 2217188
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雾凇冰晶” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rime frost crystals on branches\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07"
+      }
+    },
+    {
+      "id": "V01-03-08",
+      "slug": "v01-03-08-frost-covered-autumn-leaves",
+      "parentPack": "VL-V01-03",
+      "parentPackSlug": "vl-v01-03-rain-snow-frost",
+      "domainId": "V01",
+      "subfamilyId": "V01-03",
+      "titleZh": "霜叶",
+      "titleEn": "Frost-covered autumn leaves",
+      "altZh": "霜叶：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Frost-covered autumn leaves: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09",
+          "MO10",
+          "MO03"
+        ],
+        "palettes": [
+          "PA01",
+          "PA03",
+          "PA11",
+          "PA08"
+        ],
+        "time": [
+          "T02",
+          "T08"
+        ],
+        "weather": [
+          "W02",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04",
+          "SE03"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of frost-covered autumn leaves, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 261801,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6A5651",
+          "#74767B",
+          "#3F302A",
+          "#A8A092",
+          "#DDC9AB"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V01-03-08-master-1080p.mp4",
+            "sha256": "e67b028b9ea752e6a18f1c924c8065bfab19cfb90ad976390cbcc04cd62a6230",
+            "bytes": 4045946
+          },
+          {
+            "role": "poster",
+            "name": "posters/V01-03-08-poster-1280.jpg",
+            "sha256": "d1f18085d35a161fe13143975d2647bbd27919cf559229eb4a34c848bbff460c",
+            "bytes": 245668
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“霜叶” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Frost-covered autumn leaves\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-08/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-08/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-08",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-08"
+      }
+    }
+  ]
+}

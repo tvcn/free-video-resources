@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V10-01",
+  "packSlug": "vl-v10-01-roads-bridges",
+  "titleZh": "道路与桥梁 · 交通、桥路与基础设施",
+  "titleEn": "Roads & bridges — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V10-01-01",
+      "slug": "v10-01-01-winding-mountain-road",
+      "parentPack": "VL-V10-01",
+      "parentPackSlug": "vl-v10-01-roads-bridges",
+      "domainId": "V10",
+      "subfamilyId": "V10-01",
+      "titleZh": "盘山公路",
+      "titleEn": "Winding mountain road",
+      "altZh": "盘山公路：道路与桥梁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Winding mountain road: AI-generated stock visual for the Roads & bridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of winding mountain road, sweeping infrastructure in landscape, strong leading lines, clean aerial or wide shot, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271807,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2F2F28",
+          "#131612",
+          "#4F4D47",
+          "#7C766E",
+          "#BCB4AA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-01-01-master-1080p.mp4",
+            "sha256": "026ef0aeeaf8be37cf2210659d9e23bd13f4905fc356ae2ebbb080283ec3de2d",
+            "bytes": 3230950
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-01-01-poster-1280.jpg",
+            "sha256": "c344ed0f7137a0780b47b110db7f9db1e7ae1f274d6d586b859a9ddc3fbf67f5",
+            "bytes": 237178
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“盘山公路” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Winding mountain road\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/#V10-01-01"
+      }
+    },
+    {
+      "id": "V10-01-02",
+      "slug": "v10-01-02-sea-crossing-bridge",
+      "parentPack": "VL-V10-01",
+      "parentPackSlug": "vl-v10-01-roads-bridges",
+      "domainId": "V10",
+      "subfamilyId": "V10-01",
+      "titleZh": "跨海大桥",
+      "titleEn": "Sea-crossing bridge",
+      "altZh": "跨海大桥：道路与桥梁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sea-crossing bridge: AI-generated stock visual for the Roads & bridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sea-crossing bridge, sweeping infrastructure in landscape, strong leading lines, clean aerial or wide shot, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271847,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#313B3E",
+          "#0F191B",
+          "#BDBCB2",
+          "#747F7F",
+          "#D4CEC1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-01-02-master-1080p.mp4",
+            "sha256": "48191f318ee83a6b9d0c87fffb9bfd4a040f6b1ada99017726fd5b9f69b5851a",
+            "bytes": 2492916
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-01-02-poster-1280.jpg",
+            "sha256": "c9512205c7bd05c3fa293b6eb06662f81b221a15b7d4368872b41709c8a5aea9",
+            "bytes": 199839
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“跨海大桥” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sea-crossing bridge\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/#V10-01-02"
+      }
+    },
+    {
+      "id": "V10-01-03",
+      "slug": "v10-01-03-arch-stone-bridge",
+      "parentPack": "VL-V10-01",
+      "parentPackSlug": "vl-v10-01-roads-bridges",
+      "domainId": "V10",
+      "subfamilyId": "V10-01",
+      "titleZh": "拱桥石桥",
+      "titleEn": "Arch stone bridge",
+      "altZh": "拱桥石桥：道路与桥梁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Arch stone bridge: AI-generated stock visual for the Roads & bridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of arch stone bridge, sweeping infrastructure in landscape, strong leading lines, clean aerial or wide shot, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271887,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#494B49",
+          "#131918",
+          "#8B867F",
+          "#333634",
+          "#252C2C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-01-03-master-1080p.mp4",
+            "sha256": "7c0a22250b15781776e7eb9347129d3a0b165c251281530db007d6272069b992",
+            "bytes": 3070029
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-01-03-poster-1280.jpg",
+            "sha256": "0c49acf60d16c1fc4ccfad0910e98fad332ce83e441dc2bdaba2a553632552ef",
+            "bytes": 230335
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“拱桥石桥” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Arch stone bridge\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/#V10-01-03"
+      }
+    },
+    {
+      "id": "V10-01-04",
+      "slug": "v10-01-04-elevated-interchange",
+      "parentPack": "VL-V10-01",
+      "parentPackSlug": "vl-v10-01-roads-bridges",
+      "domainId": "V10",
+      "subfamilyId": "V10-01",
+      "titleZh": "高架立交",
+      "titleEn": "Elevated interchange",
+      "altZh": "高架立交：道路与桥梁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Elevated interchange: AI-generated stock visual for the Roads & bridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of elevated interchange, sweeping infrastructure in landscape, strong leading lines, clean aerial or wide shot, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271927,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0C1416",
+          "#283133",
+          "#4E5355",
+          "#6E706F",
+          "#8F8A85"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-01-04-master-1080p.mp4",
+            "sha256": "1ab63375d3c8d62bde42e34101feb435340f5aedef42cc755e7154a98fa346b5",
+            "bytes": 4087218
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-01-04-poster-1280.jpg",
+            "sha256": "dc1b426b22b1204e4c5009845491c0b7b41f315118b5d500dff93649981375b1",
+            "bytes": 309426
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“高架立交” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Elevated interchange\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/#V10-01-04"
+      }
+    },
+    {
+      "id": "V10-01-05",
+      "slug": "v10-01-05-forest-road",
+      "parentPack": "VL-V10-01",
+      "parentPackSlug": "vl-v10-01-roads-bridges",
+      "domainId": "V10",
+      "subfamilyId": "V10-01",
+      "titleZh": "林间公路",
+      "titleEn": "Forest road",
+      "altZh": "林间公路：道路与桥梁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Forest road: AI-generated stock visual for the Roads & bridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of forest road, sweeping infrastructure in landscape, strong leading lines, clean aerial or wide shot, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271967,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3D4735",
+          "#08110A",
+          "#82806F",
+          "#222E21",
+          "#152016"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-01-05-master-1080p.mp4",
+            "sha256": "0cd1bfc8be65eaed00872c8d3485981d90241ae0dff128538f1b6bf39ba78663",
+            "bytes": 3589180
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-01-05-poster-1280.jpg",
+            "sha256": "e6d00d9b8a36d52828a14c1691b410e4259671df17c43ba24c7783e9add8d285",
+            "bytes": 221976
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“林间公路” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Forest road\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/#V10-01-05"
+      }
+    },
+    {
+      "id": "V10-01-06",
+      "slug": "v10-01-06-desert-highway",
+      "parentPack": "VL-V10-01",
+      "parentPackSlug": "vl-v10-01-roads-bridges",
+      "domainId": "V10",
+      "subfamilyId": "V10-01",
+      "titleZh": "沙漠公路",
+      "titleEn": "Desert highway",
+      "altZh": "沙漠公路：道路与桥梁主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Desert highway: AI-generated stock visual for the Roads & bridges theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of desert highway, sweeping infrastructure in landscape, strong leading lines, clean aerial or wide shot, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272007,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#7E6D5A",
+          "#554B3E",
+          "#252725",
+          "#E7E7E1",
+          "#A79F92"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-01-06-master-1080p.mp4",
+            "sha256": "b2f02c32c9cbf19ae80f643c72da1c9c5384b6bfe880291e68b267d45789b82f",
+            "bytes": 3856197
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-01-06-poster-1280.jpg",
+            "sha256": "7fc6dbbb7e508eccb586bf51a173fe1ab827e520dab6d367ecc6424b5499ef11",
+            "bytes": 259593
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“沙漠公路” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Desert highway\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-01-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-01-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-01-roads-bridges/#V10-01-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-01-roads-bridges/#V10-01-06"
+      }
+    }
+  ]
+}

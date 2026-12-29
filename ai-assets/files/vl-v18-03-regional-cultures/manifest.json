@@ -1,0 +1,689 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V18-03",
+  "packSlug": "vl-v18-03-regional-cultures",
+  "titleZh": "地域文化符号（原型化） · 人文生活、节庆与文化意象",
+  "titleEn": "Regional culture imagery — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V18-03-01",
+      "slug": "v18-03-01-eastern-tea-ceremony-table",
+      "parentPack": "VL-V18-03",
+      "parentPackSlug": "vl-v18-03-regional-cultures",
+      "domainId": "V18",
+      "subfamilyId": "V18-03",
+      "titleZh": "东方茶席",
+      "titleEn": "Eastern tea ceremony table",
+      "altZh": "东方茶席：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Eastern tea ceremony table: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO04"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS01"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of eastern tea ceremony table, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278763,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#775336",
+          "#CDAF8C",
+          "#1C0F07",
+          "#4E301A",
+          "#3B2110"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-03-01-master-1080p.mp4",
+            "sha256": "2f2c1db394c9e4267ccee0aab3a13caade4995b7603ee7870305a03649ba542d",
+            "bytes": 2419192
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-03-01-poster-1280.jpg",
+            "sha256": "788d5acfa52baa76eaca4d59e29681e72cf1dfeb1df5876469921938fed1d8ba",
+            "bytes": 197184
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“东方茶席” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Eastern tea ceremony table\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-01"
+      }
+    },
+    {
+      "id": "V18-03-02",
+      "slug": "v18-03-02-mediterranean-white-walls-and-blue-domes-imagery",
+      "parentPack": "VL-V18-03",
+      "parentPackSlug": "vl-v18-03-regional-cultures",
+      "domainId": "V18",
+      "subfamilyId": "V18-03",
+      "titleZh": "地中海白墙蓝顶意象",
+      "titleEn": "Mediterranean white walls and blue domes imagery",
+      "altZh": "地中海白墙蓝顶意象：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Mediterranean white walls and blue domes imagery: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS05"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override2",
+        "prompt": "High-end editorial stock photograph of whitewashed cubic Mediterranean hillside houses with blue doors, blue shutters, blue painted balconies and blue roof awnings, sunlit Aegean island village with white stone alleys overlooking the sea, bright daylight, no domes, no crosses, no church, no religious symbols, no people, no text, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278803,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#768C9B",
+          "#A6B6BF",
+          "#324B61",
+          "#D0DFE7",
+          "#F4EFE6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-03-02-master-1080p.mp4",
+            "sha256": "0bdfb523e5845d60dba27bcd22b402911accd5f1401a3ffd903885768443306d",
+            "bytes": 3348977
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-03-02-poster-1280.jpg",
+            "sha256": "bb0a1e193775fe31426ae0e803d4a06f8a2f3104f8f5f60dd10b68a14f1c5ef5",
+            "bytes": 241559
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“地中海白墙蓝顶意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Mediterranean white walls and blue domes imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-02"
+      }
+    },
+    {
+      "id": "V18-03-03",
+      "slug": "v18-03-03-nordic-wooden-cabin-interior",
+      "parentPack": "VL-V18-03",
+      "parentPackSlug": "vl-v18-03-regional-cultures",
+      "domainId": "V18",
+      "subfamilyId": "V18-03",
+      "titleZh": "北欧木屋极简内饰",
+      "titleEn": "Nordic wooden cabin interior",
+      "altZh": "北欧木屋极简内饰：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Nordic wooden cabin interior: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS05"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of nordic wooden cabin interior, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278843,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3B1C0A",
+          "#150B05",
+          "#6C4324",
+          "#A67D56",
+          "#DAC5A2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-03-03-master-1080p.mp4",
+            "sha256": "c67efb1c99590b6e26a9fd1b8b31102c84885185bab117280093e89e0581c070",
+            "bytes": 2360352
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-03-03-poster-1280.jpg",
+            "sha256": "8710bd08e183405a21f4a44c9b6fbcf9b9f8c70d76c19954eafbf052154d99c8",
+            "bytes": 226317
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“北欧木屋极简内饰” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Nordic wooden cabin interior\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-03"
+      }
+    },
+    {
+      "id": "V18-03-04",
+      "slug": "v18-03-04-north-african-market-arcade-empty",
+      "parentPack": "VL-V18-03",
+      "parentPackSlug": "vl-v18-03-regional-cultures",
+      "domainId": "V18",
+      "subfamilyId": "V18-03",
+      "titleZh": "北非集市拱廊空镜",
+      "titleEn": "North African market arcade empty",
+      "altZh": "北非集市拱廊空镜：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "North African market arcade empty: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS04",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of north African market arcade empty, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278883,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0F0E08",
+          "#3A2514",
+          "#714B2C",
+          "#9A7351",
+          "#CDB196"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-03-04-master-1080p.mp4",
+            "sha256": "c2f7799988340ba4b8af183c53f88e369ea2af639c40b344c4c8a84f348fda77",
+            "bytes": 4429538
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-03-04-poster-1280.jpg",
+            "sha256": "689859abee4d3e6d1bc1136a24f70925ca8e4089c4ce7f6c59bd2c96da6fc931",
+            "bytes": 274288
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“北非集市拱廊空镜” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"North African market arcade empty\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-04"
+      }
+    },
+    {
+      "id": "V18-03-05",
+      "slug": "v18-03-05-south-american-tropical-courtyard-imagery",
+      "parentPack": "VL-V18-03",
+      "parentPackSlug": "vl-v18-03-regional-cultures",
+      "domainId": "V18",
+      "subfamilyId": "V18-03",
+      "titleZh": "南美热带庭院意象",
+      "titleEn": "South American tropical courtyard imagery",
+      "altZh": "南美热带庭院意象：地域文化符号（原型化）主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "South American tropical courtyard imagery: AI-generated stock visual for the Regional culture imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08",
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05",
+          "SE02"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS08"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of south American tropical courtyard imagery, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278923,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#171008",
+          "#3F2F19",
+          "#6C5A35",
+          "#A3885C",
+          "#CFB78C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-03-05-master-1080p.mp4",
+            "sha256": "1f79a0a32b9d28e1ff77e252302afb352a4458778f02d9816f971ea58fbb9323",
+            "bytes": 3565422
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-03-05-poster-1280.jpg",
+            "sha256": "681a0d47aea34d1ad38c48d6c8e5b8e2641d78ffa306a1ad5d3c1431600f153c",
+            "bytes": 317911
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“南美热带庭院意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"South American tropical courtyard imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-03-regional-cultures/#V18-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-03-regional-cultures/#V18-03-05"
+      }
+    }
+  ]
+}

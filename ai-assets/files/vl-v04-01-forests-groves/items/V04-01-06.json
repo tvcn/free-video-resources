@@ -1,0 +1,146 @@
+{
+  "id": "V04-01-06",
+  "slug": "v04-01-06-snow-covered-conifer-forest",
+  "parentPack": "VL-V04-01",
+  "parentPackSlug": "vl-v04-01-forests-groves",
+  "domainId": "V04",
+  "subfamilyId": "V04-01",
+  "titleZh": "雪后针叶林",
+  "titleEn": "Snow-covered conifer forest",
+  "altZh": "雪后针叶林：森林与树群主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Snow-covered conifer forest: AI-generated stock visual for the Forests & groves theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO01",
+      "MO09",
+      "MO07"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA03",
+      "PA11"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01",
+      "W09",
+      "W14"
+    ],
+    "season": [
+      "SE01",
+      "SE04"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of snow-covered conifer forest, dense natural forest, layered trunks and canopy, atmospheric depth, wide shot, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264755,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#5D665B",
+      "#9AA19C",
+      "#26271B",
+      "#31382B",
+      "#414438"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-01-06-master-1080p.mp4",
+        "sha256": "ea1b8854d8e103f4daa1badf8262a2157a4f99f30e771b1ca2e377a0b2dec5b2",
+        "bytes": 6310072
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-01-06-poster-1280.jpg",
+        "sha256": "a4b8eb705c582d80ba1b716d53bbbe9abc018437044438306e7f9662cf7394e0",
+        "bytes": 373450
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-01-06-vertical-1080x1920.mp4",
+        "sha256": "c27c4017765b7e4e466d7b0f032a942d2d8fd0673824d41887c677872624fd5c",
+        "bytes": 4102927
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雪后针叶林” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-01-forests-groves/#V04-01-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Snow-covered conifer forest\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-01-forests-groves/#V04-01-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-01-06/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-01-06/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-01-forests-groves/#V04-01-06",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-01-forests-groves/#V04-01-06"
+  }
+}

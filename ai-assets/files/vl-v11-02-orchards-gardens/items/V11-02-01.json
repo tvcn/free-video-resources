@@ -1,0 +1,130 @@
+{
+  "id": "V11-02-01",
+  "slug": "v11-02-01-vineyard",
+  "parentPack": "VL-V11-02",
+  "parentPackSlug": "vl-v11-02-orchards-gardens",
+  "domainId": "V11",
+  "subfamilyId": "V11-02",
+  "titleZh": "葡萄园",
+  "titleEn": "Vineyard",
+  "altZh": "葡萄园：园地与果园主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Vineyard: AI-generated stock visual for the Orchards & gardens theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO03"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE02"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M09",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of vineyard, tidy cultivated rows, natural daylight, clean perspective, abundant plants, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 272880,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#45492D",
+      "#262C1B",
+      "#6C703F",
+      "#A09F60",
+      "#CAC16B"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V11-02-01-master-1080p.mp4",
+        "sha256": "74f161f0159af0a1c624683a98ea7537db44992e9c3bc2c321ca61c069f535a5",
+        "bytes": 3759572
+      },
+      {
+        "role": "poster",
+        "name": "posters/V11-02-01-poster-1280.jpg",
+        "sha256": "e0397e1b0367e0e582015edfe2cae77d6728b89652c2d04cf346f915d48f2ac6",
+        "bytes": 354472
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“葡萄园” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-02-orchards-gardens/#V11-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Vineyard\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-02-orchards-gardens/#V11-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-02-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-02-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v11-02-orchards-gardens/#V11-02-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-02-orchards-gardens/#V11-02-01"
+  }
+}

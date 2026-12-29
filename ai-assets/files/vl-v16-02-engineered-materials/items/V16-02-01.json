@@ -1,0 +1,140 @@
+{
+  "id": "V16-02-01",
+  "slug": "v16-02-01-brushed-metal",
+  "parentPack": "VL-V16-02",
+  "parentPackSlug": "vl-v16-02-engineered-materials",
+  "domainId": "V16",
+  "subfamilyId": "V16-02",
+  "titleZh": "拉丝金属",
+  "titleEn": "Brushed metal",
+  "altZh": "拉丝金属：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Brushed metal: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of brushed metal, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276802,
+    "generatedAt": "2026-12-29",
+    "motion": "driftUp"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#6A6A64",
+      "#9D9D97",
+      "#3A3B37",
+      "#DDDEDA",
+      "#CACBC7"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-02-01-master-1080p.mp4",
+        "sha256": "886d78f6809b905b0809d4f9aaeb48e7a9415cd37fabb9f390de7129d3d3ffc6",
+        "bytes": 1553183
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-02-01-poster-1280.jpg",
+        "sha256": "2e32a58fb09f94f168e55a411f7da003f3d86d866c056dff55954647ae776e6a",
+        "bytes": 102344
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V16-02-01-vertical-1080x1920.mp4",
+        "sha256": "e43d6c6f869ff12969a48a32ef12d4829ed50c47eb6fa07bd8edf34ee646cc3e",
+        "bytes": 1850803
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“拉丝金属” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Brushed metal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-01"
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V13-03",
+  "packSlug": "vl-v13-03-labs-materials",
+  "titleZh": "实验室与未来材料 · 科技、网络与未来",
+  "titleEn": "Labs & future materials — Tech, networks & future",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V13-03-01",
+      "slug": "v13-03-01-empty-microscopy-laboratory",
+      "parentPack": "VL-V13-03",
+      "parentPackSlug": "vl-v13-03-labs-materials",
+      "domainId": "V13",
+      "subfamilyId": "V13-03",
+      "titleZh": "空显微镜实验室",
+      "titleEn": "Empty microscopy laboratory",
+      "altZh": "空显微镜实验室：实验室与未来材料主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty microscopy laboratory: AI-generated stock visual for the Labs & future materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM06"
+        ],
+        "functions": [
+          "UF02",
+          "UF03",
+          "UF04"
+        ],
+        "useCases": [
+          "M03",
+          "M08",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty microscopy laboratory, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274545,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4E798B",
+          "#203D4C",
+          "#669CAF",
+          "#7FA9B9",
+          "#A7D1DC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V13-03-01-master-1080p.mp4",
+            "sha256": "e12963a72d5d4da992c5e5c53babf7c73d9b9017eaab296b72f58bbf0bf7eb1a",
+            "bytes": 2390161
+          },
+          {
+            "role": "poster",
+            "name": "posters/V13-03-01-poster-1280.jpg",
+            "sha256": "af6f8672aeb5b34a16bf0cc58a18cf68d187c7bd132f5690eb8efef5442387fe",
+            "bytes": 185852
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空显微镜实验室” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty microscopy laboratory\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/#V13-03-01"
+      }
+    },
+    {
+      "id": "V13-03-02",
+      "slug": "v13-03-02-clean-laboratory",
+      "parentPack": "VL-V13-03",
+      "parentPackSlug": "vl-v13-03-labs-materials",
+      "domainId": "V13",
+      "subfamilyId": "V13-03",
+      "titleZh": "洁净实验室",
+      "titleEn": "Clean laboratory",
+      "altZh": "洁净实验室：实验室与未来材料主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Clean laboratory: AI-generated stock visual for the Labs & future materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM06"
+        ],
+        "functions": [
+          "UF02",
+          "UF03",
+          "UF04"
+        ],
+        "useCases": [
+          "M03",
+          "M08",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of clean laboratory, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274585,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3F6A7D",
+          "#56879B",
+          "#1F3B4B",
+          "#66A4B8",
+          "#99C8D5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V13-03-02-master-1080p.mp4",
+            "sha256": "6dac6b8b51afdb98a92f5c6f1c8d0c6efa1670a56df7f0955ccd6e13f6e1913d",
+            "bytes": 2244007
+          },
+          {
+            "role": "poster",
+            "name": "posters/V13-03-02-poster-1280.jpg",
+            "sha256": "92ba1d32175503dd0b987ecdc6294cfce20e76c7af9517c9040b69212af566e5",
+            "bytes": 157023
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“洁净实验室” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Clean laboratory\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/#V13-03-02"
+      }
+    },
+    {
+      "id": "V13-03-03",
+      "slug": "v13-03-03-liquid-metal-flow",
+      "parentPack": "VL-V13-03",
+      "parentPackSlug": "vl-v13-03-labs-materials",
+      "domainId": "V13",
+      "subfamilyId": "V13-03",
+      "titleZh": "液态金属流动",
+      "titleEn": "Liquid metal flow",
+      "altZh": "液态金属流动：实验室与未来材料主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Liquid metal flow: AI-generated stock visual for the Labs & future materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM06"
+        ],
+        "functions": [
+          "UF02",
+          "UF03",
+          "UF04"
+        ],
+        "useCases": [
+          "M03",
+          "M08",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of liquid metal flow, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274625,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4B738A",
+          "#6A93A9",
+          "#2D4B5F",
+          "#7DB0C3",
+          "#AACAD7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V13-03-03-master-1080p.mp4",
+            "sha256": "14308ed3e681391ef91da003cf2ed78a1d3cd037f8a8aca64f8163fd83785866",
+            "bytes": 1662783
+          },
+          {
+            "role": "poster",
+            "name": "posters/V13-03-03-poster-1280.jpg",
+            "sha256": "731e966702ae17b0bf22b191e45d1b48ebc3f5ae5394dbfda4b3df1db620b270",
+            "bytes": 140362
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“液态金属流动” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Liquid metal flow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/#V13-03-03"
+      }
+    },
+    {
+      "id": "V13-03-04",
+      "slug": "v13-03-04-flexible-transparent-screen-bending",
+      "parentPack": "VL-V13-03",
+      "parentPackSlug": "vl-v13-03-labs-materials",
+      "domainId": "V13",
+      "subfamilyId": "V13-03",
+      "titleZh": "透明柔性屏弯折",
+      "titleEn": "Flexible transparent screen bending",
+      "altZh": "透明柔性屏弯折：实验室与未来材料主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flexible transparent screen bending: AI-generated stock visual for the Labs & future materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM06"
+        ],
+        "functions": [
+          "UF02",
+          "UF03",
+          "UF04"
+        ],
+        "useCases": [
+          "M03",
+          "M08",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flexible transparent screen bending, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274665,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#76A3B8",
+          "#608DA2",
+          "#3B667B",
+          "#7AB9CC",
+          "#A4CCDA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V13-03-04-master-1080p.mp4",
+            "sha256": "c813dfec678760e9ecaf1869ce92263f7c360e786e2b3b29d2096b118f4273e0",
+            "bytes": 1606507
+          },
+          {
+            "role": "poster",
+            "name": "posters/V13-03-04-poster-1280.jpg",
+            "sha256": "6a859989a420f4ea99855a67a4c3cddc586ed9d4431500ea32646e45e078402e",
+            "bytes": 118397
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“透明柔性屏弯折” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flexible transparent screen bending\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/#V13-03-04"
+      }
+    },
+    {
+      "id": "V13-03-05",
+      "slug": "v13-03-05-luminescent-material-lattice",
+      "parentPack": "VL-V13-03",
+      "parentPackSlug": "vl-v13-03-labs-materials",
+      "domainId": "V13",
+      "subfamilyId": "V13-03",
+      "titleZh": "发光材料晶格",
+      "titleEn": "Luminescent material lattice",
+      "altZh": "发光材料晶格：实验室与未来材料主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Luminescent material lattice: AI-generated stock visual for the Labs & future materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM06"
+        ],
+        "functions": [
+          "UF02",
+          "UF03",
+          "UF04"
+        ],
+        "useCases": [
+          "M03",
+          "M08",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of luminescent material lattice, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 274705,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#337098",
+          "#1A3F62",
+          "#4C9DC0",
+          "#63C6E0",
+          "#95E6F2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V13-03-05-master-1080p.mp4",
+            "sha256": "e8375c71d2cc47ca785ce94b49f3c8dd6b143aca92bcfee6b0ba70f20cdacc52",
+            "bytes": 2826927
+          },
+          {
+            "role": "poster",
+            "name": "posters/V13-03-05-poster-1280.jpg",
+            "sha256": "9dc07fe67219a2a3b75ecb0b22a9a94442734d930db611b9918589ec458a5d31",
+            "bytes": 243648
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“发光材料晶格” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Luminescent material lattice\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v13-03-labs-materials/#V13-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-03-labs-materials/#V13-03-05"
+      }
+    }
+  ]
+}

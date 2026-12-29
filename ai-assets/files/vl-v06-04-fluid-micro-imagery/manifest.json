@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V06-04",
+  "packSlug": "vl-v06-04-fluid-micro-imagery",
+  "titleZh": "流体与显微意象 · 微距与微观",
+  "titleEn": "Fluid & micro imagery — Macro & micro",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V06-04-01",
+      "slug": "v06-04-01-ink-dispersing-in-water",
+      "parentPack": "VL-V06-04",
+      "parentPackSlug": "vl-v06-04-fluid-micro-imagery",
+      "domainId": "V06",
+      "subfamilyId": "V06-04",
+      "titleZh": "墨彩入水",
+      "titleEn": "Ink dispersing in water",
+      "altZh": "墨彩入水：流体与显微意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ink dispersing in water: AI-generated stock visual for the Fluid & micro imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO12",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA01",
+          "PA03",
+          "PA07",
+          "PA10"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02",
+          "UF04",
+          "UF05"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ink dispersing in water, high-speed macro fluid art, translucent color, clean dark or white background, artistic concept, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268625,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#0A1116",
+          "#44362B",
+          "#938876",
+          "#E8EDED",
+          "#D0D2CC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-04-01-master-1080p.mp4",
+            "sha256": "97f0d91a5f21ebbb31b88247607bf985c93d8a8805e65f70ddc64029819a6c42",
+            "bytes": 2531011
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-04-01-poster-1280.jpg",
+            "sha256": "c8ff7fbc9aa68e1048ddeb5e39eec00adaa95ef3ce6037295ab371b0ad25cdcf",
+            "bytes": 170197
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-04-01-vertical-1080x1920.mp4",
+            "sha256": "115b3a18c685c87521a1a5c274ded7ff3c4fc71e0c44b4f7dfe927c3069ffb3a",
+            "bytes": 1902323
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“墨彩入水” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ink dispersing in water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-01"
+      }
+    },
+    {
+      "id": "V06-04-02",
+      "slug": "v06-04-02-oil-film-refraction",
+      "parentPack": "VL-V06-04",
+      "parentPackSlug": "vl-v06-04-fluid-micro-imagery",
+      "domainId": "V06",
+      "subfamilyId": "V06-04",
+      "titleZh": "油膜折射",
+      "titleEn": "Oil film refraction",
+      "altZh": "油膜折射：流体与显微意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Oil film refraction: AI-generated stock visual for the Fluid & micro imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of oil film refraction, high-speed macro fluid art, translucent color, clean dark or white background, artistic concept, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268665,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#E6E5D5",
+          "#11120B",
+          "#B09D64",
+          "#795C28",
+          "#483E28"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-04-02-master-1080p.mp4",
+            "sha256": "d71fdc2bee621cece2dbf2cf9737e391f0fb0e60c3c4f79ef732c05ad2c07f1e",
+            "bytes": 2239903
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-04-02-poster-1280.jpg",
+            "sha256": "800bdb8c2a3ec19ce2d2ca79944d3dd49497c51675d023a8746c5319d696e76a",
+            "bytes": 185389
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-04-02-vertical-1080x1920.mp4",
+            "sha256": "b2ca151727f677b1f24a80a2a17e4eb15933f7a832e9bd701d3da9ea9b3c3fb6",
+            "bytes": 1719039
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“油膜折射” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Oil film refraction\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-02"
+      }
+    },
+    {
+      "id": "V06-04-03",
+      "slug": "v06-04-03-sugar-and-salt-crystal-growth",
+      "parentPack": "VL-V06-04",
+      "parentPackSlug": "vl-v06-04-fluid-micro-imagery",
+      "domainId": "V06",
+      "subfamilyId": "V06-04",
+      "titleZh": "糖晶盐晶结晶",
+      "titleEn": "Sugar and salt crystal growth",
+      "altZh": "糖晶盐晶结晶：流体与显微意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sugar and salt crystal growth: AI-generated stock visual for the Fluid & micro imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sugar and salt crystal growth, high-speed macro fluid art, translucent color, clean dark or white background, artistic concept, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268705,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#CFC8BB",
+          "#05080C",
+          "#928474",
+          "#494038",
+          "#0D1319"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-04-03-master-1080p.mp4",
+            "sha256": "686b3f347ed652d23eb6772b6986032ba878fc2760b5edf36f36e36f801c9867",
+            "bytes": 2519314
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-04-03-poster-1280.jpg",
+            "sha256": "e68ba08e6f2a502853c221b61f20adaee858df82687615cb4371585de926980b",
+            "bytes": 180342
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“糖晶盐晶结晶” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sugar and salt crystal growth\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-03"
+      }
+    },
+    {
+      "id": "V06-04-04",
+      "slug": "v06-04-04-artistic-microscopic-cell-imagery",
+      "parentPack": "VL-V06-04",
+      "parentPackSlug": "vl-v06-04-fluid-micro-imagery",
+      "domainId": "V06",
+      "subfamilyId": "V06-04",
+      "titleZh": "显微细胞意象（艺术化）",
+      "titleEn": "Artistic microscopic cell imagery",
+      "altZh": "显微细胞意象（艺术化）：流体与显微意象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Artistic microscopic cell imagery: AI-generated stock visual for the Fluid & micro imagery theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of artistic microscopic cell imagery, high-speed macro fluid art, translucent color, clean dark or white background, artistic concept, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268745,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#5F6A73",
+          "#17212D",
+          "#98A1A2",
+          "#EFF2F3",
+          "#CCD3D5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-04-04-master-1080p.mp4",
+            "sha256": "c72b610705cd13ecfbd134c654b942d637d75a7c452fdd036a22cab0caf8a4c5",
+            "bytes": 3863668
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-04-04-poster-1280.jpg",
+            "sha256": "6ca5d8d366a8a81dcecfd88ca8b3d668a76f8f2a2a43377eae7916a68a6cc781",
+            "bytes": 221977
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-04-04-vertical-1080x1920.mp4",
+            "sha256": "904fc60a01d37496742648e508a5483fc9035c1f6abbac44f6d84e7611f1938b",
+            "bytes": 2296640
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“显微细胞意象（艺术化）” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Artistic microscopic cell imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-04-fluid-micro-imagery/#V06-04-04"
+      }
+    }
+  ]
+}

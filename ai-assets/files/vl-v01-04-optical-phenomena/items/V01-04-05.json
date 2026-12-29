@@ -1,0 +1,148 @@
+{
+  "id": "V01-04-05",
+  "slug": "v01-04-05-lightning-across-a-night-sky",
+  "parentPack": "VL-V01-04",
+  "parentPackSlug": "vl-v01-04-optical-phenomena",
+  "domainId": "V01",
+  "subfamilyId": "V01-04",
+  "titleZh": "闪电",
+  "titleEn": "Lightning across a night sky",
+  "altZh": "闪电：光学天象主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Lightning across a night sky: AI-generated stock visual for the Optical sky phenomena theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO08",
+      "MO09"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA10",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T02",
+      "T08",
+      "T10",
+      "T11"
+    ],
+    "weather": [
+      "W02",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05",
+      "L07",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of lightning across a night sky, rare atmospheric optics, deep sky or dramatic twilight, high dynamic range, natural colors, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261977,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#424655",
+      "#8A818B",
+      "#192532",
+      "#262E3C",
+      "#0C1317"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-04-05-master-1080p.mp4",
+        "sha256": "70dcf7389e63599bd3f6d5070a4e064329c9374b1daf1f496433b1b58d528bbd",
+        "bytes": 1789712
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-04-05-poster-1280.jpg",
+        "sha256": "224a412a98f15b0c597d4e72671c3eb7f2c78e45f76b1db0c6760646bc7ae65a",
+        "bytes": 87908
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-04-05-vertical-1080x1920.mp4",
+        "sha256": "2ab5ad0b05db10984160271db7770c11a9980651cc3127f587ea7fc07441b16e",
+        "bytes": 1670549
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“闪电” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-04-optical-phenomena/#V01-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Lightning across a night sky\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-04-optical-phenomena/#V01-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-04-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-04-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-04-optical-phenomena/#V01-04-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-04-optical-phenomena/#V01-04-05"
+  }
+}

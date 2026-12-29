@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V07-01",
+  "packSlug": "vl-v07-01-four-seasons",
+  "titleZh": "四季光谱 · 季节、光影与自然氛围",
+  "titleEn": "Four seasons — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V07-01-01",
+      "slug": "v07-01-01-spring-blossom-signal",
+      "parentPack": "VL-V07-01",
+      "parentPackSlug": "vl-v07-01-four-seasons",
+      "domainId": "V07",
+      "subfamilyId": "V07-01",
+      "titleZh": "春日花信",
+      "titleEn": "Spring blossom signal",
+      "altZh": "春日花信：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Spring blossom signal: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA02",
+          "PA09",
+          "PA05"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of spring blossom signal, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268921,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#484129",
+          "#23291B",
+          "#836C4A",
+          "#C2A581",
+          "#EAD8BE"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-01-01-master-1080p.mp4",
+            "sha256": "8faf53cc3d4fdf871c60369ca110e1b50392bddd321346ccb479ce272c88fe36",
+            "bytes": 2772497
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-01-01-poster-1280.jpg",
+            "sha256": "e067159d71fc28ca6da82e5e02c8d5f824505c373c56c8bbc46d1ed79d2dcf6c",
+            "bytes": 180488
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“春日花信” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Spring blossom signal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-01"
+      }
+    },
+    {
+      "id": "V07-01-02",
+      "slug": "v07-01-02-summer-forest-light-beams",
+      "parentPack": "VL-V07-01",
+      "parentPackSlug": "vl-v07-01-four-seasons",
+      "domainId": "V07",
+      "subfamilyId": "V07-01",
+      "titleZh": "盛夏森林光束",
+      "titleEn": "Summer forest light beams",
+      "altZh": "盛夏森林光束：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Summer forest light beams: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO05",
+          "MO06",
+          "MO07",
+          "MO02"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE02"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of summer forest light beams, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268961,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5F5229",
+          "#0F140A",
+          "#B39A64",
+          "#373318",
+          "#202511"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-01-02-master-1080p.mp4",
+            "sha256": "43184c34a462dc132e2671e3128d0383d8700a26825f19367b90438aa564441a",
+            "bytes": 4211626
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-01-02-poster-1280.jpg",
+            "sha256": "8d029be9e865bdefef32ca8fc7be0964ad5dc214799354ac382ee8bd3cf37ed4",
+            "bytes": 284766
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“盛夏森林光束” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Summer forest light beams\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-02"
+      }
+    },
+    {
+      "id": "V07-01-03",
+      "slug": "v07-01-03-autumn-leaves-avenue",
+      "parentPack": "VL-V07-01",
+      "parentPackSlug": "vl-v07-01-four-seasons",
+      "domainId": "V07",
+      "subfamilyId": "V07-01",
+      "titleZh": "秋日落叶大道",
+      "titleEn": "Autumn leaves avenue",
+      "altZh": "秋日落叶大道：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Autumn leaves avenue: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO04",
+          "MO07",
+          "MO10"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA02",
+          "PA10",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T08"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05",
+          "SE03"
+        ],
+        "light": [
+          "L03",
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of autumn leaves avenue, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269001,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#16170D",
+          "#7E5F24",
+          "#483B17",
+          "#A2762D",
+          "#C69748"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-01-03-master-1080p.mp4",
+            "sha256": "c25703338ade3439fcd335aaeabb396ceb5928ce9a639908a48e0b60df1906cd",
+            "bytes": 4638762
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-01-03-poster-1280.jpg",
+            "sha256": "72cd2571e030e7bf6c77e37f47b0f99375c6a93906bdda46da8c387caeac4917",
+            "bytes": 339776
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“秋日落叶大道” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Autumn leaves avenue\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-03"
+      }
+    },
+    {
+      "id": "V07-01-04",
+      "slug": "v07-01-04-winter-snow-and-warm-sunlight",
+      "parentPack": "VL-V07-01",
+      "parentPackSlug": "vl-v07-01-four-seasons",
+      "domainId": "V07",
+      "subfamilyId": "V07-01",
+      "titleZh": "冬日雪地暖阳",
+      "titleEn": "Winter snow and warm sunlight",
+      "altZh": "冬日雪地暖阳：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Winter snow and warm sunlight: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA03",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of winter snow and warm sunlight, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269041,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#887B67",
+          "#AEA18D",
+          "#483D2C",
+          "#D5BEA1",
+          "#F1DEC1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-01-04-master-1080p.mp4",
+            "sha256": "297d50084c9220ed9b075a4d665e4fe176fb72f23524fa145c1cfd0fa7129e36",
+            "bytes": 2828485
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-01-04-poster-1280.jpg",
+            "sha256": "708adc43cece4f779b6c61fbd89eaf6aa249ac7c946bbdb186716d1880b8fdcb",
+            "bytes": 235963
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冬日雪地暖阳” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Winter snow and warm sunlight\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-04"
+      }
+    },
+    {
+      "id": "V07-01-05",
+      "slug": "v07-01-05-warm-window-in-a-winter-night",
+      "parentPack": "VL-V07-01",
+      "parentPackSlug": "vl-v07-01-four-seasons",
+      "domainId": "V07",
+      "subfamilyId": "V07-01",
+      "titleZh": "冬夜暖光窗景",
+      "titleEn": "Warm window in a winter night",
+      "altZh": "冬夜暖光窗景：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Warm window in a winter night: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO08",
+          "MO09",
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA03",
+          "PA10",
+          "PA11",
+          "PA07"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W05",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L03",
+          "L07",
+          "L10",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of warm window in a winter night, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269081,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0A0904",
+          "#2F1F0F",
+          "#5C4029",
+          "#8B6C55",
+          "#CCA074"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-01-05-master-1080p.mp4",
+            "sha256": "60871ec26458136d459c95a572983781eed737c015a37570acc0eb39b440b9f7",
+            "bytes": 1893169
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-01-05-poster-1280.jpg",
+            "sha256": "7940a71fdbf2f05f09277f9d89ae23710d63dc7c0454e7167a2effc7b19ac9bc",
+            "bytes": 170048
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冬夜暖光窗景” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Warm window in a winter night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-05"
+      }
+    }
+  ]
+}

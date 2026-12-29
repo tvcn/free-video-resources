@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V08-03",
+  "packSlug": "vl-v08-03-urban-nature",
+  "titleZh": "城市自然 · 城市与聚落",
+  "titleEn": "Urban nature — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V08-03-01",
+      "slug": "v08-03-01-city-park-in-autumn",
+      "parentPack": "VL-V08-03",
+      "parentPackSlug": "vl-v08-03-urban-nature",
+      "domainId": "V08",
+      "subfamilyId": "V08-03",
+      "titleZh": "城市公园秋色",
+      "titleEn": "City park in autumn",
+      "altZh": "城市公园秋色：城市自然主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "City park in autumn: AI-generated stock visual for the Urban nature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO10",
+          "MO03"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA01",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE03"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of city park in autumn, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270142,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#C2C4BD",
+          "#3E3A1B",
+          "#69613C",
+          "#262C15",
+          "#53401D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-03-01-master-1080p.mp4",
+            "sha256": "63f81f18f2acc72fd4d32b8a710f415e9ed6723ec904cd5ed0fbae8ba151f1cd",
+            "bytes": 5684385
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-03-01-poster-1280.jpg",
+            "sha256": "7f16f2a2a350f5562b63cd324b2cca3c23faa7c464bb038b6f38cee6032bbe73",
+            "bytes": 362437
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“城市公园秋色” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"City park in autumn\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-03-urban-nature/#V08-03-01"
+      }
+    },
+    {
+      "id": "V08-03-02",
+      "slug": "v08-03-02-river-flowing-through-a-city",
+      "parentPack": "VL-V08-03",
+      "parentPackSlug": "vl-v08-03-urban-nature",
+      "domainId": "V08",
+      "subfamilyId": "V08-03",
+      "titleZh": "城市河流穿城",
+      "titleEn": "River flowing through a city",
+      "altZh": "城市河流穿城：城市自然主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "River flowing through a city: AI-generated stock visual for the Urban nature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of river flowing through a city, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270182,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#454F38",
+          "#1A2418",
+          "#818572",
+          "#B3B8B2",
+          "#E6E9E6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-03-02-master-1080p.mp4",
+            "sha256": "e18fe75dfdc44a03b45c9249e5fa1362236f190deb7d075817994e3fb782dcb5",
+            "bytes": 4576009
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-03-02-poster-1280.jpg",
+            "sha256": "7e7c06dff9228b9fa01f96f49b3ac64abb432eeaf247d51168573e81c147744d",
+            "bytes": 276247
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“城市河流穿城” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"River flowing through a city\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-03-urban-nature/#V08-03-02"
+      }
+    },
+    {
+      "id": "V08-03-03",
+      "slug": "v08-03-03-tree-shadows-on-a-city-street",
+      "parentPack": "VL-V08-03",
+      "parentPackSlug": "vl-v08-03-urban-nature",
+      "domainId": "V08",
+      "subfamilyId": "V08-03",
+      "titleZh": "树影街道",
+      "titleEn": "Tree shadows on a city street",
+      "altZh": "树影街道：城市自然主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tree shadows on a city street: AI-generated stock visual for the Urban nature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tree shadows on a city street, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270222,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2B342B",
+          "#0D110D",
+          "#505746",
+          "#7B7B64",
+          "#BBB297"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-03-03-master-1080p.mp4",
+            "sha256": "8b035148b7ff9909c86e76d8d41cc976a09953f2a9e727c1c01289c0d63f55bf",
+            "bytes": 2655294
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-03-03-poster-1280.jpg",
+            "sha256": "946ff37e20aaea52eb37ad376d928cbce15c5012fff7f81d1abb21f5da19105f",
+            "bytes": 301512
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“树影街道” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tree shadows on a city street\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-03-urban-nature/#V08-03-03"
+      }
+    },
+    {
+      "id": "V08-03-04",
+      "slug": "v08-03-04-rooftop-garden",
+      "parentPack": "VL-V08-03",
+      "parentPackSlug": "vl-v08-03-urban-nature",
+      "domainId": "V08",
+      "subfamilyId": "V08-03",
+      "titleZh": "屋顶花园",
+      "titleEn": "Rooftop garden",
+      "altZh": "屋顶花园：城市自然主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rooftop garden: AI-generated stock visual for the Urban nature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA02",
+          "PA09",
+          "PA05"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rooftop garden, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270262,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#23261A",
+          "#515037",
+          "#867F6B",
+          "#AEA495",
+          "#EADFCF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-03-04-master-1080p.mp4",
+            "sha256": "878d403bbdaaf2455514d3fd2f60c94cef98aa4b69f057c2ff1221b0dc73450d",
+            "bytes": 3118740
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-03-04-poster-1280.jpg",
+            "sha256": "fbd0fa1a93ce140708e21467325c502528e6f1c25f61ecfe16327dd5c710760c",
+            "bytes": 265937
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“屋顶花园” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rooftop garden\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-03-urban-nature/#V08-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-03-urban-nature/#V08-03-04"
+      }
+    }
+  ]
+}

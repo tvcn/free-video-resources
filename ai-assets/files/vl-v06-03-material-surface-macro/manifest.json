@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V06-03",
+  "packSlug": "vl-v06-03-material-surface-macro",
+  "titleZh": "材质表面微距 · 微距与微观",
+  "titleEn": "Material surface macro — Macro & micro",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V06-03-01",
+      "slug": "v06-03-01-feather-texture",
+      "parentPack": "VL-V06-03",
+      "parentPackSlug": "vl-v06-03-material-surface-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-03",
+      "titleZh": "羽毛纹理",
+      "titleEn": "Feather texture",
+      "altZh": "羽毛纹理：材质表面微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Feather texture: AI-generated stock visual for the Material surface macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of feather texture, extreme macro material detail, tactile texture, raking soft light, shallow depth of field, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268477,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#877F72",
+          "#A69E91",
+          "#514C40",
+          "#BEB6A9",
+          "#D6D0C5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-03-01-master-1080p.mp4",
+            "sha256": "2ef3a7d238709c3757041e0fb66136a34f6ac40cd509aeec7d6f298e30977432",
+            "bytes": 2636205
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-03-01-poster-1280.jpg",
+            "sha256": "4f145172281b19173d60cbabf36ad217bdcc559767d8bce64412e4c074800709",
+            "bytes": 228573
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“羽毛纹理” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Feather texture\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-03-material-surface-macro/#V06-03-01"
+      }
+    },
+    {
+      "id": "V06-03-02",
+      "slug": "v06-03-02-fish-scales-and-shell-texture",
+      "parentPack": "VL-V06-03",
+      "parentPackSlug": "vl-v06-03-material-surface-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-03",
+      "titleZh": "鳞片与贝壳纹理",
+      "titleEn": "Fish scales and shell texture",
+      "altZh": "鳞片与贝壳纹理：材质表面微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fish scales and shell texture: AI-generated stock visual for the Material surface macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fish scales and shell texture, extreme macro material detail, tactile texture, raking soft light, shallow depth of field, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268517,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#2F312A",
+          "#575C54",
+          "#86877B",
+          "#ACA998",
+          "#D8D1BE"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-03-02-master-1080p.mp4",
+            "sha256": "53a246df242bbaacdc4fb78ecfa48ff5bb163f18ffc24e99ecfb5edbfe1a9c9e",
+            "bytes": 2794624
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-03-02-poster-1280.jpg",
+            "sha256": "86ba38603855b6af112ee1c538884bd29c8dbc1fccd4ffc19b99f45530e894b0",
+            "bytes": 229576
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-03-02-vertical-1080x1920.mp4",
+            "sha256": "5b96adcf65c3ca95a2decb01a9c408205b060f30bad4793a62c2c08da4398ba7",
+            "bytes": 1967233
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鳞片与贝壳纹理” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fish scales and shell texture\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-03-material-surface-macro/#V06-03-02"
+      }
+    },
+    {
+      "id": "V06-03-03",
+      "slug": "v06-03-03-wood-grain-and-annual-rings",
+      "parentPack": "VL-V06-03",
+      "parentPackSlug": "vl-v06-03-material-surface-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-03",
+      "titleZh": "木纹与年轮",
+      "titleEn": "Wood grain and annual rings",
+      "altZh": "木纹与年轮：材质表面微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Wood grain and annual rings: AI-generated stock visual for the Material surface macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO09",
+          "MO01"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA03"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of wood grain and annual rings, extreme macro material detail, tactile texture, raking soft light, shallow depth of field, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268557,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#876A4A",
+          "#AB8F6A",
+          "#483624",
+          "#C2A883",
+          "#D5BF9C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-03-03-master-1080p.mp4",
+            "sha256": "52e47dc02fff35409286ae8541501222d98044ccb8b54e5359a79e6c35006205",
+            "bytes": 2272123
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-03-03-poster-1280.jpg",
+            "sha256": "9a0b179fb508f4632e38504ba59f1a4919839d8b84a9140723652505edf4f377",
+            "bytes": 198252
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-03-03-vertical-1080x1920.mp4",
+            "sha256": "0178a259566a3bceff7352196f762c3858b72fba37317781807004538b7ad52a",
+            "bytes": 1797891
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“木纹与年轮” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Wood grain and annual rings\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-03-material-surface-macro/#V06-03-03"
+      }
+    },
+    {
+      "id": "V06-03-04",
+      "slug": "v06-03-04-stone-veining-and-mineral-crystals",
+      "parentPack": "VL-V06-03",
+      "parentPackSlug": "vl-v06-03-material-surface-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-03",
+      "titleZh": "石纹与矿物晶体",
+      "titleEn": "Stone veining and mineral crystals",
+      "altZh": "石纹与矿物晶体：材质表面微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Stone veining and mineral crystals: AI-generated stock visual for the Material surface macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of stone veining and mineral crystals, extreme macro material detail, tactile texture, raking soft light, shallow depth of field, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268597,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#26241E",
+          "#A8A08C",
+          "#676254",
+          "#C3BBA9",
+          "#D9D2C4"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-03-04-master-1080p.mp4",
+            "sha256": "985e24b61af9d78d8a94805c238dcb0dc26969830782690a4d26259e9916a916",
+            "bytes": 2681126
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-03-04-poster-1280.jpg",
+            "sha256": "372413c732c635537f5a00df7628e2d82d074d9c087ab8940c679dea9ad02cc2",
+            "bytes": 174323
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“石纹与矿物晶体” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Stone veining and mineral crystals\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-03-material-surface-macro/#V06-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-03-material-surface-macro/#V06-03-04"
+      }
+    }
+  ]
+}

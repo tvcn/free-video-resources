@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V09-04",
+  "packSlug": "vl-v09-04-windows-details",
+  "titleZh": "门窗与细节 · 建筑与室内空间",
+  "titleEn": "Windows & details — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V09-04-01",
+      "slug": "v09-04-01-arched-window-light-and-shadow",
+      "parentPack": "VL-V09-04",
+      "parentPackSlug": "vl-v09-04-windows-details",
+      "domainId": "V09",
+      "subfamilyId": "V09-04",
+      "titleZh": "拱形窗光影",
+      "titleEn": "Arched window light and shadow",
+      "altZh": "拱形窗光影：门窗与细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Arched window light and shadow: AI-generated stock visual for the Windows & details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of arched window light and shadow, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271363,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#ECD9BA",
+          "#342513",
+          "#65523B",
+          "#958166",
+          "#4E3921"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-04-01-master-1080p.mp4",
+            "sha256": "94a7a7864936914d2c44fd3db4cf493ff4fb10caafc8c9e3d00120673d206361",
+            "bytes": 2370669
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-04-01-poster-1280.jpg",
+            "sha256": "a000960af14937fe3d39250e2a0fc5ae95c702a20f1ee70917b167e8fcc84eac",
+            "bytes": 116977
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“拱形窗光影” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Arched window light and shadow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-04-windows-details/#V09-04-01"
+      }
+    },
+    {
+      "id": "V09-04-02",
+      "slug": "v09-04-02-louvered-window-light-and-shadow",
+      "parentPack": "VL-V09-04",
+      "parentPackSlug": "vl-v09-04-windows-details",
+      "domainId": "V09",
+      "subfamilyId": "V09-04",
+      "titleZh": "百叶窗光影",
+      "titleEn": "Louvered window light and shadow",
+      "altZh": "百叶窗光影：门窗与细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Louvered window light and shadow: AI-generated stock visual for the Windows & details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of louvered window light and shadow, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271403,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#64533D",
+          "#3B2C19",
+          "#A38A6A",
+          "#D5BA93",
+          "#F4E5C3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-04-02-master-1080p.mp4",
+            "sha256": "ba1f1565022cb928f6b498e596849122e5ba63e27e23ccef5ed232ea97dceb3e",
+            "bytes": 1636688
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-04-02-poster-1280.jpg",
+            "sha256": "3650a7d2b11a94235a8ee6b326c0ea74d22c12f16a5012863ef1d1420e7e0d1a",
+            "bytes": 208984
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“百叶窗光影” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Louvered window light and shadow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-04-windows-details/#V09-04-02"
+      }
+    },
+    {
+      "id": "V09-04-03",
+      "slug": "v09-04-03-glass-skylight",
+      "parentPack": "VL-V09-04",
+      "parentPackSlug": "vl-v09-04-windows-details",
+      "domainId": "V09",
+      "subfamilyId": "V09-04",
+      "titleZh": "玻璃天窗",
+      "titleEn": "Glass skylight",
+      "altZh": "玻璃天窗：门窗与细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Glass skylight: AI-generated stock visual for the Windows & details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of glass skylight, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271443,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#867F6C",
+          "#9AACAD",
+          "#3C3A2F",
+          "#ACC1CB",
+          "#E4C9A0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-04-03-master-1080p.mp4",
+            "sha256": "6ca2b845302ec87d9a5b63620308b2984540b6f79e01e5789f91c6e6b45ff61b",
+            "bytes": 2454399
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-04-03-poster-1280.jpg",
+            "sha256": "c794e539aeaffa99427f7b6b8ca4c07b76ba510add5670e8e0e146d5d275e371",
+            "bytes": 194985
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“玻璃天窗” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Glass skylight\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-04-windows-details/#V09-04-03"
+      }
+    },
+    {
+      "id": "V09-04-04",
+      "slug": "v09-04-04-carved-door-and-window-imagery",
+      "parentPack": "VL-V09-04",
+      "parentPackSlug": "vl-v09-04-windows-details",
+      "domainId": "V09",
+      "subfamilyId": "V09-04",
+      "titleZh": "雕花门窗意象",
+      "titleEn": "Carved door and window imagery",
+      "altZh": "雕花门窗意象：门窗与细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Carved door and window imagery: AI-generated stock visual for the Windows & details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA02",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of carved door and window imagery, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 271483,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#402E1E",
+          "#1B110A",
+          "#6E5239",
+          "#977959",
+          "#C2AC8C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-04-04-master-1080p.mp4",
+            "sha256": "ba9869cc4bc76ccbb564014d75f937a0b3e64c520d5bd3c9226a8c872db71505",
+            "bytes": 3478301
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-04-04-poster-1280.jpg",
+            "sha256": "fdfc283f31470dd91fbd42f678f984ff89c30d3eb07657ebfded453fe417faca",
+            "bytes": 277673
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雕花门窗意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Carved door and window imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-04-windows-details/#V09-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-04-windows-details/#V09-04-04"
+      }
+    }
+  ]
+}

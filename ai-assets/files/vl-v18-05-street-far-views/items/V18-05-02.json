@@ -1,0 +1,140 @@
+{
+  "id": "V18-05-02",
+  "slug": "v18-05-02-fishing-harbor-in-morning-mist",
+  "parentPack": "VL-V18-05",
+  "parentPackSlug": "vl-v18-05-street-far-views",
+  "domainId": "V18",
+  "subfamilyId": "V18-05",
+  "titleZh": "渔港晨雾",
+  "titleEn": "Fishing harbor in morning mist",
+  "altZh": "渔港晨雾：人间烟火远景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Fishing harbor in morning mist: AI-generated stock visual for the Street far views theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO10",
+      "MO07",
+      "MO08",
+      "MO01"
+    ],
+    "palettes": [
+      "PA02",
+      "PA08",
+      "PA01"
+    ],
+    "time": [
+      "T04",
+      "T07",
+      "T02",
+      "T03"
+    ],
+    "weather": [
+      "W16",
+      "W03",
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L09",
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M04",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of fishing harbor in morning mist, distant atmospheric view, empty street or rooftop, no faces, no readable signs, cinematic light, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 279173,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#ECE1CB",
+      "#1C1D1A",
+      "#5C4B37",
+      "#9C8465",
+      "#3E372D"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V18-05-02-master-1080p.mp4",
+        "sha256": "7a7b8104f78b1eec5d01012790f4fad02e11f75fca3fde61d783c48c441d8185",
+        "bytes": 2744574
+      },
+      {
+        "role": "poster",
+        "name": "posters/V18-05-02-poster-1280.jpg",
+        "sha256": "a2f2440cc6d250657c0911ae6b7bc5cf445643936761c26dabd97028cb4dcfad",
+        "bytes": 206031
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“渔港晨雾” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-05-street-far-views/#V18-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Fishing harbor in morning mist\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-05-street-far-views/#V18-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-05-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-05-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v18-05-street-far-views/#V18-05-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-05-street-far-views/#V18-05-02"
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V02-04",
+  "packSlug": "vl-v02-04-glaciers-cold",
+  "titleZh": "冰川与寒地 · 山岳与陆地形貌",
+  "titleEn": "Glaciers & cold lands — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V02-04-01",
+      "slug": "v02-04-01-glacier-tongue",
+      "parentPack": "VL-V02-04",
+      "parentPackSlug": "vl-v02-04-glaciers-cold",
+      "domainId": "V02",
+      "subfamilyId": "V02-04",
+      "titleZh": "冰川舌",
+      "titleEn": "Glacier tongue",
+      "altZh": "冰川舌：冰川与寒地主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Glacier tongue: AI-generated stock visual for the Glaciers & cold lands theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of glacier tongue, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263001,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#33393C",
+          "#76A6BD",
+          "#547785",
+          "#B1BCBE",
+          "#E5E4DB"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-04-01-master-1080p.mp4",
+            "sha256": "2490a02fa68306d5948006f4ea28cd6c41c7aebaf129bbb9a735b485f19ebebd",
+            "bytes": 5332312
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-04-01-poster-1280.jpg",
+            "sha256": "898423f2892172f49d7fc89313472bd0707a58a640e30134980909a1be4402c4",
+            "bytes": 337159
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冰川舌” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Glacier tongue\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01"
+      }
+    },
+    {
+      "id": "V02-04-02",
+      "slug": "v02-04-02-vast-ice-field",
+      "parentPack": "VL-V02-04",
+      "parentPackSlug": "vl-v02-04-glaciers-cold",
+      "domainId": "V02",
+      "subfamilyId": "V02-04",
+      "titleZh": "冰原",
+      "titleEn": "Vast ice field",
+      "altZh": "冰原：冰川与寒地主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Vast ice field: AI-generated stock visual for the Glaciers & cold lands theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of vast ice field, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263041,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#83AFC5",
+          "#60889B",
+          "#34454D",
+          "#AEC0C9",
+          "#D7DEE0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-04-02-master-1080p.mp4",
+            "sha256": "d95c69411ee92c0a5093aaf1ed844dc7831b807633cb2be6655c6c87dd01e2e4",
+            "bytes": 4170086
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-04-02-poster-1280.jpg",
+            "sha256": "ac15dc4fd7f0e13af8c5ca240a830acb0fefddb3f4d96bc1163a33c85f40adb5",
+            "bytes": 314568
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冰原” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Vast ice field\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/#V02-04-02"
+      }
+    },
+    {
+      "id": "V02-04-03",
+      "slug": "v02-04-03-blue-ice-cave",
+      "parentPack": "VL-V02-04",
+      "parentPackSlug": "vl-v02-04-glaciers-cold",
+      "domainId": "V02",
+      "subfamilyId": "V02-04",
+      "titleZh": "蓝冰洞",
+      "titleEn": "Blue ice cave",
+      "altZh": "蓝冰洞：冰川与寒地主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Blue ice cave: AI-generated stock visual for the Glaciers & cold lands theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of blue ice cave, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263081,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3C6D80",
+          "#799DA9",
+          "#143341",
+          "#B6C0C3",
+          "#EAE4DD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-04-03-master-1080p.mp4",
+            "sha256": "35e45ddef6eab3270089bc27ef7ab17dafb4bd39371246bf3778fd8b26e43261",
+            "bytes": 3486644
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-04-03-poster-1280.jpg",
+            "sha256": "eec324d11103deef5694d7514c358b831dc948925b221fe1660bc677219ba020",
+            "bytes": 302932
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蓝冰洞” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Blue ice cave\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/#V02-04-03"
+      }
+    },
+    {
+      "id": "V02-04-04",
+      "slug": "v02-04-04-snowfield-and-snow-ridges",
+      "parentPack": "VL-V02-04",
+      "parentPackSlug": "vl-v02-04-glaciers-cold",
+      "domainId": "V02",
+      "subfamilyId": "V02-04",
+      "titleZh": "雪原雪丘",
+      "titleEn": "Snowfield and snow ridges",
+      "altZh": "雪原雪丘：冰川与寒地主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snowfield and snow ridges: AI-generated stock visual for the Glaciers & cold lands theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snowfield and snow ridges, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 263121,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#598599",
+          "#7D9DAF",
+          "#304D57",
+          "#EEE3D2",
+          "#C2BDB8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-04-04-master-1080p.mp4",
+            "sha256": "a119f20304ebbd502dcaeadd1810acaf7cacd235b07e8372c60821f9027e415c",
+            "bytes": 3668929
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-04-04-poster-1280.jpg",
+            "sha256": "46aec3f821606f5329a578b43ee2183f92726d021a95f7058422d30ae1c4eb82",
+            "bytes": 300214
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雪原雪丘” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snowfield and snow ridges\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/#V02-04-04"
+      }
+    }
+  ]
+}

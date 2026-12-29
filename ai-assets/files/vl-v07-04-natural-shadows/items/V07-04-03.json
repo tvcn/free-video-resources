@@ -1,0 +1,130 @@
+{
+  "id": "V07-04-03",
+  "slug": "v07-04-03-reflections-on-calm-water",
+  "parentPack": "VL-V07-04",
+  "parentPackSlug": "vl-v07-04-natural-shadows",
+  "domainId": "V07",
+  "subfamilyId": "V07-04",
+  "titleZh": "水面倒影",
+  "titleEn": "Reflections on calm water",
+  "altZh": "水面倒影：自然纹影主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Reflections on calm water: AI-generated stock visual for the Natural shadows & reflections theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of reflections on calm water, graphic natural shadows or reflections, high readability, calm composition, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 269519,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#C0BAA7",
+      "#16170C",
+      "#6E6A58",
+      "#433B22",
+      "#2D2E1F"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-04-03-master-1080p.mp4",
+        "sha256": "ce7c13202969293351576ddcf6a239b5b6e6a8da7dbfaceccdcc34740c8090aa",
+        "bytes": 2226046
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-04-03-poster-1280.jpg",
+        "sha256": "2e3d63a2809c3f4e4886a724c5c19210f7a49fea882bdb5093659ec07be5cddf",
+        "bytes": 204608
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“水面倒影” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-04-natural-shadows/#V07-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Reflections on calm water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-04-natural-shadows/#V07-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-04-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-04-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-04-natural-shadows/#V07-04-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-04-natural-shadows/#V07-04-03"
+  }
+}

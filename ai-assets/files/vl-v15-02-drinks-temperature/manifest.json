@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V15-02",
+  "packSlug": "vl-v15-02-drinks-temperature",
+  "titleZh": "饮品与温度 · 食物、饮品与餐桌",
+  "titleEn": "Drinks & temperature — Food, drinks & table",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V15-02-01",
+      "slug": "v15-02-01-latte-art",
+      "parentPack": "VL-V15-02",
+      "parentPackSlug": "vl-v15-02-drinks-temperature",
+      "domainId": "V15",
+      "subfamilyId": "V15-02",
+      "titleZh": "咖啡拉花",
+      "titleEn": "Latte art",
+      "altZh": "咖啡拉花：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Latte art: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO04",
+          "MO02"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA02",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of latte art, editorial beverage photography, glass texture and steam or bubbles, clean background, no logos or text, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276025,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#675138",
+          "#3C2812",
+          "#AA8962",
+          "#D7B78A",
+          "#E9DAC0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-02-01-master-1080p.mp4",
+            "sha256": "ac78468efd20e7a122c71f9d0c50610ac9f1ea50b9e62054d9895c5d854d4a78",
+            "bytes": 1639886
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-02-01-poster-1280.jpg",
+            "sha256": "bf14750e69b3fd2b8b769f0267919b0ecd12e4e5ae8d8e2e53f7d478f6460f5c",
+            "bytes": 115096
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“咖啡拉花” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Latte art\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-01"
+      }
+    },
+    {
+      "id": "V15-02-02",
+      "slug": "v15-02-02-hot-tea-steam",
+      "parentPack": "VL-V15-02",
+      "parentPackSlug": "vl-v15-02-drinks-temperature",
+      "domainId": "V15",
+      "subfamilyId": "V15-02",
+      "titleZh": "热茶蒸汽",
+      "titleEn": "Hot tea steam",
+      "altZh": "热茶蒸汽：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Hot tea steam: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO04"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of hot tea steam, editorial beverage photography, glass texture and steam or bubbles, clean background, no logos or text, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276065,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5B584A",
+          "#51220F",
+          "#8D8067",
+          "#B09D81",
+          "#D7C4A8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-02-02-master-1080p.mp4",
+            "sha256": "47403be03244495d2f50b7af78462e19896371cb2554408b9321a41f36b32f85",
+            "bytes": 1559923
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-02-02-poster-1280.jpg",
+            "sha256": "b6cc2d5b513c28a79118630692567d3c680c58d90dec30b7af331a6c8a5d18e3",
+            "bytes": 119649
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“热茶蒸汽” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Hot tea steam\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-02"
+      }
+    },
+    {
+      "id": "V15-02-03",
+      "slug": "v15-02-03-sparkling-water",
+      "parentPack": "VL-V15-02",
+      "parentPackSlug": "vl-v15-02-drinks-temperature",
+      "domainId": "V15",
+      "subfamilyId": "V15-02",
+      "titleZh": "气泡水",
+      "titleEn": "Sparkling water",
+      "altZh": "气泡水：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sparkling water: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sparkling water, editorial beverage photography, glass texture and steam or bubbles, clean background, no logos or text, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276105,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#93876F",
+          "#CDBD9F",
+          "#464132",
+          "#5E5D4D",
+          "#786D58"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-02-03-master-1080p.mp4",
+            "sha256": "d1b62420481bf57000bb818c631a9888486639b76a9c75439615b0457554b3f7",
+            "bytes": 2852087
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-02-03-poster-1280.jpg",
+            "sha256": "ffb53a3af4a71b6cbc4d5e7888fa606256648ca5905f01a80976ec50c9b8aae6",
+            "bytes": 193456
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“气泡水” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sparkling water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-03"
+      }
+    },
+    {
+      "id": "V15-02-04",
+      "slug": "v15-02-04-fruit-juice-pour",
+      "parentPack": "VL-V15-02",
+      "parentPackSlug": "vl-v15-02-drinks-temperature",
+      "domainId": "V15",
+      "subfamilyId": "V15-02",
+      "titleZh": "果汁倒入",
+      "titleEn": "Fruit juice pour",
+      "altZh": "果汁倒入：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fruit juice pour: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override2",
+        "prompt": "High-end editorial still-life stock photograph of a clear glass jug suspended in mid-air while pouring fresh orange juice into a tall glass of fruit punch with ice cubes and fruit slices, bright droplets and splash, sunlit kitchen counter and window, jug pouring on its own, no hands, no arms, no fingers, no person, object-only composition, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276145,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6F5339",
+          "#352E26",
+          "#A78151",
+          "#CBB17E",
+          "#E1DAC0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-02-04-master-1080p.mp4",
+            "sha256": "5c7dba81c2d7d1078e1c15e85613913d88161d98263c23fc45aca0ee2897f772",
+            "bytes": 1905309
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-02-04-poster-1280.jpg",
+            "sha256": "19c8f2e3b3bd8459023a668dfe27f628e5e01c441322f05d345c441ec94c3579",
+            "bytes": 165118
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“果汁倒入” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fruit juice pour\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-04"
+      }
+    },
+    {
+      "id": "V15-02-05",
+      "slug": "v15-02-05-milk-swirling-into-coffee",
+      "parentPack": "VL-V15-02",
+      "parentPackSlug": "vl-v15-02-drinks-temperature",
+      "domainId": "V15",
+      "subfamilyId": "V15-02",
+      "titleZh": "牛奶旋入",
+      "titleEn": "Milk swirling into coffee",
+      "altZh": "牛奶旋入：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Milk swirling into coffee: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of milk swirling into coffee, editorial beverage photography, glass texture and steam or bubbles, clean background, no logos or text, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276185,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#84725C",
+          "#ADA089",
+          "#4A2E17",
+          "#C8BCA6",
+          "#E2D6BE"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-02-05-master-1080p.mp4",
+            "sha256": "f3bc973ddc7d3c1f5692c25c6298a4b65d4c8aa42691fee7b569f8702eccaaab",
+            "bytes": 1749101
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-02-05-poster-1280.jpg",
+            "sha256": "852ebd446bf0210883791ce138d26e7328ad20a87901bf27dab8b691246474ba",
+            "bytes": 121615
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“牛奶旋入” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Milk swirling into coffee\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-05"
+      }
+    },
+    {
+      "id": "V15-02-06",
+      "slug": "v15-02-06-ice-water-glass-condensation",
+      "parentPack": "VL-V15-02",
+      "parentPackSlug": "vl-v15-02-drinks-temperature",
+      "domainId": "V15",
+      "subfamilyId": "V15-02",
+      "titleZh": "冰水杯壁",
+      "titleEn": "Ice water glass condensation",
+      "altZh": "冰水杯壁：饮品与温度主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ice water glass condensation: AI-generated stock visual for the Drinks & temperature theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ice water glass condensation, editorial beverage photography, glass texture and steam or bubbles, clean background, no logos or text, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276225,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5B584F",
+          "#2F2920",
+          "#9B8D74",
+          "#BDAE95",
+          "#E4D5B8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-02-06-master-1080p.mp4",
+            "sha256": "4b230d5e602386a003a4f40d401c01c05dfdb6c7aa6508735adbc7285b403eb7",
+            "bytes": 2512104
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-02-06-poster-1280.jpg",
+            "sha256": "d89ca60e50e804c52b400c6c62ad0a3f536e9c7e4ffb42fcbadb4866a0701539",
+            "bytes": 164544
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冰水杯壁” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ice water glass condensation\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-02-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-02-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-02-drinks-temperature/#V15-02-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-02-drinks-temperature/#V15-02-06"
+      }
+    }
+  ]
+}

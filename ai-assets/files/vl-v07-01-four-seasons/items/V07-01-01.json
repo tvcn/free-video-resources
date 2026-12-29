@@ -1,0 +1,136 @@
+{
+  "id": "V07-01-01",
+  "slug": "v07-01-01-spring-blossom-signal",
+  "parentPack": "VL-V07-01",
+  "parentPackSlug": "vl-v07-01-four-seasons",
+  "domainId": "V07",
+  "subfamilyId": "V07-01",
+  "titleZh": "春日花信",
+  "titleEn": "Spring blossom signal",
+  "altZh": "春日花信：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Spring blossom signal: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03",
+      "MO04",
+      "MO02",
+      "MO05"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04",
+      "PA02",
+      "PA09",
+      "PA05"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05",
+      "SE01"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of spring blossom signal, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 268921,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#484129",
+      "#23291B",
+      "#836C4A",
+      "#C2A581",
+      "#EAD8BE"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-01-01-master-1080p.mp4",
+        "sha256": "8faf53cc3d4fdf871c60369ca110e1b50392bddd321346ccb479ce272c88fe36",
+        "bytes": 2772497
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-01-01-poster-1280.jpg",
+        "sha256": "e067159d71fc28ca6da82e5e02c8d5f824505c373c56c8bbc46d1ed79d2dcf6c",
+        "bytes": 180488
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“春日花信” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Spring blossom signal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-01"
+  }
+}

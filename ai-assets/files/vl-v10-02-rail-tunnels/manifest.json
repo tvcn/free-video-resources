@@ -1,0 +1,687 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V10-02",
+  "packSlug": "vl-v10-02-rail-tunnels",
+  "titleZh": "轨道与隧道 · 交通、桥路与基础设施",
+  "titleEn": "Rail & tunnels — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V10-02-01",
+      "slug": "v10-02-01-alpine-railway",
+      "parentPack": "VL-V10-02",
+      "parentPackSlug": "vl-v10-02-rail-tunnels",
+      "domainId": "V10",
+      "subfamilyId": "V10-02",
+      "titleZh": "高山铁路",
+      "titleEn": "Alpine railway",
+      "altZh": "高山铁路：轨道与隧道主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Alpine railway: AI-generated stock visual for the Rail & tunnels theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of alpine railway, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272029,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#31352F",
+          "#161B18",
+          "#515653",
+          "#848987",
+          "#CECFC8"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-02-01-master-1080p.mp4",
+            "sha256": "28d1b4854a8c11c591ff06fd8c9ba3d4dded20118124cdb3bb7750e7fa01fb00",
+            "bytes": 3660468
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-02-01-poster-1280.jpg",
+            "sha256": "5fca9d78c032d9246fa0ce39e3a19581c97e7dd96882de6b07533d114e22111e",
+            "bytes": 282410
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“高山铁路” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Alpine railway\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-02-rail-tunnels/#V10-02-01"
+      }
+    },
+    {
+      "id": "V10-02-02",
+      "slug": "v10-02-02-city-light-rail",
+      "parentPack": "VL-V10-02",
+      "parentPackSlug": "vl-v10-02-rail-tunnels",
+      "domainId": "V10",
+      "subfamilyId": "V10-02",
+      "titleZh": "城市轻轨",
+      "titleEn": "City light rail",
+      "altZh": "城市轻轨：轨道与隧道主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "City light rail: AI-generated stock visual for the Rail & tunnels theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of city light rail, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272069,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#494D4D",
+          "#0B0F10",
+          "#968F86",
+          "#2D3130",
+          "#1A2427"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-02-02-master-1080p.mp4",
+            "sha256": "e5d5561d318b3ac1770953e9ee71b44b83fd6cdb8d40d8c8c75d47b6cb5ba8f9",
+            "bytes": 2823102
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-02-02-poster-1280.jpg",
+            "sha256": "56637edc256ac1043c5bc2567cbea93d0aebe93f8d2533cf32a66fd119e04d66",
+            "bytes": 244366
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“城市轻轨” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"City light rail\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-02-rail-tunnels/#V10-02-02"
+      }
+    },
+    {
+      "id": "V10-02-03",
+      "slug": "v10-02-03-train-entering-a-tunnel",
+      "parentPack": "VL-V10-02",
+      "parentPackSlug": "vl-v10-02-rail-tunnels",
+      "domainId": "V10",
+      "subfamilyId": "V10-02",
+      "titleZh": "火车穿越隧道",
+      "titleEn": "Train entering a tunnel",
+      "altZh": "火车穿越隧道：轨道与隧道主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Train entering a tunnel: AI-generated stock visual for the Rail & tunnels theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO08",
+          "MO09",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of train entering a tunnel, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272109,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0D100F",
+          "#3B4341",
+          "#232725",
+          "#535C59",
+          "#828279"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-02-03-master-1080p.mp4",
+            "sha256": "81954896e652ebee162b157b9fa3a632a01e26b5928ed0773eb64b20d626e44a",
+            "bytes": 3401159
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-02-03-poster-1280.jpg",
+            "sha256": "2c5a54a4a19efa75b6782254da9e57b30676b20d920ea3a3e2d36ead894368c9",
+            "bytes": 242340
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“火车穿越隧道” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Train entering a tunnel\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-02-rail-tunnels/#V10-02-03"
+      }
+    },
+    {
+      "id": "V10-02-04",
+      "slug": "v10-02-04-snowfield-railway",
+      "parentPack": "VL-V10-02",
+      "parentPackSlug": "vl-v10-02-rail-tunnels",
+      "domainId": "V10",
+      "subfamilyId": "V10-02",
+      "titleZh": "雪地铁路",
+      "titleEn": "Snowfield railway",
+      "altZh": "雪地铁路：轨道与隧道主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snowfield railway: AI-generated stock visual for the Rail & tunnels theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA11"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snowfield railway, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272149,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#81929B",
+          "#9DA9AF",
+          "#48575D",
+          "#B8BEC1",
+          "#D9D8D4"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-02-04-master-1080p.mp4",
+            "sha256": "de9e126526efcb35147bdb6f3eb82c0a6b28fdf134e2c9b1c8d40556c3be04f5",
+            "bytes": 2831363
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-02-04-poster-1280.jpg",
+            "sha256": "16fd5b0551275aa6f18a0853664d07405f27bbf2e46f4a98fae12a5f02709071",
+            "bytes": 259685
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雪地铁路” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snowfield railway\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-02-rail-tunnels/#V10-02-04"
+      }
+    },
+    {
+      "id": "V10-02-05",
+      "slug": "v10-02-05-empty-subway-platform",
+      "parentPack": "VL-V10-02",
+      "parentPackSlug": "vl-v10-02-rail-tunnels",
+      "domainId": "V10",
+      "subfamilyId": "V10-02",
+      "titleZh": "空地铁站台",
+      "titleEn": "Empty subway platform",
+      "altZh": "空地铁站台：轨道与隧道主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Empty subway platform: AI-generated stock visual for the Rail & tunnels theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM07",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M06",
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of empty subway platform, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 272189,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1D2624",
+          "#091010",
+          "#A09687",
+          "#595A4F",
+          "#C6BCAC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V10-02-05-master-1080p.mp4",
+            "sha256": "03ab55a99ee5623243c9906ad428ccb8fa538972dd225022f804a49c68d56bbc",
+            "bytes": 2857853
+          },
+          {
+            "role": "poster",
+            "name": "posters/V10-02-05-poster-1280.jpg",
+            "sha256": "bfadcd24a805872e480323a87e31ab7ccc453928bbf4f0d7e78cefa8c12f3209",
+            "bytes": 197631
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“空地铁站台” by TVCN（https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Empty subway platform\" by TVCN (https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V10-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V10-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v10-02-rail-tunnels/#V10-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v10-02-rail-tunnels/#V10-02-05"
+      }
+    }
+  ]
+}

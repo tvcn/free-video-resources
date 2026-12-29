@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V17-02",
+  "packSlug": "vl-v17-02-fluid-smoke",
+  "titleZh": "流体与烟雾 · 抽象背景、特效与转场",
+  "titleEn": "Fluid & smoke — Abstract, FX & transitions",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V17-02-01",
+      "slug": "v17-02-01-ink-dispersing-in-water",
+      "parentPack": "VL-V17-02",
+      "parentPackSlug": "vl-v17-02-fluid-smoke",
+      "domainId": "V17",
+      "subfamilyId": "V17-02",
+      "titleZh": "墨彩扩散",
+      "titleEn": "Ink dispersing in water",
+      "altZh": "墨彩扩散：流体与烟雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ink dispersing in water: AI-generated stock visual for the Fluid & smoke theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ink dispersing in water, high-speed abstract fluid or smoke, rich color on clean background, elegant motion, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277690,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#101519",
+          "#070F15",
+          "#1F2328",
+          "#57504F",
+          "#7A8B93"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-02-01-master-1080p.mp4",
+            "sha256": "2f1df0de82bf134ddf87ad8f645c3efb248c2f80e85795e5b4752fcbcff8049f",
+            "bytes": 1830229
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-02-01-poster-1280.jpg",
+            "sha256": "5045f23886cd713be825c5cb61440bb4d7fc5a1c5b9a1aa3490205305fe211b5",
+            "bytes": 135576
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“墨彩扩散” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ink dispersing in water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/#V17-02-01"
+      }
+    },
+    {
+      "id": "V17-02-02",
+      "slug": "v17-02-02-ribbons-of-smoke",
+      "parentPack": "VL-V17-02",
+      "parentPackSlug": "vl-v17-02-fluid-smoke",
+      "domainId": "V17",
+      "subfamilyId": "V17-02",
+      "titleZh": "烟雾丝带",
+      "titleEn": "Ribbons of smoke",
+      "altZh": "烟雾丝带：流体与烟雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ribbons of smoke: AI-generated stock visual for the Fluid & smoke theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ribbons of smoke, high-speed abstract fluid or smoke, rich color on clean background, elegant motion, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277730,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#373A47",
+          "#7F828F",
+          "#090D14",
+          "#0F151D",
+          "#151C26"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-02-02-master-1080p.mp4",
+            "sha256": "08ec28b84f68f014dbf3ef7472fa9ccbab870bfd617500340ba05400903a7788",
+            "bytes": 1735171
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-02-02-poster-1280.jpg",
+            "sha256": "414c6acbd4892dd47579ace95f3c64e1ff5ca4a190a0e68a361c9ce115849a63",
+            "bytes": 139400
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-02-02-vertical-1080x1920.mp4",
+            "sha256": "07c9a32ed989e548fc9d8ee4b196439aa873ab4d6f05c321c23de8c6850e9675",
+            "bytes": 1656484
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“烟雾丝带” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ribbons of smoke\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/#V17-02-02"
+      }
+    },
+    {
+      "id": "V17-02-03",
+      "slug": "v17-02-03-colorful-fluids-mixing",
+      "parentPack": "VL-V17-02",
+      "parentPackSlug": "vl-v17-02-fluid-smoke",
+      "domainId": "V17",
+      "subfamilyId": "V17-02",
+      "titleZh": "彩色流体混合",
+      "titleEn": "Colorful fluids mixing",
+      "altZh": "彩色流体混合：流体与烟雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Colorful fluids mixing: AI-generated stock visual for the Fluid & smoke theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of colorful fluids mixing, high-speed abstract fluid or smoke, rich color on clean background, elegant motion, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277770,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#0D171F",
+          "#857772",
+          "#262A34",
+          "#070F15",
+          "#201A23"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-02-03-master-1080p.mp4",
+            "sha256": "35d535740cc1ebd89230818c0ff682bd834c91f79499e3183870ae2fb2371775",
+            "bytes": 1876937
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-02-03-poster-1280.jpg",
+            "sha256": "971bd6aa5ac84d8ced154274655f0c2b6211df68c7b01b24b5028d4335583b5a",
+            "bytes": 151832
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-02-03-vertical-1080x1920.mp4",
+            "sha256": "088fef654f16719827cf8c51807c223a2c3cca5bca723c7f78dff5e7dbe11a5b",
+            "bytes": 1962773
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“彩色流体混合” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Colorful fluids mixing\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/#V17-02-03"
+      }
+    },
+    {
+      "id": "V17-02-04",
+      "slug": "v17-02-04-water-ripple-refraction",
+      "parentPack": "VL-V17-02",
+      "parentPackSlug": "vl-v17-02-fluid-smoke",
+      "domainId": "V17",
+      "subfamilyId": "V17-02",
+      "titleZh": "水波折射",
+      "titleEn": "Water ripple refraction",
+      "altZh": "水波折射：流体与烟雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Water ripple refraction: AI-generated stock visual for the Fluid & smoke theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of water ripple refraction, high-speed abstract fluid or smoke, rich color on clean background, elegant motion, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277810,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#353A3E",
+          "#0A0E12",
+          "#757979",
+          "#212427",
+          "#141C23"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-02-04-master-1080p.mp4",
+            "sha256": "99d07a80a936cef75ca6d1e4c8cfdad9d71a9543ea9cd9e1861355838d5bb993",
+            "bytes": 1833969
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-02-04-poster-1280.jpg",
+            "sha256": "f53d39c3d5140672792354e0627ed02ef2a011886b8851896806757c42b6f47b",
+            "bytes": 164294
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水波折射” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Water ripple refraction\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/#V17-02-04"
+      }
+    },
+    {
+      "id": "V17-02-05",
+      "slug": "v17-02-05-water-splash-slow-motion",
+      "parentPack": "VL-V17-02",
+      "parentPackSlug": "vl-v17-02-fluid-smoke",
+      "domainId": "V17",
+      "subfamilyId": "V17-02",
+      "titleZh": "水滴飞溅慢动作",
+      "titleEn": "Water splash slow motion",
+      "altZh": "水滴飞溅慢动作：流体与烟雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Water splash slow motion: AI-generated stock visual for the Fluid & smoke theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA01",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM08",
+          "CM02"
+        ],
+        "functions": [
+          "UF04",
+          "UF05",
+          "UF03"
+        ],
+        "useCases": [
+          "M05",
+          "M07",
+          "M08",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of water splash slow motion, high-speed abstract fluid or smoke, rich color on clean background, elegant motion, no text, abstract cinematic background, smooth gradients, clean dark negative space, refined modern 3D render quality, no text. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 277850,
+        "generatedAt": "2026-12-29",
+        "motion": "seamlessLoop"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "seamless",
+        "loopVerified": true,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#36393C",
+          "#090E13",
+          "#73736F",
+          "#1F2125",
+          "#12191F"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V17-02-05-master-1080p.mp4",
+            "sha256": "9d2734e133f33211380e8a7288716840bcf88734192468ff176e25fc755dc263",
+            "bytes": 2296770
+          },
+          {
+            "role": "poster",
+            "name": "posters/V17-02-05-poster-1280.jpg",
+            "sha256": "ca2c156d5538a73825926a1ef6740ed541eb668d2c37b2fc1abdce504401185e",
+            "bytes": 184257
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V17-02-05-vertical-1080x1920.mp4",
+            "sha256": "25ecb1a0906036bcc944c52cacc5612314517cc5976f8cf48edf89d5cfbf5d65",
+            "bytes": 2257327
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水滴飞溅慢动作” by TVCN（https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Water splash slow motion\" by TVCN (https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V17-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V17-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v17-02-fluid-smoke/#V17-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v17-02-fluid-smoke/#V17-02-05"
+      }
+    }
+  ]
+}

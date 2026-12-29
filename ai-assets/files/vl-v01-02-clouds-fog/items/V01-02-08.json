@@ -1,0 +1,139 @@
+{
+  "id": "V01-02-08",
+  "slug": "v01-02-08-advection-fog-over-a-city-skyline",
+  "parentPack": "VL-V01-02",
+  "parentPackSlug": "vl-v01-02-clouds-fog",
+  "domainId": "V01",
+  "subfamilyId": "V01-02",
+  "titleZh": "平流雾城市",
+  "titleEn": "Advection fog over a city skyline",
+  "altZh": "平流雾城市：云与雾主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Advection fog over a city skyline: AI-generated stock visual for the Clouds & fog theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO08"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03"
+    ],
+    "time": [
+      "T02",
+      "T08"
+    ],
+    "weather": [
+      "W02",
+      "W03",
+      "W05"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of advection fog over a city skyline, layered natural cloud formations, soft volumetric light, aerial or wide view, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261505,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#AFA89C",
+      "#3B3A35",
+      "#898071",
+      "#CDBFAA",
+      "#ECDEC4"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-02-08-master-1080p.mp4",
+        "sha256": "545ffe388b20c2610f1e682467b97541efc4c0bd759baafd616572063978b16e",
+        "bytes": 2050916
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-02-08-poster-1280.jpg",
+        "sha256": "c5ae727f98297561a1cf90e68630b3a50deaf2612cdb9c7b776e587855402a85",
+        "bytes": 153681
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-02-08-vertical-1080x1920.mp4",
+        "sha256": "9962272f31f6a914e2e9a19f106ec0d27897d324963e19d532adfef257e8137f",
+        "bytes": 1933783
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“平流雾城市” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-02-clouds-fog/#V01-02-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Advection fog over a city skyline\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-02-clouds-fog/#V01-02-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-02-08/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-02-08/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-02-clouds-fog/#V01-02-08",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-02-clouds-fog/#V01-02-08"
+  }
+}

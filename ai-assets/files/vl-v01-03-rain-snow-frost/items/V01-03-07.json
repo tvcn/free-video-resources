@@ -1,0 +1,144 @@
+{
+  "id": "V01-03-07",
+  "slug": "v01-03-07-rime-frost-crystals-on-branches",
+  "parentPack": "VL-V01-03",
+  "parentPackSlug": "vl-v01-03-rain-snow-frost",
+  "domainId": "V01",
+  "subfamilyId": "V01-03",
+  "titleZh": "雾凇冰晶",
+  "titleEn": "Rime frost crystals on branches",
+  "altZh": "雾凇冰晶：降水与凝冻主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Rime frost crystals on branches: AI-generated stock visual for the Rain, snow & frost theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO09",
+      "MO08"
+    ],
+    "palettes": [
+      "PA01",
+      "PA03",
+      "PA11"
+    ],
+    "time": [
+      "T02",
+      "T08"
+    ],
+    "weather": [
+      "W02",
+      "W09",
+      "W14",
+      "W03",
+      "W05"
+    ],
+    "season": [
+      "SE05",
+      "SE04"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of rime frost crystals on branches, visible precipitation, cool clean atmosphere, natural water droplets and frost detail, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 261761,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#555B62",
+      "#2F3339",
+      "#9A8E86",
+      "#E4E5DA",
+      "#D1CCBE"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V01-03-07-master-1080p.mp4",
+        "sha256": "2cc4df6551bbd71deb0a807c7b1af38ded898c45808a3b0f9afaa3d3db5f0a4d",
+        "bytes": 3009636
+      },
+      {
+        "role": "poster",
+        "name": "posters/V01-03-07-poster-1280.jpg",
+        "sha256": "0fb948216f08b02639ccba985c769b9b8a54424d55ff559406669186cdbe7768",
+        "bytes": 207561
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V01-03-07-vertical-1080x1920.mp4",
+        "sha256": "992c3755c793878dec3beb8e4cfef5b23756245f8f535509d3915bf93145af12",
+        "bytes": 2217188
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“雾凇冰晶” by TVCN（https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Rime frost crystals on branches\" by TVCN (https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V01-03-07/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V01-03-07/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v01-03-rain-snow-frost/#V01-03-07"
+  }
+}

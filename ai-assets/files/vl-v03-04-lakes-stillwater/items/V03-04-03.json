@@ -1,0 +1,131 @@
+{
+  "id": "V03-04-03",
+  "slug": "v03-04-03-high-altitude-blue-lake",
+  "parentPack": "VL-V03-04",
+  "parentPackSlug": "vl-v03-04-lakes-stillwater",
+  "domainId": "V03",
+  "subfamilyId": "V03-04",
+  "titleZh": "高原蓝湖",
+  "titleEn": "High-altitude blue lake",
+  "altZh": "高原蓝湖：湖泊与静水主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "High-altitude blue lake: AI-generated stock visual for the Lakes & still water theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO07"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of high-altitude blue lake, tranquil water surface, clean reflections, serene composition, soft natural light, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264154,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#32616E",
+      "#1E3C41",
+      "#528597",
+      "#8EACB6",
+      "#BFD3DB"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-04-03-master-1080p.mp4",
+        "sha256": "da96ec9d6cd2972b0c89c441021c7fc046eacff4ab8c94f1c685b6c081f496a5",
+        "bytes": 2388862
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-04-03-poster-1280.jpg",
+        "sha256": "68e48b7d08b18c360dc3ae55e02b0cff711e52e6ba0687a3034ef4019b32d477",
+        "bytes": 154345
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“高原蓝湖” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"High-altitude blue lake\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-04-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-04-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-04-lakes-stillwater/#V03-04-03"
+  }
+}

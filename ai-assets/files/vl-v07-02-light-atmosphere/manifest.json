@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V07-02",
+  "packSlug": "vl-v07-02-light-atmosphere",
+  "titleZh": "光线氛围 · 季节、光影与自然氛围",
+  "titleEn": "Light & atmosphere — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V07-02-01",
+      "slug": "v07-02-01-tyndall-light-in-a-forest",
+      "parentPack": "VL-V07-02",
+      "parentPackSlug": "vl-v07-02-light-atmosphere",
+      "domainId": "V07",
+      "subfamilyId": "V07-02",
+      "titleZh": "森林丁达尔光",
+      "titleEn": "Tyndall light in a forest",
+      "altZh": "森林丁达尔光：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tyndall light in a forest: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO07",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tyndall light in a forest, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269106,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6C5938",
+          "#181A11",
+          "#BFA47B",
+          "#443B25",
+          "#2D2D1D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-02-01-master-1080p.mp4",
+            "sha256": "43afd765a4ef330fb5772582edeb30ebb4ddaf3c89b7c8c87f4bdaff90dd6a02",
+            "bytes": 2524617
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-02-01-poster-1280.jpg",
+            "sha256": "9db84ba6f5f8a98c8b16e06a7364e549bc45de0412d0f314b49c0784627a2830",
+            "bytes": 206036
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“森林丁达尔光” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tyndall light in a forest\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-01"
+      }
+    },
+    {
+      "id": "V07-02-02",
+      "slug": "v07-02-02-backlit-grass-blades",
+      "parentPack": "VL-V07-02",
+      "parentPackSlug": "vl-v07-02-light-atmosphere",
+      "domainId": "V07",
+      "subfamilyId": "V07-02",
+      "titleZh": "草叶逆光",
+      "titleEn": "Backlit grass blades",
+      "altZh": "草叶逆光：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Backlit grass blades: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of backlit grass blades, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269146,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#887635",
+          "#C8AD70",
+          "#262917",
+          "#635729",
+          "#464620"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-02-02-master-1080p.mp4",
+            "sha256": "cf594793c4ddff4fb4004963497b3529855ff6f6aa481a6c78b54b70bdd684a3",
+            "bytes": 3635657
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-02-02-poster-1280.jpg",
+            "sha256": "0b220ce3a6da10b7c08d33e7a67ca1d10e27db6044fd8d95a80aed7fba98a7e3",
+            "bytes": 214886
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“草叶逆光” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Backlit grass blades\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-02"
+      }
+    },
+    {
+      "id": "V07-02-03",
+      "slug": "v07-02-03-sparkling-water-surface",
+      "parentPack": "VL-V07-02",
+      "parentPackSlug": "vl-v07-02-light-atmosphere",
+      "domainId": "V07",
+      "subfamilyId": "V07-02",
+      "titleZh": "水面波光",
+      "titleEn": "Sparkling water surface",
+      "altZh": "水面波光：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sparkling water surface: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sparkling water surface, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269186,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5E665B",
+          "#2D3126",
+          "#99947F",
+          "#C8B99D",
+          "#EEDFC5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-02-03-master-1080p.mp4",
+            "sha256": "8ccdfca1cfd665c1beb6fa60b4bbbc46dda65a360ed4a8ad5694c800977f07ef",
+            "bytes": 1570672
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-02-03-poster-1280.jpg",
+            "sha256": "ac52ccf2f0d3c322fde6715159b9695b8699c34002d9d47309dfd956b34f3fe7",
+            "bytes": 160885
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水面波光” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sparkling water surface\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-03"
+      }
+    },
+    {
+      "id": "V07-02-04",
+      "slug": "v07-02-04-warm-light-on-a-rock-face",
+      "parentPack": "VL-V07-02",
+      "parentPackSlug": "vl-v07-02-light-atmosphere",
+      "domainId": "V07",
+      "subfamilyId": "V07-02",
+      "titleZh": "岩石暖光",
+      "titleEn": "Warm light on a rock face",
+      "altZh": "岩石暖光：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Warm light on a rock face: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04"
+        ],
+        "time": [
+          "T07"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of warm light on a rock face, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269226,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#755B3B",
+          "#C1A178",
+          "#222013",
+          "#4F3F27",
+          "#393221"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-02-04-master-1080p.mp4",
+            "sha256": "07300ea91bbe9f332c60191aca3a7df64e7ec22546aef42f3e8bb04bf905bdf1",
+            "bytes": 1969155
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-02-04-poster-1280.jpg",
+            "sha256": "f747d1e8e979ee6c1f698e0d4d5226c0a7fdd36924d42a964d66907ead90caee",
+            "bytes": 193079
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“岩石暖光” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Warm light on a rock face\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-04"
+      }
+    },
+    {
+      "id": "V07-02-05",
+      "slug": "v07-02-05-cold-moonlight-glow",
+      "parentPack": "VL-V07-02",
+      "parentPackSlug": "vl-v07-02-light-atmosphere",
+      "domainId": "V07",
+      "subfamilyId": "V07-02",
+      "titleZh": "冷月清辉",
+      "titleEn": "Cold moonlight glow",
+      "altZh": "冷月清辉：光线氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Cold moonlight glow: AI-generated stock visual for the Light & atmosphere theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO03",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA04",
+          "PA03",
+          "PA10"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03",
+          "L07",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF02",
+          "UF04"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of cold moonlight glow, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 269266,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#060E10",
+          "#152A33",
+          "#2F5163",
+          "#597A8D",
+          "#9EB5C4"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V07-02-05-master-1080p.mp4",
+            "sha256": "c7cd1bec328f1ef2e16d5e5c187a5bfc586f522c709250a82b71791f1b264474",
+            "bytes": 1924564
+          },
+          {
+            "role": "poster",
+            "name": "posters/V07-02-05-poster-1280.jpg",
+            "sha256": "8f3d57845cc1787eccb54509203a80d42795270603c3bb0abef46bf4ae21dd1b",
+            "bytes": 74701
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 4,
+          "utility": 3
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冷月清辉” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Cold moonlight glow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v07-02-light-atmosphere/#V07-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-02-light-atmosphere/#V07-02-05"
+      }
+    }
+  ]
+}

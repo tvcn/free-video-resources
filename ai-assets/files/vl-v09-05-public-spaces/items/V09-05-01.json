@@ -1,0 +1,133 @@
+{
+  "id": "V09-05-01",
+  "slug": "v09-05-01-modern-public-plaza",
+  "parentPack": "VL-V09-05",
+  "parentPackSlug": "vl-v09-05-public-spaces",
+  "domainId": "V09",
+  "subfamilyId": "V09-05",
+  "titleZh": "现代广场",
+  "titleEn": "Modern public plaza",
+  "altZh": "现代广场：公共空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Modern public plaza: AI-generated stock visual for the Public spaces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA11",
+      "PA12"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF03"
+    ],
+    "useCases": [
+      "M04",
+      "M06",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of modern public plaza, empty contemporary public space, inviting natural light, clean wide shot, no people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 271511,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#65625A",
+      "#93897C",
+      "#332D23",
+      "#C0AB93",
+      "#EBE0CE"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V09-05-01-master-1080p.mp4",
+        "sha256": "4b258b9bb90493f79bf3f6b4ae70ce021c876c98e5e7169b71030bf7a305dfda",
+        "bytes": 2653246
+      },
+      {
+        "role": "poster",
+        "name": "posters/V09-05-01-poster-1280.jpg",
+        "sha256": "965fa4106ffac992dca21ee6e2e9a498a67d1bd645c503fca2d46c00a29f683f",
+        "bytes": 212917
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“现代广场” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-05-public-spaces/#V09-05-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Modern public plaza\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-05-public-spaces/#V09-05-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-05-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-05-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v09-05-public-spaces/#V09-05-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-05-public-spaces/#V09-05-01"
+  }
+}

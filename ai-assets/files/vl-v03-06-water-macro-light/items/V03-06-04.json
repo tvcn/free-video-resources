@@ -1,0 +1,147 @@
+{
+  "id": "V03-06-04",
+  "slug": "v03-06-04-water-splash-frozen-in-time",
+  "parentPack": "VL-V03-06",
+  "parentPackSlug": "vl-v03-06-water-macro-light",
+  "domainId": "V03",
+  "subfamilyId": "V03-06",
+  "titleZh": "水花飞溅",
+  "titleEn": "Water splash frozen in time",
+  "altZh": "水花飞溅：微观水与光主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Water splash frozen in time: AI-generated stock visual for the Water macro & underwater light theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO05",
+      "MO09",
+      "MO04",
+      "MO02"
+    ],
+    "palettes": [
+      "PA03",
+      "PA04",
+      "PA11",
+      "PA02",
+      "PA09",
+      "PA05"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01",
+      "W09",
+      "W14"
+    ],
+    "season": [
+      "SE05",
+      "SE04",
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of water splash frozen in time, high-speed water detail, clean highlights, shallow depth of field, macro or underwater, refined nature photography, transparent water, crisp reflections, clean horizon, natural blue and teal tones. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 264527,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#769599",
+      "#B8CBC7",
+      "#21312F",
+      "#275762",
+      "#5D5C50"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V03-06-04-master-1080p.mp4",
+        "sha256": "9b9cfb814b88179914cf566aa40c3b7287d325b3775ae3d7c105c7dcd8c6a5f8",
+        "bytes": 2442706
+      },
+      {
+        "role": "poster",
+        "name": "posters/V03-06-04-poster-1280.jpg",
+        "sha256": "d217c1e60561170e992c11df4af37d6bf4908efe9af9c8513a05e730eb095412",
+        "bytes": 214000
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V03-06-04-vertical-1080x1920.mp4",
+        "sha256": "15865563ec315fb48279090994d839144a42c1e444b92d10530cc11946b96feb",
+        "bytes": 2104724
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“水花飞溅” by TVCN（https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/#V03-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Water splash frozen in time\" by TVCN (https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/#V03-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V03-06-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V03-06-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v03-06-water-macro-light/#V03-06-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v03-06-water-macro-light/#V03-06-04"
+  }
+}

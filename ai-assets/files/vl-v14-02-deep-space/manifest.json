@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V14-02",
+  "packSlug": "vl-v14-02-deep-space",
+  "titleZh": "深空天体 · 太空、星球与宇宙",
+  "titleEn": "Deep space — Space, planets & cosmos",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V14-02-01",
+      "slug": "v14-02-01-spiral-galaxy",
+      "parentPack": "VL-V14-02",
+      "parentPackSlug": "vl-v14-02-deep-space",
+      "domainId": "V14",
+      "subfamilyId": "V14-02",
+      "titleZh": "旋涡星系",
+      "titleEn": "Spiral galaxy",
+      "altZh": "旋涡星系：深空天体主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Spiral galaxy: AI-generated stock visual for the Deep space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06",
+          "PA12"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of spiral galaxy, artistic deep-space visualization, rich star field, glowing nebula gas, no labels or text, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275137,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#28303E",
+          "#070A0D",
+          "#796E73",
+          "#141B25",
+          "#0C1219"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-02-01-master-1080p.mp4",
+            "sha256": "e0cfcdb6ea77ae56209aad7ce086dc8b5036f093f25fd3f50d7ec3edddc6b249",
+            "bytes": 3822240
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-02-01-poster-1280.jpg",
+            "sha256": "b039fcfe663ced5cf693d6ddb17e9947a3f32091061a1bd35f035a96c36ee13a",
+            "bytes": 213068
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-02-01-vertical-1080x1920.mp4",
+            "sha256": "963671e20749a9e819347460870f122e47f1c38b8774263533d1a1bc60ee41ae",
+            "bytes": 2635237
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“旋涡星系” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Spiral galaxy\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-02-deep-space/#V14-02-01"
+      }
+    },
+    {
+      "id": "V14-02-02",
+      "slug": "v14-02-02-nebula",
+      "parentPack": "VL-V14-02",
+      "parentPackSlug": "vl-v14-02-deep-space",
+      "domainId": "V14",
+      "subfamilyId": "V14-02",
+      "titleZh": "星云",
+      "titleEn": "Nebula",
+      "altZh": "星云：深空天体主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Nebula: AI-generated stock visual for the Deep space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of nebula, artistic deep-space visualization, rich star field, glowing nebula gas, no labels or text, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275177,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#03060A",
+          "#0F0F15",
+          "#322A2E",
+          "#5F5452",
+          "#A38F90"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-02-02-master-1080p.mp4",
+            "sha256": "d698ee6fd142e10041102268fcebecb58bfeca61a03be6eac1cf527d094cce6a",
+            "bytes": 2814165
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-02-02-poster-1280.jpg",
+            "sha256": "f4c6864478571ab18ca84afdeba7f87692a8c6ee97976564f996af378db0082b",
+            "bytes": 146497
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-02-02-vertical-1080x1920.mp4",
+            "sha256": "a4d1880a4dde0cc20252d3279ec1a9fbea5ba82c4cc285e6df2e3fd31b839b16",
+            "bytes": 2794078
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“星云” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Nebula\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-02-deep-space/#V14-02-02"
+      }
+    },
+    {
+      "id": "V14-02-03",
+      "slug": "v14-02-03-star-cluster",
+      "parentPack": "VL-V14-02",
+      "parentPackSlug": "vl-v14-02-deep-space",
+      "domainId": "V14",
+      "subfamilyId": "V14-02",
+      "titleZh": "星团",
+      "titleEn": "Star cluster",
+      "altZh": "星团：深空天体主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Star cluster: AI-generated stock visual for the Deep space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06",
+          "PA12"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of star cluster, artistic deep-space visualization, rich star field, glowing nebula gas, no labels or text, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275217,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#050A0D",
+          "#0F1216",
+          "#312B2C",
+          "#66595C",
+          "#9C9397"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-02-03-master-1080p.mp4",
+            "sha256": "1ba3050158008c248c360f76214f292d2b0975cc44e26c6d1025078669a15678",
+            "bytes": 2846487
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-02-03-poster-1280.jpg",
+            "sha256": "19849c9ccb2b41aed452facd61306cbdf7e676a20f50cfaca49b391b6c4b432b",
+            "bytes": 179021
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“星团” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Star cluster\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-02-deep-space/#V14-02-03"
+      }
+    },
+    {
+      "id": "V14-02-04",
+      "slug": "v14-02-04-black-hole-accretion-disk-imagery",
+      "parentPack": "VL-V14-02",
+      "parentPackSlug": "vl-v14-02-deep-space",
+      "domainId": "V14",
+      "subfamilyId": "V14-02",
+      "titleZh": "黑洞吸积盘意象",
+      "titleEn": "Black hole accretion disk imagery",
+      "altZh": "黑洞吸积盘意象：深空天体主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Black hole accretion disk imagery: AI-generated stock visual for the Deep space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T11"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of black hole accretion disk imagery, artistic deep-space visualization, rich star field, glowing nebula gas, no labels or text, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275257,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#1E222D",
+          "#05070B",
+          "#0E1016",
+          "#857B7F",
+          "#080B11"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-02-04-master-1080p.mp4",
+            "sha256": "4a5cc206a7eeba64a422894f0a56fc3042c0fd801ec1df9d995ad7a3a5f15d5a",
+            "bytes": 2190042
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-02-04-poster-1280.jpg",
+            "sha256": "40084354ee0825a3c19090dc152b6829cf93cba9d2baee5c0df7f8edd0ec564e",
+            "bytes": 152668
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-02-04-vertical-1080x1920.mp4",
+            "sha256": "58362b60bb66451974182f3ec76a9a4ba1f5b0e1c7cde69d84c08812d8c4172d",
+            "bytes": 2451057
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“黑洞吸积盘意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Black hole accretion disk imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-02-deep-space/#V14-02-04"
+      }
+    },
+    {
+      "id": "V14-02-05",
+      "slug": "v14-02-05-supernova-remnant-imagery",
+      "parentPack": "VL-V14-02",
+      "parentPackSlug": "vl-v14-02-deep-space",
+      "domainId": "V14",
+      "subfamilyId": "V14-02",
+      "titleZh": "超新星遗迹意象",
+      "titleEn": "Supernova remnant imagery",
+      "altZh": "超新星遗迹意象：深空天体主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Supernova remnant imagery: AI-generated stock visual for the Deep space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO08",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA10",
+          "PA06"
+        ],
+        "time": [
+          "T11",
+          "T10"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L10",
+          "L07"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF03"
+        ],
+        "useCases": [
+          "M03",
+          "M05",
+          "M08",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of supernova remnant imagery, artistic deep-space visualization, rich star field, glowing nebula gas, no labels or text, artistic astronomical visualization, deep black space, physically plausible structures and colors, clean cinematic composition, no labels or logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 275297,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#050708",
+          "#141214",
+          "#3E3131",
+          "#6F6164",
+          "#A49698"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V14-02-05-master-1080p.mp4",
+            "sha256": "299ce79d37c71bbb8008b14a449ce7be73358c137e0f1efa3ab7e07039ba3f16",
+            "bytes": 3098610
+          },
+          {
+            "role": "poster",
+            "name": "posters/V14-02-05-poster-1280.jpg",
+            "sha256": "bb3bd913f708a91d32673c2b4a564fcb6fae32c95b76a4d0b9147e5b55bf01bf",
+            "bytes": 194765
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V14-02-05-vertical-1080x1920.mp4",
+            "sha256": "2c00a26f0a20b6e2d3dc4e8e297fed893d88567b9975d2083efc3c9611a164c7",
+            "bytes": 2692367
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“超新星遗迹意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Supernova remnant imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V14-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V14-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v14-02-deep-space/#V14-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v14-02-deep-space/#V14-02-05"
+      }
+    }
+  ]
+}

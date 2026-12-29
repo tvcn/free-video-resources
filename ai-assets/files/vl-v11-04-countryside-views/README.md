@@ -1,0 +1,41 @@
+# 乡村景观 · 农业、乡村与田野 / Countryside views — Agriculture & countryside
+
+- Pack ID: `VL-V11-04` · slug: `vl-v11-04-countryside-views` · wave: W3 · license: **CC BY 4.0** · AI generated: yes
+- 4 master clips · 1920×1080 · 24fps · 6–8s · H.264 High · no audio · 2.5D motion (not video diffusion)
+- 0 native 9:16 vertical cut(s) at 1080×1920 · 6s
+- Source model: **Qwen-Image 2512** (Apache-2.0, TVCN local allowed zero-condition list) · Tool: **FFmpeg 9.0.1**
+
+## 中文说明
+
+4 条 1080p 无音轨母镜（6–8 秒、24fps、H.264，3 张色板/条），覆盖「乡村景观」全部 4 个原子母题。Qwen-Image 2512 零条件模型生成关键帧，FFmpeg 2.5D 缓慢推拉/平移，无人物、无文字、无品牌、无音轨；并非视频扩散生成。
+
+每条母镜均含 1920×1080 母带、1280×720 海报、480×270 WebP 小缩略图、单条 JSON 元数据与 5 色色板；母镜带完整 prompt / 负向 prompt / seed / workflow 记录，可复现。所有素材按 **CC BY 4.0** 提供：可免费商用、改编与再分发，但必须署名 TVCN、附许可链接并注明是否修改。
+
+**推荐署名（包）**：“乡村景观 · 农业、乡村与田野” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-04-countryside-views/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。
+
+**单条署名示例**：“炊烟村落” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-04-countryside-views/#V11-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。
+
+## English
+
+4 silent 1080p master clips (6–8s, 24fps, H.264; 5-colour palette per clip) covering all 4 motifs of “Countryside views”. Keyframes generated with zero-condition Qwen-Image 2512 and motion added with FFmpeg 2.5D slow push/pan; no people, text, brands or audio; not video-diffusion output.
+
+Every clip ships with a 1920×1080 master MP4, 1280×720 poster JPG, 480×270 WebP thumbnail, per-clip JSON metadata and a five-colour palette; each master records the full prompt, negative prompt, seed and workflow ID for reproduction. All files are licensed **CC BY 4.0** (free for commercial use, adaptation and redistribution with credit, licence link and change notice).
+
+**Pack attribution**: "Countryside views — Agriculture & countryside" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-04-countryside-views/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).
+
+**Clip attribution example**: "Village with cooking smoke" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-04-countryside-views/#V11-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).
+
+## Clips
+
+| ID | 中文标题 | English title | Duration | Motion | Safe aspects |
+|---|---|---|---:|---|---|
+| V11-04-01 | 炊烟村落 | Village with cooking smoke | 8s | diag | 16:9 |
+| V11-04-02 | 梯田日出 | Terraces at sunrise | 6s | push | 16:9 |
+| V11-04-03 | 水车水渠 | Waterwheel and irrigation channel | 7s | pull | 16:9 |
+| V11-04-04 | 乡村小路 | Country lane | 8s | panRight | 16:9 |
+
+## Provenance & boundaries
+
+- 只收 TVCN 本地许可登记 `allowed` 零条件桶模型（Qwen-Image 2512、FFmpeg）；附条件/禁用模型 0 命中。
+- 关键帧为 Qwen-Image 2512 生成后以 FFmpeg 2.5D 缓慢推拉/平移合成，不包含真实摄影素材、可识别真人、商标、品牌或受版权保护角色。
+- 局部母题（尤其动物、昆虫、食物、手工艺）当前为静帧 2.5D 微动，未声称真实动态或真实科学观测；详见站点验收报告。

@@ -1,0 +1,135 @@
+{
+  "id": "V02-04-01",
+  "slug": "v02-04-01-glacier-tongue",
+  "parentPack": "VL-V02-04",
+  "parentPackSlug": "vl-v02-04-glaciers-cold",
+  "domainId": "V02",
+  "subfamilyId": "V02-04",
+  "titleZh": "冰川舌",
+  "titleEn": "Glacier tongue",
+  "altZh": "冰川舌：冰川与寒地主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Glacier tongue: AI-generated stock visual for the Glaciers & cold lands theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO07",
+      "MO09"
+    ],
+    "palettes": [
+      "PA03",
+      "PA08",
+      "PA11",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01",
+      "W09",
+      "W14"
+    ],
+    "season": [
+      "SE05",
+      "SE04"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH02"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of glacier tongue, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 263001,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#33393C",
+      "#76A6BD",
+      "#547785",
+      "#B1BCBE",
+      "#E5E4DB"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V02-04-01-master-1080p.mp4",
+        "sha256": "2490a02fa68306d5948006f4ea28cd6c41c7aebaf129bbb9a735b485f19ebebd",
+        "bytes": 5332312
+      },
+      {
+        "role": "poster",
+        "name": "posters/V02-04-01-poster-1280.jpg",
+        "sha256": "898423f2892172f49d7fc89313472bd0707a58a640e30134980909a1be4402c4",
+        "bytes": 337159
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“冰川舌” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Glacier tongue\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-04-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-04-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-04-glaciers-cold/#V02-04-01"
+  }
+}

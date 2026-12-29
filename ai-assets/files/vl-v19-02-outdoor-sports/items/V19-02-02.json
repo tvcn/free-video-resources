@@ -1,0 +1,133 @@
+{
+  "id": "V19-02-02",
+  "slug": "v19-02-02-mountain-bike-trail",
+  "parentPack": "VL-V19-02",
+  "parentPackSlug": "vl-v19-02-outdoor-sports",
+  "domainId": "V19",
+  "subfamilyId": "V19-02",
+  "titleZh": "山地骑行道",
+  "titleEn": "Mountain bike trail",
+  "altZh": "山地骑行道：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Mountain bike trail: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO05",
+      "MO06",
+      "MO07",
+      "MO01"
+    ],
+    "palettes": [
+      "PA04",
+      "PA03",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M06",
+      "M09",
+      "M10",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of mountain bike trail, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 279506,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#947D55",
+      "#2F2C1F",
+      "#D1C1A6",
+      "#544E36",
+      "#755F3B"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V19-02-02-master-1080p.mp4",
+        "sha256": "6b230b85df2d6cc5b9dca20ef940f524a70a13e17e607fb9588a39614fbf0daa",
+        "bytes": 4712088
+      },
+      {
+        "role": "poster",
+        "name": "posters/V19-02-02-poster-1280.jpg",
+        "sha256": "c08d43050f80451fc7550dec5a9ed2b0c50dee5d8611a747f89ca2f019cb5c75",
+        "bytes": 291539
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“山地骑行道” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Mountain bike trail\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02"
+  }
+}

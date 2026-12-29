@@ -1,0 +1,130 @@
+{
+  "id": "V12-04-03",
+  "slug": "v12-04-03-coolant-spray",
+  "parentPack": "VL-V12-04",
+  "parentPackSlug": "vl-v12-04-industrial-macro",
+  "domainId": "V12",
+  "subfamilyId": "V12-04",
+  "titleZh": "冷却液喷淋",
+  "titleEn": "Coolant spray",
+  "altZh": "冷却液喷淋：微观工业与质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Coolant spray: AI-generated stock visual for the Industrial macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12"
+    ],
+    "palettes": [
+      "PA06",
+      "PA07",
+      "PA12"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L01",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of coolant spray, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 274070,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#353B3B",
+      "#0A0E11",
+      "#938B7D",
+      "#1E2526",
+      "#131C20"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V12-04-03-master-1080p.mp4",
+        "sha256": "2d5918bac71f3de3bde3f5c8d1be9f8e8b7998f6cc45ca86a9ff1bd33fda77c2",
+        "bytes": 2447294
+      },
+      {
+        "role": "poster",
+        "name": "posters/V12-04-03-poster-1280.jpg",
+        "sha256": "80242661624fd0f1e5687eb62734794599a33c4afa8260fe4c24268f4f5166f1",
+        "bytes": 148131
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“冷却液喷淋” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Coolant spray\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-04-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-04-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v12-04-industrial-macro/#V12-04-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-04-industrial-macro/#V12-04-03"
+  }
+}

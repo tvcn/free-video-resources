@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V09-01",
+  "packSlug": "vl-v09-01-modern-architecture",
+  "titleZh": "现代建筑 · 建筑与室内空间",
+  "titleEn": "Modern architecture — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V09-01-01",
+      "slug": "v09-01-01-glass-curtain-wall-tower",
+      "parentPack": "VL-V09-01",
+      "parentPackSlug": "vl-v09-01-modern-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-01",
+      "titleZh": "玻璃幕墙塔楼",
+      "titleEn": "Glass curtain wall tower",
+      "altZh": "玻璃幕墙塔楼：现代建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Glass curtain wall tower: AI-generated stock visual for the Modern architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of glass curtain wall tower, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270771,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#506269",
+          "#2F3B3F",
+          "#939893",
+          "#C4CBCC",
+          "#E4E5E2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-01-01-master-1080p.mp4",
+            "sha256": "c1497dd91bffc7cd16110a6c4746df0bff4476233e7ef5e99737bff602bd48b5",
+            "bytes": 3490519
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-01-01-poster-1280.jpg",
+            "sha256": "aeaf35411838b8d05c0b79878a27857130085f1e5f3aec5b6c66b2591f1411b7",
+            "bytes": 249836
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“玻璃幕墙塔楼” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Glass curtain wall tower\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-01-modern-architecture/#V09-01-01"
+      }
+    },
+    {
+      "id": "V09-01-02",
+      "slug": "v09-01-02-flowing-museum-exterior",
+      "parentPack": "VL-V09-01",
+      "parentPackSlug": "vl-v09-01-modern-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-01",
+      "titleZh": "流线型美术馆",
+      "titleEn": "Flowing museum exterior",
+      "altZh": "流线型美术馆：现代建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flowing museum exterior: AI-generated stock visual for the Modern architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11",
+          "MO10"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flowing museum exterior, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270811,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#797060",
+          "#26251C",
+          "#BAAB95",
+          "#EEEFEA",
+          "#DEDACF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-01-02-master-1080p.mp4",
+            "sha256": "ea7415d08edaef2d1db50197527d67fcdb553858d71c04c94bec70ecb0e4bb1b",
+            "bytes": 1882324
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-01-02-poster-1280.jpg",
+            "sha256": "62defb1aa84683ad1d3a316386d19fc17e0f2c39f2255eb679cf64fd6b88a2bd",
+            "bytes": 158510
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“流线型美术馆” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flowing museum exterior\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-01-modern-architecture/#V09-01-02"
+      }
+    },
+    {
+      "id": "V09-01-03",
+      "slug": "v09-01-03-exposed-concrete-architecture",
+      "parentPack": "VL-V09-01",
+      "parentPackSlug": "vl-v09-01-modern-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-01",
+      "titleZh": "清水混凝土建筑",
+      "titleEn": "Exposed concrete architecture",
+      "altZh": "清水混凝土建筑：现代建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Exposed concrete architecture: AI-generated stock visual for the Modern architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of exposed concrete architecture, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270851,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#837A6C",
+          "#2D2A1E",
+          "#D5CDBF",
+          "#645947",
+          "#4C4B40"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-01-03-master-1080p.mp4",
+            "sha256": "260cb112c8bb7c9382bdd928a3205a6fac3d824ab032e7c95d436803a4492d36",
+            "bytes": 2173612
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-01-03-poster-1280.jpg",
+            "sha256": "591fc3a8d260b339043daba2e9ebd773331be52bd7adcc168c10da4a30c110fd",
+            "bytes": 133402
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“清水混凝土建筑” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Exposed concrete architecture\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-01-modern-architecture/#V09-01-03"
+      }
+    },
+    {
+      "id": "V09-01-04",
+      "slug": "v09-01-04-cantilevered-structure",
+      "parentPack": "VL-V09-01",
+      "parentPackSlug": "vl-v09-01-modern-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-01",
+      "titleZh": "悬挑结构",
+      "titleEn": "Cantilevered structure",
+      "altZh": "悬挑结构：现代建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Cantilevered structure: AI-generated stock visual for the Modern architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of cantilevered structure, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270891,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#8E8576",
+          "#232014",
+          "#655E4E",
+          "#C6CDCE",
+          "#EEEAE1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-01-04-master-1080p.mp4",
+            "sha256": "2ee7bac81910447730a3b25be27ea7173454bd2a35cac72e1773702262b73c0f",
+            "bytes": 2723969
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-01-04-poster-1280.jpg",
+            "sha256": "4b6830bbf701ef47970198214b6fd80973fc6fc3c4233db76326e5e8919cb78f",
+            "bytes": 181252
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“悬挑结构” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Cantilevered structure\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-01-modern-architecture/#V09-01-04"
+      }
+    },
+    {
+      "id": "V09-01-05",
+      "slug": "v09-01-05-futuristic-dome",
+      "parentPack": "VL-V09-01",
+      "parentPackSlug": "vl-v09-01-modern-architecture",
+      "domainId": "V09",
+      "subfamilyId": "V09-01",
+      "titleZh": "未来感穹顶",
+      "titleEn": "Futuristic dome",
+      "altZh": "未来感穹顶：现代建筑主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Futuristic dome: AI-generated stock visual for the Modern architecture theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO11"
+        ],
+        "palettes": [
+          "PA05",
+          "PA11"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF03"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of futuristic dome, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270931,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#626660",
+          "#9D907E",
+          "#2E2D22",
+          "#F2ECE0",
+          "#CCD0CF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V09-01-05-master-1080p.mp4",
+            "sha256": "046cfad309cebc3d281bd5bbcf6e174acc3c968a28a39b294616b5c4be79ff7a",
+            "bytes": 2302586
+          },
+          {
+            "role": "poster",
+            "name": "posters/V09-01-05-poster-1280.jpg",
+            "sha256": "e915c8d62a5dc202b089c020520e5c5d8667aa86c86984e94afb2c8c8e4e19d0",
+            "bytes": 206986
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“未来感穹顶” by TVCN（https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Futuristic dome\" by TVCN (https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V09-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V09-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v09-01-modern-architecture/#V09-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v09-01-modern-architecture/#V09-01-05"
+      }
+    }
+  ]
+}

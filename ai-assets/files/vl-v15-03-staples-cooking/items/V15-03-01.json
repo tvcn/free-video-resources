@@ -1,0 +1,128 @@
+{
+  "id": "V15-03-01",
+  "slug": "v15-03-01-steaming-noodles",
+  "parentPack": "VL-V15-03",
+  "parentPackSlug": "vl-v15-03-staples-cooking",
+  "domainId": "V15",
+  "subfamilyId": "V15-03",
+  "titleZh": "面条热气",
+  "titleEn": "Steaming noodles",
+  "altZh": "面条热气：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Steaming noodles: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO05"
+    ],
+    "palettes": [
+      "PA01",
+      "PA09"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH04",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial still-life stock photograph of a steaming bowl of noodles with chopsticks resting on the bowl rim, fresh scallions and vegetables, warm steam rising, rustic wooden table, no hands, no people, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276247,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#17130D",
+      "#3E2D1E",
+      "#68573A",
+      "#927E5B",
+      "#B6AB7B"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V15-03-01-master-1080p.mp4",
+        "sha256": "f1d574ee5758d1f9000c13fa422766693a95b636663aaa75682759a3504cb6ec",
+        "bytes": 2129454
+      },
+      {
+        "role": "poster",
+        "name": "posters/V15-03-01-poster-1280.jpg",
+        "sha256": "9b3118c9c99c5e783e199dd0d5bbb302a054f7726e2ee3a17169857b363f48c4",
+        "bytes": 195903
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“面条热气” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Steaming noodles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-01"
+  }
+}

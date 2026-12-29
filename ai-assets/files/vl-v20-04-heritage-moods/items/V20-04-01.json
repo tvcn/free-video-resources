@@ -1,0 +1,140 @@
+{
+  "id": "V20-04-01",
+  "slug": "v20-04-01-ancient-city-wall-in-morning-mist",
+  "parentPack": "VL-V20-04",
+  "parentPackSlug": "vl-v20-04-heritage-moods",
+  "domainId": "V20",
+  "subfamilyId": "V20-04",
+  "titleZh": "晨雾古城墙",
+  "titleEn": "Ancient city wall in morning mist",
+  "altZh": "晨雾古城墙：历史氛围主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Ancient city wall in morning mist: AI-generated stock visual for the Heritage moods theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO10",
+      "MO11",
+      "MO03",
+      "MO07",
+      "MO08",
+      "MO01"
+    ],
+    "palettes": [
+      "PA08",
+      "PA05",
+      "PA01",
+      "PA02"
+    ],
+    "time": [
+      "T07",
+      "T03",
+      "T02"
+    ],
+    "weather": [
+      "W05",
+      "W03"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02",
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF01",
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M09",
+      "M10",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of ancient city wall in morning mist, poetic historical atmosphere, weathered architecture in mist or sunset, no people, no flags or political symbols, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 280428,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#4D4032",
+      "#1F1810",
+      "#816A54",
+      "#F5EBDA",
+      "#DFCFBC"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V20-04-01-master-1080p.mp4",
+        "sha256": "802ba48cadf38d642f43cf52010c0da4bbc8bdd4e0e1efa763bebd31e2e4cd07",
+        "bytes": 2938719
+      },
+      {
+        "role": "poster",
+        "name": "posters/V20-04-01-poster-1280.jpg",
+        "sha256": "80340ba86d2332e87c97c70f5d4c2dd3f0a45a3f32f4c7bd7326096686a571f3",
+        "bytes": 186226
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“晨雾古城墙” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-04-heritage-moods/#V20-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Ancient city wall in morning mist\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-04-heritage-moods/#V20-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-04-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-04-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v20-04-heritage-moods/#V20-04-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-04-heritage-moods/#V20-04-01"
+  }
+}

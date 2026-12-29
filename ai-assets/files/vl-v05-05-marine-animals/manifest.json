@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-05",
+  "packSlug": "vl-v05-05-marine-animals",
+  "titleZh": "海洋动物 · 动物与野生生态",
+  "titleEn": "Marine animals — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-05-01",
+      "slug": "v05-05-01-pod-of-dolphins",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "海豚群",
+      "titleEn": "Pod of dolphins",
+      "altZh": "海豚群：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Pod of dolphins: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of pod of dolphins, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 266997,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#275C6E",
+          "#22333C",
+          "#49828F",
+          "#8FA7A4",
+          "#CCC4B0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-01-master-1080p.mp4",
+            "sha256": "e999cf70ea8b3838e5159cf6f0a3fa585d497f00b1c748d436977ec84108e37d",
+            "bytes": 1997974
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-01-poster-1280.jpg",
+            "sha256": "6f3fa0dc5d177368b77304822e3f00ed90ef6223985c8c5f1298ae543a858a18",
+            "bytes": 133814
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“海豚群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Pod of dolphins\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-01"
+      }
+    },
+    {
+      "id": "V05-05-02",
+      "slug": "v05-05-02-whale",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "鲸鱼",
+      "titleEn": "Whale",
+      "altZh": "鲸鱼：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Whale: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of whale, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267037,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#21556B",
+          "#162C3A",
+          "#478292",
+          "#95B3B3",
+          "#CDBEA9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-02-master-1080p.mp4",
+            "sha256": "a57ea9de5aa830c7424fab976ab46234294e48c9f0d444043585e681b4e7f9ca",
+            "bytes": 2577254
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-02-poster-1280.jpg",
+            "sha256": "9638824515e5b0c8b61ba861ea6ed241c4d14207fc293a6779db189ece9b4c13",
+            "bytes": 171157
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鲸鱼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Whale\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-02"
+      }
+    },
+    {
+      "id": "V05-05-03",
+      "slug": "v05-05-03-sea-turtle",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "海龟",
+      "titleEn": "Sea turtle",
+      "altZh": "海龟：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Sea turtle: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of sea turtle, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267077,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#27291D",
+          "#5B8B8D",
+          "#455F5A",
+          "#77A9AB",
+          "#C5BAA3"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-03-master-1080p.mp4",
+            "sha256": "87f00574517fd62716bf464984f91dfa399e11b0210f59f863bcaac48dc84ddc",
+            "bytes": 3147289
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-03-poster-1280.jpg",
+            "sha256": "51db80a23f21b4052764d98c65b2f3bf058f281d149b160dd2765cfaca58d13e",
+            "bytes": 200946
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“海龟” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Sea turtle\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-03"
+      }
+    },
+    {
+      "id": "V05-05-04",
+      "slug": "v05-05-04-seal",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "海豹",
+      "titleEn": "Seal",
+      "altZh": "海豹：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Seal: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of seal, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267117,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#315C63",
+          "#202A27",
+          "#5F8487",
+          "#91A49D",
+          "#C7C2B0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-04-master-1080p.mp4",
+            "sha256": "afc1a5bafac2f6d319f2e63988fc8466b4de7e59aad6939756ade81a2fdaace9",
+            "bytes": 2102868
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-04-poster-1280.jpg",
+            "sha256": "f4851a9ef06d6f15a99164a30aabc36b573dc0966a3445548e22bccf1c7d9f43",
+            "bytes": 155980
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“海豹” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Seal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-04"
+      }
+    },
+    {
+      "id": "V05-05-05",
+      "slug": "v05-05-05-jellyfish",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "水母",
+      "titleEn": "Jellyfish",
+      "altZh": "水母：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Jellyfish: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of jellyfish, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267157,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0C576D",
+          "#568284",
+          "#CCB290",
+          "#5C584D",
+          "#709CA1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-05-master-1080p.mp4",
+            "sha256": "c18dc7df518b11df6bd445b5cb28442f2ce55c716b1a00e83cb4ab5bcdc49f52",
+            "bytes": 2807038
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-05-poster-1280.jpg",
+            "sha256": "e78139d8a9fa604898c796bcd305caadbe111b66b1c009a170e20abf8f611430",
+            "bytes": 193324
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水母” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Jellyfish\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-05"
+      }
+    },
+    {
+      "id": "V05-05-06",
+      "slug": "v05-05-06-octopus",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "章鱼",
+      "titleEn": "Octopus",
+      "altZh": "章鱼：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Octopus: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of octopus, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267197,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#30221E",
+          "#48929D",
+          "#475350",
+          "#B3CAC4",
+          "#99A298"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-06-master-1080p.mp4",
+            "sha256": "a29cbdb0a42f36fb5673d975b58aa2010686de4fdc55bc3cbd7ccc3c5bb276e8",
+            "bytes": 2757959
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-06-poster-1280.jpg",
+            "sha256": "5baa4cc42b90baf44a2a498d1463c3b32fc839a9e9dbbae5d1219be125a42a19",
+            "bytes": 215993
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“章鱼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Octopus\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-06"
+      }
+    },
+    {
+      "id": "V05-05-07",
+      "slug": "v05-05-07-manta-ray",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "蝠鲼",
+      "titleEn": "Manta ray",
+      "altZh": "蝠鲼：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Manta ray: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of manta ray, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267237,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#B8BAAF",
+          "#086384",
+          "#163B49",
+          "#488EA0",
+          "#2D657A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-07-master-1080p.mp4",
+            "sha256": "38b6bdca262b32a1136b9787a2e680d9d4688793ab147e6a886aada99f7ad306",
+            "bytes": 1817156
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-07-poster-1280.jpg",
+            "sha256": "86d3907ad249b38e1e63dd388dd0db4ebaf7ed5f1d15bc0e99f6ce961ae76f33",
+            "bytes": 106368
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蝠鲼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Manta ray\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-07"
+      }
+    },
+    {
+      "id": "V05-05-08",
+      "slug": "v05-05-08-tropical-fish-school",
+      "parentPack": "VL-V05-05",
+      "parentPackSlug": "vl-v05-05-marine-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-05",
+      "titleZh": "热带鱼群",
+      "titleEn": "Tropical fish school",
+      "altZh": "热带鱼群：海洋动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tropical fish school: AI-generated stock visual for the Marine animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO05",
+          "MO06"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA03"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE02"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tropical fish school, underwater wildlife photography, clear blue water, natural light shafts, realistic marine anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267277,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#465757",
+          "#253538",
+          "#4F828D",
+          "#80AFB4",
+          "#C5CCBF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-05-08-master-1080p.mp4",
+            "sha256": "03d51edc663c952c56df85237fab7fd7495125f791a7d96a2c93b8bb306cb96c",
+            "bytes": 2402126
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-05-08-poster-1280.jpg",
+            "sha256": "78ed545064683bdf30486d4ce870ba6e4ff5d8a30361d13f82a3006e4b03da56",
+            "bytes": 168370
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“热带鱼群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-08），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tropical fish school\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-08), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-05-08/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-05-08/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-05-marine-animals/#V05-05-08",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-05-marine-animals/#V05-05-08"
+      }
+    }
+  ]
+}

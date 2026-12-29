@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V08-05",
+  "packSlug": "vl-v08-05-urban-transport-night",
+  "titleZh": "城市交通与夜景 · 城市与聚落",
+  "titleEn": "Urban transport & night — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V08-05-01",
+      "slug": "v08-05-01-overpass-car-light-trails",
+      "parentPack": "VL-V08-05",
+      "parentPackSlug": "vl-v08-05-urban-transport-night",
+      "domainId": "V08",
+      "subfamilyId": "V08-05",
+      "titleZh": "立交桥车流光轨",
+      "titleEn": "Overpass car light trails",
+      "altZh": "立交桥车流光轨：城市交通与夜景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Overpass car light trails: AI-generated stock visual for the Urban transport & night theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of overpass car light trails, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270475,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0D1315",
+          "#494340",
+          "#2E251D",
+          "#6F5F57",
+          "#AE9A8B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-05-01-master-1080p.mp4",
+            "sha256": "cbf90182959963458f3e7b6e45855fa8df70fab930c962afdbb2d410c498a444",
+            "bytes": 3901391
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-05-01-poster-1280.jpg",
+            "sha256": "83d62eda8d35117e02f3134ea840cc139238c7bb2d16b546614fad176772c0b8",
+            "bytes": 281074
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“立交桥车流光轨” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Overpass car light trails\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-05-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-05-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-05-urban-transport-night/#V08-05-01"
+      }
+    },
+    {
+      "id": "V08-05-02",
+      "slug": "v08-05-02-city-light-rail-train",
+      "parentPack": "VL-V08-05",
+      "parentPackSlug": "vl-v08-05-urban-transport-night",
+      "domainId": "V08",
+      "subfamilyId": "V08-05",
+      "titleZh": "城市轨道列车",
+      "titleEn": "City light rail train",
+      "altZh": "城市轨道列车：城市交通与夜景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "City light rail train: AI-generated stock visual for the Urban transport & night theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO09",
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA04"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02",
+          "SH08"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of city light rail train, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270515,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#0F1A25",
+          "#46403C",
+          "#2E2725",
+          "#61574E",
+          "#938D7B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-05-02-master-1080p.mp4",
+            "sha256": "9d15639f4c5daa6f9b6bc9fda50c0b4eaa29b09f5d8d7dff09a60c3a33da0546",
+            "bytes": 4047230
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-05-02-poster-1280.jpg",
+            "sha256": "58644698cca531a969763ebe8b460d5bb9536e8d059a580488ee2794fc013c55",
+            "bytes": 272667
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“城市轨道列车” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"City light rail train\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-05-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-05-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-05-urban-transport-night/#V08-05-02"
+      }
+    },
+    {
+      "id": "V08-05-03",
+      "slug": "v08-05-03-river-bridge-at-night",
+      "parentPack": "VL-V08-05",
+      "parentPackSlug": "vl-v08-05-urban-transport-night",
+      "domainId": "V08",
+      "subfamilyId": "V08-05",
+      "titleZh": "过江大桥夜景",
+      "titleEn": "River bridge at night",
+      "altZh": "过江大桥夜景：城市交通与夜景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "River bridge at night: AI-generated stock visual for the Urban transport & night theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA10"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L07",
+          "L10",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of river bridge at night, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270555,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#152026",
+          "#323330",
+          "#0B1214",
+          "#685540",
+          "#AF8E6C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-05-03-master-1080p.mp4",
+            "sha256": "4048e6644016be42cdc18208d076d59ab6a0f8ef53e07f5626aefead3b069e20",
+            "bytes": 2780017
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-05-03-poster-1280.jpg",
+            "sha256": "38ce369382717f6e1ae1b10fd53add108991edb0db083803796836776fd46777",
+            "bytes": 203081
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“过江大桥夜景” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"River bridge at night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-05-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-05-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-05-urban-transport-night/#V08-05-03"
+      }
+    },
+    {
+      "id": "V08-05-04",
+      "slug": "v08-05-04-harbor-city-at-night",
+      "parentPack": "VL-V08-05",
+      "parentPackSlug": "vl-v08-05-urban-transport-night",
+      "domainId": "V08",
+      "subfamilyId": "V08-05",
+      "titleZh": "港口城市夜景",
+      "titleEn": "Harbor city at night",
+      "altZh": "港口城市夜景：城市交通与夜景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Harbor city at night: AI-generated stock visual for the Urban transport & night theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA10",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10",
+          "T11"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L07",
+          "L10",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of harbor city at night, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270595,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#182631",
+          "#3A3C3F",
+          "#0A1116",
+          "#61584F",
+          "#9E886B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-05-04-master-1080p.mp4",
+            "sha256": "3967027d8a65da17b35bdfd0072d5413a23aaa3b52e5e842a3b3004bfa8aadf6",
+            "bytes": 3324545
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-05-04-poster-1280.jpg",
+            "sha256": "bf2a24b90d4e599b30db0eea01ae8432d82cf74b7322d411f276553bdebc0953",
+            "bytes": 277540
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“港口城市夜景” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Harbor city at night\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-05-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-05-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-05-urban-transport-night/#V08-05-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-05-urban-transport-night/#V08-05-04"
+      }
+    }
+  ]
+}

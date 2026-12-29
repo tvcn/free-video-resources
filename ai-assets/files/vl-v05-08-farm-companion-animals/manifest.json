@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V05-08",
+  "packSlug": "vl-v05-08-farm-companion-animals",
+  "titleZh": "农场与伴侣动物 · 动物与野生生态",
+  "titleEn": "Farm & companion animals — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V05-08-01",
+      "slug": "v05-08-01-dog",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "狗",
+      "titleEn": "Dog",
+      "altZh": "狗：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dog: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dog, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267848,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4B4933",
+          "#222118",
+          "#6D6644",
+          "#877E4D",
+          "#B3A167"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-01-master-1080p.mp4",
+            "sha256": "a7669212b1b828208aa4d96309a8197a973e3e02b880653d1162e20a38be1e6e",
+            "bytes": 1752998
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-01-poster-1280.jpg",
+            "sha256": "d4683674b1008aa5bfc04bfff647263b7a6f8e646446bb73174281931371bd1f",
+            "bytes": 144602
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“狗” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dog\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-01"
+      }
+    },
+    {
+      "id": "V05-08-02",
+      "slug": "v05-08-02-cat",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "猫",
+      "titleEn": "Cat",
+      "altZh": "猫：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Cat: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of cat, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267888,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#756E4B",
+          "#A99C64",
+          "#2F2C20",
+          "#444B30",
+          "#63543D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-02-master-1080p.mp4",
+            "sha256": "4e01a98a9397e4655b206f80b6f5121b649905d9f11469198775fdb8fc0dc3ee",
+            "bytes": 2541815
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-02-poster-1280.jpg",
+            "sha256": "aa3364b9b1f4eeece87c0a2ded2687c9bdab711640d61af26b6d4d159d1b96fe",
+            "bytes": 201778
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“猫” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Cat\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-02"
+      }
+    },
+    {
+      "id": "V05-08-03",
+      "slug": "v05-08-03-goldfish",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "金鱼",
+      "titleEn": "Goldfish",
+      "altZh": "金鱼：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Goldfish: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of goldfish, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267928,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#29311B",
+          "#725022",
+          "#827137",
+          "#AC8F46",
+          "#DBB464"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-03-master-1080p.mp4",
+            "sha256": "7a9eba1ad8b87a4a4391b3a304717f89cc6d95654adcc7b47d1f3888e84cc9ae",
+            "bytes": 2377493
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-03-poster-1280.jpg",
+            "sha256": "ce29c638f0e6e8d186a105a790ed564c21851ed87108e0d02238677c47bb9d5a",
+            "bytes": 170851
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“金鱼” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Goldfish\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-03"
+      }
+    },
+    {
+      "id": "V05-08-04",
+      "slug": "v05-08-04-dairy-cow",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "奶牛",
+      "titleEn": "Dairy cow",
+      "altZh": "奶牛：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dairy cow: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dairy cow, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 267968,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4A4A36",
+          "#28251C",
+          "#6A684A",
+          "#8F8863",
+          "#C9B391"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-04-master-1080p.mp4",
+            "sha256": "f8666ab1d2cd6473381152d067e0ac06b5abc8c23ba6d2abb4b7f2ac5319fca4",
+            "bytes": 2393817
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-04-poster-1280.jpg",
+            "sha256": "0900f0f75b338b3f5a42916400ccc9ac6adf0006fccc5531bb6c18e1a3f4dc20",
+            "bytes": 161821
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“奶牛” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dairy cow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-04"
+      }
+    },
+    {
+      "id": "V05-08-05",
+      "slug": "v05-08-05-goat",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "山羊",
+      "titleEn": "Goat",
+      "altZh": "山羊：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Goat: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of goat, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268008,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#564D36",
+          "#6E6547",
+          "#372F22",
+          "#857C51",
+          "#B29F66"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-05-master-1080p.mp4",
+            "sha256": "3311512958ab1d716cabbb74d3baef25130c52efa5accc31bc3d69932e01313f",
+            "bytes": 2672545
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-05-poster-1280.jpg",
+            "sha256": "5a5cbdda82c104550a8cd9f31ac3ee215bf0cda95b77605c67795b0a11e4b063",
+            "bytes": 158146
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“山羊” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Goat\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-05"
+      }
+    },
+    {
+      "id": "V05-08-06",
+      "slug": "v05-08-06-rooster",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "公鸡",
+      "titleEn": "Rooster",
+      "altZh": "公鸡：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rooster: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rooster, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268048,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#727052",
+          "#A39E70",
+          "#49402E",
+          "#252921",
+          "#7D412E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-06-master-1080p.mp4",
+            "sha256": "154ae97a28f326568f9ec39e2457525247bc5f9149a8893301c279213841b5eb",
+            "bytes": 1965576
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-06-poster-1280.jpg",
+            "sha256": "4a5630c84736d28dd3a04a03b5f531d402befa628dd6c866714a126f42bc6a58",
+            "bytes": 179230
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“公鸡” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rooster\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-06"
+      }
+    },
+    {
+      "id": "V05-08-07",
+      "slug": "v05-08-07-flock-of-ducks",
+      "parentPack": "VL-V05-08",
+      "parentPackSlug": "vl-v05-08-farm-companion-animals",
+      "domainId": "V05",
+      "subfamilyId": "V05-08",
+      "titleZh": "鸭群",
+      "titleEn": "Flock of ducks",
+      "altZh": "鸭群：农场与伴侣动物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Flock of ducks: AI-generated stock visual for the Farm & companion animals theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO02"
+        ],
+        "palettes": [
+          "PA04",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM01"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of flock of ducks, natural animal portrait, clean farm or garden setting, soft natural light, realistic anatomy, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268088,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#503F2F",
+          "#23221B",
+          "#706148",
+          "#978863",
+          "#BEAD78"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V05-08-07-master-1080p.mp4",
+            "sha256": "c504e396de04166b5fcc206d722d303383d6df6622e40aff2b4d0c555d5c870a",
+            "bytes": 2106550
+          },
+          {
+            "role": "poster",
+            "name": "posters/V05-08-07-poster-1280.jpg",
+            "sha256": "e5d9fc0c376397b62260a29b07097609302283df8a0a36b54811ba22d3dfef95",
+            "bytes": 217749
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“鸭群” by TVCN（https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Flock of ducks\" by TVCN (https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V05-08-07/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V05-08-07/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v05-08-farm-companion-animals/#V05-08-07"
+      }
+    }
+  ]
+}

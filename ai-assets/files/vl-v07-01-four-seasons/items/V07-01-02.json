@@ -1,0 +1,136 @@
+{
+  "id": "V07-01-02",
+  "slug": "v07-01-02-summer-forest-light-beams",
+  "parentPack": "VL-V07-01",
+  "parentPackSlug": "vl-v07-01-four-seasons",
+  "domainId": "V07",
+  "subfamilyId": "V07-01",
+  "titleZh": "盛夏森林光束",
+  "titleEn": "Summer forest light beams",
+  "altZh": "盛夏森林光束：四季光谱主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Summer forest light beams: AI-generated stock visual for the Four seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO03",
+      "MO05",
+      "MO06",
+      "MO07",
+      "MO02"
+    ],
+    "palettes": [
+      "PA01",
+      "PA04",
+      "PA03",
+      "PA12"
+    ],
+    "time": [
+      "T07"
+    ],
+    "weather": [
+      "W05"
+    ],
+    "season": [
+      "SE05",
+      "SE02"
+    ],
+    "light": [
+      "L03"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH02",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM08"
+    ],
+    "functions": [
+      "UF02",
+      "UF04"
+    ],
+    "useCases": [
+      "M01",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of summer forest light beams, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 268961,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#5F5229",
+      "#0F140A",
+      "#B39A64",
+      "#373318",
+      "#202511"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V07-01-02-master-1080p.mp4",
+        "sha256": "43184c34a462dc132e2671e3128d0383d8700a26825f19367b90438aa564441a",
+        "bytes": 4211626
+      },
+      {
+        "role": "poster",
+        "name": "posters/V07-01-02-poster-1280.jpg",
+        "sha256": "8d029be9e865bdefef32ca8fc7be0964ad5dc214799354ac382ee8bd3cf37ed4",
+        "bytes": 284766
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“盛夏森林光束” by TVCN（https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Summer forest light beams\" by TVCN (https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V07-01-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V07-01-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v07-01-four-seasons/#V07-01-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v07-01-four-seasons/#V07-01-02"
+  }
+}

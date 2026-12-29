@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V06-01",
+  "packSlug": "vl-v06-01-water-ice-macro",
+  "titleZh": "水与冰微距 · 微距与微观",
+  "titleEn": "Water & ice macro — Macro & micro",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V06-01-01",
+      "slug": "v06-01-01-raindrop-on-a-leaf-macro",
+      "parentPack": "VL-V06-01",
+      "parentPackSlug": "vl-v06-01-water-ice-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-01",
+      "titleZh": "雨滴叶面微距",
+      "titleEn": "Raindrop on a leaf macro",
+      "altZh": "雨滴叶面微距：水与冰微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Raindrop on a leaf macro: AI-generated stock visual for the Water & ice macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO09",
+          "MO01"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of raindrop on a leaf macro, extreme macro photography, crystal clear detail, soft luminous bokeh, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268107,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#202F1D",
+          "#44553D",
+          "#6F7D70",
+          "#9DA397",
+          "#D4D3CA"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-01-01-master-1080p.mp4",
+            "sha256": "87eaf4140799536a56413a159bb5a0c4d406eef29d910333ed4e5043bfcf7ed1",
+            "bytes": 2353197
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-01-01-poster-1280.jpg",
+            "sha256": "49c91ab657c72ff94c7b9fedcdfe2de64a3116eb53bb0781f94238f82f824945",
+            "bytes": 150242
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-01-01-vertical-1080x1920.mp4",
+            "sha256": "d5510d92edc1b0e6cedcf8f422e8f4c871f110d3e71aa5c8fda33ea4e53fdc9e",
+            "bytes": 1674822
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雨滴叶面微距” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Raindrop on a leaf macro\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-01-water-ice-macro/#V06-01-01"
+      }
+    },
+    {
+      "id": "V06-01-02",
+      "slug": "v06-01-02-frost-flowers-and-ice-crystals",
+      "parentPack": "VL-V06-01",
+      "parentPackSlug": "vl-v06-01-water-ice-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-01",
+      "titleZh": "霜花冰晶",
+      "titleEn": "Frost flowers and ice crystals",
+      "altZh": "霜花冰晶：水与冰微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Frost flowers and ice crystals: AI-generated stock visual for the Water & ice macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO01",
+          "MO09",
+          "MO04",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA03",
+          "PA11",
+          "PA02",
+          "PA09"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04",
+          "SE01"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of frost flowers and ice crystals, extreme macro photography, crystal clear detail, soft luminous bokeh, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268147,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#7F8A93",
+          "#A3A6A8",
+          "#54626D",
+          "#BBBAB5",
+          "#D3CFC5"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-01-02-master-1080p.mp4",
+            "sha256": "09364e5ba8f049b6985caa07976ab1f6b50efaa250a2087d6475cecd9b6e6e6c",
+            "bytes": 2506928
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-01-02-poster-1280.jpg",
+            "sha256": "a3c1079be4b5b1269b596571a06095297642058d620d69b9a5ff1878e6ae641f",
+            "bytes": 206998
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“霜花冰晶” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Frost flowers and ice crystals\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-01-water-ice-macro/#V06-01-02"
+      }
+    },
+    {
+      "id": "V06-01-03",
+      "slug": "v06-01-03-snowflake-macro",
+      "parentPack": "VL-V06-01",
+      "parentPackSlug": "vl-v06-01-water-ice-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-01",
+      "titleZh": "雪花微距",
+      "titleEn": "Snowflake macro",
+      "altZh": "雪花微距：水与冰微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Snowflake macro: AI-generated stock visual for the Water & ice macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO01",
+          "MO09",
+          "MO04",
+          "MO05",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA03",
+          "PA11",
+          "PA02",
+          "PA09",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04",
+          "SE01"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of snowflake macro, extreme macro photography, crystal clear detail, soft luminous bokeh, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268187,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#A1A9B0",
+          "#42505B",
+          "#818C96",
+          "#BABCBC",
+          "#D5D3CD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-01-03-master-1080p.mp4",
+            "sha256": "cdd63796a0d74eaf14a182636afaccd963cfc5abb1ebe087f942f921a62e96a1",
+            "bytes": 3437285
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-01-03-poster-1280.jpg",
+            "sha256": "7bfa94541d8df3ac40c48e1a1ccadde9e3ee1f2aa15a820760b4cbfbee21c7b4",
+            "bytes": 178177
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-01-03-vertical-1080x1920.mp4",
+            "sha256": "339e286275a3b74c3e87195ecaacb0d4a025979c9907c19f59964deeaed1fbb4",
+            "bytes": 2794803
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“雪花微距” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Snowflake macro\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-01-water-ice-macro/#V06-01-03"
+      }
+    },
+    {
+      "id": "V06-01-04",
+      "slug": "v06-01-04-rising-bubbles",
+      "parentPack": "VL-V06-01",
+      "parentPackSlug": "vl-v06-01-water-ice-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-01",
+      "titleZh": "气泡上升",
+      "titleEn": "Rising bubbles",
+      "altZh": "气泡上升：水与冰微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rising bubbles: AI-generated stock visual for the Water & ice macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rising bubbles, extreme macro photography, crystal clear detail, soft luminous bokeh, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268227,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#8A8C87",
+          "#636663",
+          "#ACABA4",
+          "#CBC4B9",
+          "#E7DFD2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-01-04-master-1080p.mp4",
+            "sha256": "e2f51bd54314381255b84cba01e19c6a32174b32bbaa81b324bf246495c7dcf7",
+            "bytes": 2262798
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-01-04-poster-1280.jpg",
+            "sha256": "c9aa42f406b7b4a0d832662bb1355a9d8b3d9779978d23ff5d5f305f5cc9ee85",
+            "bytes": 154741
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V06-01-04-vertical-1080x1920.mp4",
+            "sha256": "627fe88476b720619d2eb12ca72f2e6daf1b28b566db370ea9cc9bc0ef8f49a0",
+            "bytes": 1948375
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“气泡上升” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rising bubbles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-01-water-ice-macro/#V06-01-04"
+      }
+    },
+    {
+      "id": "V06-01-05",
+      "slug": "v06-01-05-water-drop-sliding-off-a-leaf-tip",
+      "parentPack": "VL-V06-01",
+      "parentPackSlug": "vl-v06-01-water-ice-macro",
+      "domainId": "V06",
+      "subfamilyId": "V06-01",
+      "titleZh": "水珠滑落叶尖",
+      "titleEn": "Water drop sliding off a leaf tip",
+      "altZh": "水珠滑落叶尖：水与冰微距主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Water drop sliding off a leaf tip: AI-generated stock visual for the Water & ice macro theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO08",
+          "MO10",
+          "MO03"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA01",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T04"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05",
+          "SE03"
+        ],
+        "light": [
+          "L03"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM08"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M02",
+          "M05",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of water drop sliding off a leaf tip, extreme macro photography, crystal clear detail, soft luminous bokeh, clean background, extreme macro photography, crystal clear tiny detail, creamy bokeh, luminous natural light. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 268267,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4C5C3F",
+          "#303E2A",
+          "#7A8166",
+          "#A1A38F",
+          "#D5D2C6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V06-01-05-master-1080p.mp4",
+            "sha256": "57bffdf9ce1d8cd6686b075b5addd8dd86bdc5d01f81ba12f4da04f93bf57bbc",
+            "bytes": 1396056
+          },
+          {
+            "role": "poster",
+            "name": "posters/V06-01-05-poster-1280.jpg",
+            "sha256": "959d843e53e979716a4b95be6b2b2b39430b83006ed301bd2afc74e6ebb51022",
+            "bytes": 103591
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“水珠滑落叶尖” by TVCN（https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Water drop sliding off a leaf tip\" by TVCN (https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V06-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V06-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v06-01-water-ice-macro/#V06-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v06-01-water-ice-macro/#V06-01-05"
+      }
+    }
+  ]
+}

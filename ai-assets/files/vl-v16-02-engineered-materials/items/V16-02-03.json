@@ -1,0 +1,141 @@
+{
+  "id": "V16-02-03",
+  "slug": "v16-02-03-fair-faced-concrete",
+  "parentPack": "VL-V16-02",
+  "parentPackSlug": "vl-v16-02-engineered-materials",
+  "domainId": "V16",
+  "subfamilyId": "V16-02",
+  "titleZh": "清水混凝土",
+  "titleEn": "Fair-faced concrete",
+  "altZh": "清水混凝土：人造材质与工业纹理主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Fair-faced concrete: AI-generated stock visual for the Engineered materials theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of fair-faced concrete, minimal material photography, smooth surface and reflections, studio softbox light, clean abstract composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276882,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#70756E",
+      "#50554D",
+      "#9D9C92",
+      "#DEDBD0",
+      "#CECAC0"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-02-03-master-1080p.mp4",
+        "sha256": "a6ad29ea675a8ab7cee3794b9e3c5b0338127ea294c24ca2518941684ac48b63",
+        "bytes": 2485928
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-02-03-poster-1280.jpg",
+        "sha256": "9d288ab4c5a44663a59a18a36e6c9c7f32d4956586d594287accbc6a414f16c7",
+        "bytes": 97442
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V16-02-03-vertical-1080x1920.mp4",
+        "sha256": "6343ec989e809b973f4c959383cf641318a017ae2d4005e26576beeb71af1141",
+        "bytes": 1930570
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 4,
+      "utility": 3
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“清水混凝土” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Fair-faced concrete\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-02-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-02-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-02-engineered-materials/#V16-02-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-02-engineered-materials/#V16-02-03"
+  }
+}

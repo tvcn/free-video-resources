@@ -1,0 +1,130 @@
+{
+  "id": "V12-03-04",
+  "slug": "v12-03-04-glassblowing",
+  "parentPack": "VL-V12-03",
+  "parentPackSlug": "vl-v12-03-craft-making",
+  "domainId": "V12",
+  "subfamilyId": "V12-03",
+  "titleZh": "玻璃吹制",
+  "titleEn": "Glassblowing",
+  "altZh": "玻璃吹制：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Glassblowing: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12"
+    ],
+    "palettes": [
+      "PA06",
+      "PA07",
+      "PA12"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L01",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial still-life stock photograph of glowing molten glass on the end of a long metal blowpipe, bright orange glass and furnace glow in a dark glassblowing workshop, metal tools nearby, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 273925,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#352520",
+      "#070807",
+      "#11110F",
+      "#845C3A",
+      "#241510"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V12-03-04-master-1080p.mp4",
+        "sha256": "5165d4e104ec2dfc53e950539fda5954ccd95dc25e905ab07e7f6f0741d4d339",
+        "bytes": 2020929
+      },
+      {
+        "role": "poster",
+        "name": "posters/V12-03-04-poster-1280.jpg",
+        "sha256": "c5ebe80f86b40700de26cfde1724a5547a0c1c720b06b4c5c6233215626e71d3",
+        "bytes": 172017
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“玻璃吹制” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Glassblowing\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-04"
+  }
+}

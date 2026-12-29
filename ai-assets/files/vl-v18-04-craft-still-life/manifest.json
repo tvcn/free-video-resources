@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V18-04",
+  "packSlug": "vl-v18-04-craft-still-life",
+  "titleZh": "手艺与日常静物 · 人文生活、节庆与文化意象",
+  "titleEn": "Craft still life — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V18-04-01",
+      "slug": "v18-04-01-ceramics-and-dried-flowers",
+      "parentPack": "VL-V18-04",
+      "parentPackSlug": "vl-v18-04-craft-still-life",
+      "domainId": "V18",
+      "subfamilyId": "V18-04",
+      "titleZh": "陶器与干花",
+      "titleEn": "Ceramics and dried flowers",
+      "altZh": "陶器与干花：手艺与日常静物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ceramics and dried flowers: AI-generated stock visual for the Craft still life theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ceramics and dried flowers, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278948,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#D5C9B2",
+          "#A59179",
+          "#4B311D",
+          "#866A4E",
+          "#695540"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-04-01-master-1080p.mp4",
+            "sha256": "8a894a5e17c82f13d8311e12a5ae5a152170512122d29397582da2c5cbbff884",
+            "bytes": 2759336
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-04-01-poster-1280.jpg",
+            "sha256": "9146512d26cada27cd166c31dc13e670f350e844982d05b2a058bc47fde616e2",
+            "bytes": 189132
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“陶器与干花” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ceramics and dried flowers\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-04-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-04-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-04-craft-still-life/#V18-04-01"
+      }
+    },
+    {
+      "id": "V18-04-02",
+      "slug": "v18-04-02-handmade-paper-and-seal",
+      "parentPack": "VL-V18-04",
+      "parentPackSlug": "vl-v18-04-craft-still-life",
+      "domainId": "V18",
+      "subfamilyId": "V18-04",
+      "titleZh": "手工纸与印章",
+      "titleEn": "Handmade paper and seal",
+      "altZh": "手工纸与印章：手艺与日常静物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Handmade paper and seal: AI-generated stock visual for the Craft still life theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of handmade paper and seal, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 278988,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4B3524",
+          "#7F6952",
+          "#AC997F",
+          "#CBBDA7",
+          "#EBDBC1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-04-02-master-1080p.mp4",
+            "sha256": "797fe5d64941f2d55ff2eff93720124c4ac4817c7f922a82e202c8081b23c14f",
+            "bytes": 1474316
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-04-02-poster-1280.jpg",
+            "sha256": "6f2cb3d99b03aa6464512c7dc082e99fcbbf14e65a6ef6f6745362a5900aecff",
+            "bytes": 125023
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“手工纸与印章” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Handmade paper and seal\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-04-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-04-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-04-craft-still-life/#V18-04-02"
+      }
+    },
+    {
+      "id": "V18-04-03",
+      "slug": "v18-04-03-vintage-camera-and-film",
+      "parentPack": "VL-V18-04",
+      "parentPackSlug": "vl-v18-04-craft-still-life",
+      "domainId": "V18",
+      "subfamilyId": "V18-04",
+      "titleZh": "复古相机与胶片",
+      "titleEn": "Vintage camera and film",
+      "altZh": "复古相机与胶片：手艺与日常静物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Vintage camera and film: AI-generated stock visual for the Craft still life theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08",
+          "PA05"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of an unbranded vintage film camera with a worn leather strap, a few rolls of 35mm film and lens caps arranged on a sunlit wooden desk, warm window light, no logo, no brand name, no readable text, no letters, no people, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279028,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#453122",
+          "#18140F",
+          "#CBB28E",
+          "#90755A",
+          "#E5D9C0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-04-03-master-1080p.mp4",
+            "sha256": "e31e8c575e6e2f98e07b920bb1a7f8ba3e50455dbd911ab3b01ff21736baeb45",
+            "bytes": 2171911
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-04-03-poster-1280.jpg",
+            "sha256": "0fe5a3e546b59359a6828c5517c0cf723e2a71a5622f75b78220db37beb0508d",
+            "bytes": 182359
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“复古相机与胶片” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Vintage camera and film\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-04-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-04-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-04-craft-still-life/#V18-04-03"
+      }
+    },
+    {
+      "id": "V18-04-04",
+      "slug": "v18-04-04-tea-set-and-tea-liquor",
+      "parentPack": "VL-V18-04",
+      "parentPackSlug": "vl-v18-04-craft-still-life",
+      "domainId": "V18",
+      "subfamilyId": "V18-04",
+      "titleZh": "茶具与茶汤",
+      "titleEn": "Tea set and tea liquor",
+      "altZh": "茶具与茶汤：手艺与日常静物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Tea set and tea liquor: AI-generated stock visual for the Craft still life theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10",
+          "MO04"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of tea set and tea liquor, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279068,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#765D44",
+          "#392414",
+          "#AC967A",
+          "#D0C5AA",
+          "#EEE3CF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-04-04-master-1080p.mp4",
+            "sha256": "a8d6a050011fbd1e72fff308bb3c8bf83632bb046da181c9788f8e3dcfbc6c97",
+            "bytes": 1859206
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-04-04-poster-1280.jpg",
+            "sha256": "f950e4e005cd61b0b3a82f3ad1e6829dcc926ed5c61a2d80c356c664d032d6a0",
+            "bytes": 136416
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“茶具与茶汤” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Tea set and tea liquor\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-04-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-04-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-04-craft-still-life/#V18-04-04"
+      }
+    },
+    {
+      "id": "V18-04-05",
+      "slug": "v18-04-05-woven-basket-and-textiles",
+      "parentPack": "VL-V18-04",
+      "parentPackSlug": "vl-v18-04-craft-still-life",
+      "domainId": "V18",
+      "subfamilyId": "V18-04",
+      "titleZh": "编织篮与织物",
+      "titleEn": "Woven basket and textiles",
+      "altZh": "编织篮与织物：手艺与日常静物主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Woven basket and textiles: AI-generated stock visual for the Craft still life theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO10"
+        ],
+        "palettes": [
+          "PA02",
+          "PA08"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M04",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of woven basket and textiles, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279108,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6F5032",
+          "#40210D",
+          "#C7B799",
+          "#AA9172",
+          "#DFD5BC"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V18-04-05-master-1080p.mp4",
+            "sha256": "e44e7c6b60e130e2aa8c0640ee6d48297e38b31f20de898b72abee60e69700a4",
+            "bytes": 1875738
+          },
+          {
+            "role": "poster",
+            "name": "posters/V18-04-05-poster-1280.jpg",
+            "sha256": "bcf3d1c8354602438335a923785add2872f28539c68d00c175b328dd4576b8c9",
+            "bytes": 197012
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“编织篮与织物” by TVCN（https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Woven basket and textiles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V18-04-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V18-04-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v18-04-craft-still-life/#V18-04-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v18-04-craft-still-life/#V18-04-05"
+      }
+    }
+  ]
+}

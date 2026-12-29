@@ -1,0 +1,140 @@
+{
+  "id": "V15-03-03",
+  "slug": "v15-03-03-rice-and-grains",
+  "parentPack": "VL-V15-03",
+  "parentPackSlug": "vl-v15-03-staples-cooking",
+  "domainId": "V15",
+  "subfamilyId": "V15-03",
+  "titleZh": "米饭谷物",
+  "titleEn": "Rice and grains",
+  "altZh": "米饭谷物：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Rice and grains: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO03",
+      "MO05",
+      "MO01",
+      "MO09",
+      "MO08"
+    ],
+    "palettes": [
+      "PA01",
+      "PA09",
+      "PA03",
+      "PA11",
+      "PA04"
+    ],
+    "time": [
+      "T04",
+      "T07"
+    ],
+    "weather": [
+      "W16",
+      "W09",
+      "W14",
+      "W06",
+      "W07",
+      "W12"
+    ],
+    "season": [
+      "SE05",
+      "SE04"
+    ],
+    "light": [
+      "L09"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH04",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF06",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of rice and grains, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 276327,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#DAC098",
+      "#9E774F",
+      "#391E0B",
+      "#794C28",
+      "#603F24"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V15-03-03-master-1080p.mp4",
+        "sha256": "299bb30cd932be6e82ae0f1661f8accd59f895f520c7bae6f759cdad1a5ca1d7",
+        "bytes": 1884713
+      },
+      {
+        "role": "poster",
+        "name": "posters/V15-03-03-poster-1280.jpg",
+        "sha256": "d97a0723c820331b342235bc3dd516c8ba142587500c6397b8e1f5030d7a9f31",
+        "bytes": 178595
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“米饭谷物” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Rice and grains\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-03"
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V19-02",
+  "packSlug": "vl-v19-02-outdoor-sports",
+  "titleZh": "户外运动场景 · 运动、场地与活力",
+  "titleEn": "Outdoor sports scenes — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V19-02-01",
+      "slug": "v19-02-01-running-track-at-dawn",
+      "parentPack": "VL-V19-02",
+      "parentPackSlug": "vl-v19-02-outdoor-sports",
+      "domainId": "V19",
+      "subfamilyId": "V19-02",
+      "titleZh": "跑步道晨光",
+      "titleEn": "Running track at dawn",
+      "altZh": "跑步道晨光：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Running track at dawn: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO03",
+          "MO07"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA01",
+          "PA02",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07",
+          "T02"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02",
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of running track at dawn, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279466,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#876F4A",
+          "#301F17",
+          "#E3CEA7",
+          "#443A2E",
+          "#65442E"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-02-01-master-1080p.mp4",
+            "sha256": "7a3600203fb8e75e097cd846c430beec35e039c0653ba0ee3ddfa29bec5e9fad",
+            "bytes": 2416406
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-02-01-poster-1280.jpg",
+            "sha256": "55d32da497a4c1047ec3b72af4c921e8677a921e663465d3bd876aae2a3182a9",
+            "bytes": 195931
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“跑步道晨光” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Running track at dawn\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-01"
+      }
+    },
+    {
+      "id": "V19-02-02",
+      "slug": "v19-02-02-mountain-bike-trail",
+      "parentPack": "VL-V19-02",
+      "parentPackSlug": "vl-v19-02-outdoor-sports",
+      "domainId": "V19",
+      "subfamilyId": "V19-02",
+      "titleZh": "山地骑行道",
+      "titleEn": "Mountain bike trail",
+      "altZh": "山地骑行道：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Mountain bike trail: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of mountain bike trail, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279506,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#947D55",
+          "#2F2C1F",
+          "#D1C1A6",
+          "#544E36",
+          "#755F3B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-02-02-master-1080p.mp4",
+            "sha256": "6b230b85df2d6cc5b9dca20ef940f524a70a13e17e607fb9588a39614fbf0daa",
+            "bytes": 4712088
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-02-02-poster-1280.jpg",
+            "sha256": "c08d43050f80451fc7550dec5a9ed2b0c50dee5d8611a747f89ca2f019cb5c75",
+            "bytes": 291539
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“山地骑行道” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Mountain bike trail\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-02"
+      }
+    },
+    {
+      "id": "V19-02-03",
+      "slug": "v19-02-03-ski-slope",
+      "parentPack": "VL-V19-02",
+      "parentPackSlug": "vl-v19-02-outdoor-sports",
+      "domainId": "V19",
+      "subfamilyId": "V19-02",
+      "titleZh": "滑雪道",
+      "titleEn": "Ski slope",
+      "altZh": "滑雪道：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ski slope: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO01",
+          "MO09"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA11"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01",
+          "W09",
+          "W14"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ski slope, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279546,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#493D2E",
+          "#BDBFBF",
+          "#9299A1",
+          "#D4D5D1",
+          "#EAE8E2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-02-03-master-1080p.mp4",
+            "sha256": "07bf0a13aed10b742ea667888ba24b1a374ffa2d9f4f408bd9b8aa7693973590",
+            "bytes": 4502148
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-02-03-poster-1280.jpg",
+            "sha256": "4a683b02ef7c75313b5c9825ca4b64e1d9ad4609d35a462457a92ddfbe1d2bac",
+            "bytes": 266995
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“滑雪道” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ski slope\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-03"
+      }
+    },
+    {
+      "id": "V19-02-04",
+      "slug": "v19-02-04-surfing-coast",
+      "parentPack": "VL-V19-02",
+      "parentPackSlug": "vl-v19-02-outdoor-sports",
+      "domainId": "V19",
+      "subfamilyId": "V19-02",
+      "titleZh": "冲浪海岸",
+      "titleEn": "Surfing coast",
+      "altZh": "冲浪海岸：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Surfing coast: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of surfing coast, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279586,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6E6D5B",
+          "#2D2B1D",
+          "#B4AA95",
+          "#F8F0E0",
+          "#E8E1D2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-02-04-master-1080p.mp4",
+            "sha256": "7fb7392fc84ad701248fa0ab3a837f22a5536a96fa0d06e47c8c30e680444471",
+            "bytes": 2595748
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-02-04-poster-1280.jpg",
+            "sha256": "17593dc280454a5b9b552ad4cff9cb332d8f0da35909e63667489ea67a439590",
+            "bytes": 217554
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“冲浪海岸” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Surfing coast\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-04"
+      }
+    },
+    {
+      "id": "V19-02-05",
+      "slug": "v19-02-05-kayaking-lake",
+      "parentPack": "VL-V19-02",
+      "parentPackSlug": "vl-v19-02-outdoor-sports",
+      "domainId": "V19",
+      "subfamilyId": "V19-02",
+      "titleZh": "皮划艇湖面",
+      "titleEn": "Kayaking lake",
+      "altZh": "皮划艇湖面：户外运动场景主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Kayaking lake: AI-generated stock visual for the Outdoor sports scenes theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO05",
+          "MO06",
+          "MO07",
+          "MO01"
+        ],
+        "palettes": [
+          "PA04",
+          "PA03",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH03"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M06",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial stock photograph of an empty yellow kayak resting on calm clear mountain lake water beside a wooden paddle, gentle ripples and reflections of forested hills, morning light, no people, no person, no hands, no face, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279626,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#657675",
+          "#AFB9B5",
+          "#1E2621",
+          "#2D4447",
+          "#505142"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V19-02-05-master-1080p.mp4",
+            "sha256": "23cf5a9a6a2dfb88c4205b7d4b3af85c89d449e67ec88d69cbfa26496e186213",
+            "bytes": 2522677
+          },
+          {
+            "role": "poster",
+            "name": "posters/V19-02-05-poster-1280.jpg",
+            "sha256": "30a695350e386dbc12dfed356bdc8b0522bafbd6749b294cd890b722e0c8a3df",
+            "bytes": 198118
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“皮划艇湖面” by TVCN（https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Kayaking lake\" by TVCN (https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V19-02-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V19-02-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v19-02-outdoor-sports/#V19-02-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v19-02-outdoor-sports/#V19-02-05"
+      }
+    }
+  ]
+}

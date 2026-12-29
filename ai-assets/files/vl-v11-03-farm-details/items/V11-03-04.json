@@ -1,0 +1,129 @@
+{
+  "id": "V11-03-04",
+  "slug": "v11-03-04-barn-and-haystacks",
+  "parentPack": "VL-V11-03",
+  "parentPackSlug": "vl-v11-03-farm-details",
+  "domainId": "V11",
+  "subfamilyId": "V11-03",
+  "titleZh": "谷仓干草垛",
+  "titleEn": "Barn and haystacks",
+  "altZh": "谷仓干草垛：农牧细节主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Barn and haystacks: AI-generated stock visual for the Farm details theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO03"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE02"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M09",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of barn and haystacks, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 273148,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#B39D6E",
+      "#443D26",
+      "#2D2A17",
+      "#5B523B",
+      "#3B3722"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V11-03-04-master-1080p.mp4",
+        "sha256": "4697715bfa0109d42711dc8751c22af2b99688ac34da19643f9ba198bc1db03a",
+        "bytes": 6737710
+      },
+      {
+        "role": "poster",
+        "name": "posters/V11-03-04-poster-1280.jpg",
+        "sha256": "221d09ef0f07a0f89ed177ad2686fea36b6953019d6585a07f5b600994ebdd69",
+        "bytes": 351245
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“谷仓干草垛” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Barn and haystacks\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-03-04/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-03-04/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v11-03-farm-details/#V11-03-04",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-03-farm-details/#V11-03-04"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "V12-03-01",
+  "slug": "v12-03-01-potter-s-wheel",
+  "parentPack": "VL-V12-03",
+  "parentPackSlug": "vl-v12-03-craft-making",
+  "domainId": "V12",
+  "subfamilyId": "V12-03",
+  "titleZh": "陶轮拉坯",
+  "titleEn": "Potter's wheel",
+  "altZh": "陶轮拉坯：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Potter's wheel: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12"
+    ],
+    "palettes": [
+      "PA06",
+      "PA07"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L01",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1-override",
+    "prompt": "High-end editorial still-life stock photograph of a wet clay vessel forming on a spinning potter's wheel, curved clay texture and motion blur on the wheel, wooden pottery tools and bowls resting beside it, rustic studio workshop background, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 273805,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#32261C",
+      "#120F0A",
+      "#5E4F40",
+      "#8E7F6D",
+      "#BDB1A1"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V12-03-01-master-1080p.mp4",
+        "sha256": "72f94ab5aff57d8b0ee5627e93a1aaa6df63b7fe3df11af9540790748e536479",
+        "bytes": 1994997
+      },
+      {
+        "role": "poster",
+        "name": "posters/V12-03-01-poster-1280.jpg",
+        "sha256": "325d069dc76848321252f19b9baf6291546e1e915f6b9905533a8180397c0062",
+        "bytes": 154995
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“陶轮拉坯” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Potter's wheel\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-01"
+  }
+}

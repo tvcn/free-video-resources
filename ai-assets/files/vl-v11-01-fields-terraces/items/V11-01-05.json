@@ -1,0 +1,131 @@
+{
+  "id": "V11-01-05",
+  "slug": "v11-01-05-silage-corn-field",
+  "parentPack": "VL-V11-01",
+  "parentPackSlug": "vl-v11-01-fields-terraces",
+  "domainId": "V11",
+  "subfamilyId": "V11-01",
+  "titleZh": "青贮玉米田",
+  "titleEn": "Silage corn field",
+  "altZh": "青贮玉米田：大田与梯田主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Silage corn field: AI-generated stock visual for the Fields & terraces theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO03",
+      "MO05"
+    ],
+    "palettes": [
+      "PA04",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T07"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE02"
+    ],
+    "light": [
+      "L05"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH01",
+      "SH03"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM07"
+    ],
+    "functions": [
+      "UF01",
+      "UF02"
+    ],
+    "useCases": [
+      "M04",
+      "M09",
+      "M10",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of silage corn field, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 272855,
+    "generatedAt": "2026-12-29",
+    "motion": "panLeft"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#1C2912",
+      "#4F5926",
+      "#8B8236",
+      "#B49D49",
+      "#EAE2CB"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V11-01-05-master-1080p.mp4",
+        "sha256": "5c88db2f9006121207495acf9bffc04b06db4eaf2518e40099cd017215f2e88e",
+        "bytes": 6256046
+      },
+      {
+        "role": "poster",
+        "name": "posters/V11-01-05-poster-1280.jpg",
+        "sha256": "56b24c4f32c286db4b7d03d2274e8ff3177a4abead6d199eb77a939b01ed166d",
+        "bytes": 380810
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“青贮玉米田” by TVCN（https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Silage corn field\" by TVCN (https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V11-01-05/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V11-01-05/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v11-01-fields-terraces/#V11-01-05",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v11-01-fields-terraces/#V11-01-05"
+  }
+}

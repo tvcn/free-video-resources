@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V04-06",
+  "packSlug": "vl-v04-06-seeds-growth-seasons",
+  "titleZh": "种子、生长与季相 · 植物、森林与花卉",
+  "titleEn": "Seeds, growth & seasons — Plants, forests & flowers",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V04-06-01",
+      "slug": "v04-06-01-dandelion-seeds-floating",
+      "parentPack": "VL-V04-06",
+      "parentPackSlug": "vl-v04-06-seeds-growth-seasons",
+      "domainId": "V04",
+      "subfamilyId": "V04-06",
+      "titleZh": "蒲公英种子",
+      "titleEn": "Dandelion seeds floating",
+      "altZh": "蒲公英种子：种子、生长与季相主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Dandelion seeds floating: AI-generated stock visual for the Seeds, growth & seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T06"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of dandelion seeds floating, macro botanical detail, delicate natural forms, soft luminous light, clean background, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265591,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#7B876E",
+          "#9FA491",
+          "#566048",
+          "#BEBEB1",
+          "#DAD8CF"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V04-06-01-master-1080p.mp4",
+            "sha256": "0377f94ab4d63151c0236bc12741d7dc3d2defcf771845f0abcbcf313ef6013a",
+            "bytes": 2276547
+          },
+          {
+            "role": "poster",
+            "name": "posters/V04-06-01-poster-1280.jpg",
+            "sha256": "0b087252935986d885b792bb34434050805aa99be4b1f7e1ca4dc5762b2c7bb8",
+            "bytes": 210433
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V04-06-01-vertical-1080x1920.mp4",
+            "sha256": "dd6dc0acc8be95902e77304ae67f40184bca72c2ad826248c4f7f4fd18f40a23",
+            "bytes": 2331625
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“蒲公英种子” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Dandelion seeds floating\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-06-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-06-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-01"
+      }
+    },
+    {
+      "id": "V04-06-02",
+      "slug": "v04-06-02-seedling-breaking-through-soil",
+      "parentPack": "VL-V04-06",
+      "parentPackSlug": "vl-v04-06-seeds-growth-seasons",
+      "domainId": "V04",
+      "subfamilyId": "V04-06",
+      "titleZh": "嫩芽破土",
+      "titleEn": "Seedling breaking through soil",
+      "altZh": "嫩芽破土：种子、生长与季相主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Seedling breaking through soil: AI-generated stock visual for the Seeds, growth & seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05"
+        ],
+        "time": [
+          "T03",
+          "T06"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of seedling breaking through soil, macro botanical detail, delicate natural forms, soft luminous light, clean background, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265631,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#7C785C",
+          "#3B3226",
+          "#9FA28E",
+          "#B7BBA9",
+          "#CED0BD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V04-06-02-master-1080p.mp4",
+            "sha256": "e195226a56f42cbc2d4523bd7f6268c5e74511d8fc005f715ed0978ae5056534",
+            "bytes": 2416267
+          },
+          {
+            "role": "poster",
+            "name": "posters/V04-06-02-poster-1280.jpg",
+            "sha256": "47757ae05efd92df57b152bd94e9a6e99f5c419363de953cc53757dc868993b6",
+            "bytes": 133638
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V04-06-02-vertical-1080x1920.mp4",
+            "sha256": "69c4bc0d7ef243a74a31cb05e05805f446ec2e7ac814d3fac01c27670b1b147a",
+            "bytes": 1891408
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“嫩芽破土” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Seedling breaking through soil\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-06-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-06-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-02"
+      }
+    },
+    {
+      "id": "V04-06-03",
+      "slug": "v04-06-03-climbing-vine",
+      "parentPack": "VL-V04-06",
+      "parentPackSlug": "vl-v04-06-seeds-growth-seasons",
+      "domainId": "V04",
+      "subfamilyId": "V04-06",
+      "titleZh": "藤蔓攀爬",
+      "titleEn": "Climbing vine",
+      "altZh": "藤蔓攀爬：种子、生长与季相主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Climbing vine: AI-generated stock visual for the Seeds, growth & seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05"
+        ],
+        "time": [
+          "T03",
+          "T06"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of climbing vine, macro botanical detail, delicate natural forms, soft luminous light, clean background, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265671,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6C7755",
+          "#34432A",
+          "#9D9F74",
+          "#BCB983",
+          "#DFD9B9"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V04-06-03-master-1080p.mp4",
+            "sha256": "0dd0bb7b525815c78ec9ad1fac238032786c2321501649015ddb7e55f61e6327",
+            "bytes": 1837026
+          },
+          {
+            "role": "poster",
+            "name": "posters/V04-06-03-poster-1280.jpg",
+            "sha256": "fc1178acf2fbf7921629914bfe6ae4cbcfb4a74732f25e0efd317e60a2a8cca8",
+            "bytes": 160090
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“藤蔓攀爬” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Climbing vine\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-06-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-06-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-03"
+      }
+    },
+    {
+      "id": "V04-06-04",
+      "slug": "v04-06-04-fallen-petals-on-flowing-water",
+      "parentPack": "VL-V04-06",
+      "parentPackSlug": "vl-v04-06-seeds-growth-seasons",
+      "domainId": "V04",
+      "subfamilyId": "V04-06",
+      "titleZh": "落花流水",
+      "titleEn": "Fallen petals on flowing water",
+      "altZh": "落花流水：种子、生长与季相主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Fallen petals on flowing water: AI-generated stock visual for the Seeds, growth & seasons theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO02",
+          "MO05",
+          "MO04"
+        ],
+        "palettes": [
+          "PA04",
+          "PA05",
+          "PA02",
+          "PA09"
+        ],
+        "time": [
+          "T03",
+          "T06"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE01"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M02",
+          "M05",
+          "M06",
+          "M09",
+          "M10"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of fallen petals on flowing water, macro botanical detail, delicate natural forms, soft luminous light, clean background, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 265711,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9",
+          "9:16"
+        ],
+        "paletteHex": [
+          "#9A9992",
+          "#C5C6BA",
+          "#4F4033",
+          "#616860",
+          "#897669"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V04-06-04-master-1080p.mp4",
+            "sha256": "77f751a6feb1f59b3ba05704f254e2ed426f6976f0e38c86d9ee2db556effcfb",
+            "bytes": 1770662
+          },
+          {
+            "role": "poster",
+            "name": "posters/V04-06-04-poster-1280.jpg",
+            "sha256": "4c80bc562a702c6288453b6358960cebdd6452be82fd586e802ceebb90476e21",
+            "bytes": 146304
+          },
+          {
+            "role": "vertical",
+            "name": "videos/V04-06-04-vertical-1080x1920.mp4",
+            "sha256": "195554e2f48ac144663af46948b556447e3fcc7b3c8c1f1d3229e7597f8fecc2",
+            "bytes": 1492810
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“落花流水” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Fallen petals on flowing water\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-06-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-06-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-06-seeds-growth-seasons/#V04-06-04"
+      }
+    }
+  ]
+}

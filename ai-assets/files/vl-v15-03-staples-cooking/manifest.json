@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V15-03",
+  "packSlug": "vl-v15-03-staples-cooking",
+  "titleZh": "主食与烹饪 · 食物、饮品与餐桌",
+  "titleEn": "Staples & cooking — Food, drinks & table",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V15-03-01",
+      "slug": "v15-03-01-steaming-noodles",
+      "parentPack": "VL-V15-03",
+      "parentPackSlug": "vl-v15-03-staples-cooking",
+      "domainId": "V15",
+      "subfamilyId": "V15-03",
+      "titleZh": "面条热气",
+      "titleEn": "Steaming noodles",
+      "altZh": "面条热气：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Steaming noodles: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of a steaming bowl of noodles with chopsticks resting on the bowl rim, fresh scallions and vegetables, warm steam rising, rustic wooden table, no hands, no people, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276247,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#17130D",
+          "#3E2D1E",
+          "#68573A",
+          "#927E5B",
+          "#B6AB7B"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-03-01-master-1080p.mp4",
+            "sha256": "f1d574ee5758d1f9000c13fa422766693a95b636663aaa75682759a3504cb6ec",
+            "bytes": 2129454
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-03-01-poster-1280.jpg",
+            "sha256": "9b3118c9c99c5e783e199dd0d5bbb302a054f7726e2ee3a17169857b363f48c4",
+            "bytes": 195903
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“面条热气” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Steaming noodles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-01"
+      }
+    },
+    {
+      "id": "V15-03-02",
+      "slug": "v15-03-02-bread-out-of-the-oven",
+      "parentPack": "VL-V15-03",
+      "parentPackSlug": "vl-v15-03-staples-cooking",
+      "domainId": "V15",
+      "subfamilyId": "V15-03",
+      "titleZh": "面包出炉",
+      "titleEn": "Bread out of the oven",
+      "altZh": "面包出炉：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Bread out of the oven: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of bread out of the oven, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276287,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#7F5734",
+          "#1A1610",
+          "#CBAC84",
+          "#402B1B",
+          "#613418"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-03-02-master-1080p.mp4",
+            "sha256": "9a8fd995a312f2c4e91ad3706e35ae32ed2e1e34e4df3489907954f35cd2f0e7",
+            "bytes": 2209723
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-03-02-poster-1280.jpg",
+            "sha256": "f0d2823b1fc249c6f95a9e8dc5cc075bbaeb6f974cc3c425ab8fcb67237a2eb6",
+            "bytes": 169429
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“面包出炉” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Bread out of the oven\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-02"
+      }
+    },
+    {
+      "id": "V15-03-03",
+      "slug": "v15-03-03-rice-and-grains",
+      "parentPack": "VL-V15-03",
+      "parentPackSlug": "vl-v15-03-staples-cooking",
+      "domainId": "V15",
+      "subfamilyId": "V15-03",
+      "titleZh": "米饭谷物",
+      "titleEn": "Rice and grains",
+      "altZh": "米饭谷物：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Rice and grains: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO01",
+          "MO09",
+          "MO08"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA03",
+          "PA11",
+          "PA04"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16",
+          "W09",
+          "W14",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05",
+          "SE04"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of rice and grains, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276327,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#DAC098",
+          "#9E774F",
+          "#391E0B",
+          "#794C28",
+          "#603F24"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-03-03-master-1080p.mp4",
+            "sha256": "299bb30cd932be6e82ae0f1661f8accd59f895f520c7bae6f759cdad1a5ca1d7",
+            "bytes": 1884713
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-03-03-poster-1280.jpg",
+            "sha256": "d97a0723c820331b342235bc3dd516c8ba142587500c6397b8e1f5030d7a9f31",
+            "bytes": 178595
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“米饭谷物” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Rice and grains\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-03"
+      }
+    },
+    {
+      "id": "V15-03-04",
+      "slug": "v15-03-04-slow-simmered-soup",
+      "parentPack": "VL-V15-03",
+      "parentPackSlug": "vl-v15-03-staples-cooking",
+      "domainId": "V15",
+      "subfamilyId": "V15-03",
+      "titleZh": "汤品慢炖",
+      "titleEn": "Slow-simmered soup",
+      "altZh": "汤品慢炖：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Slow-simmered soup: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of slow-simmered soup, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276367,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#1A120A",
+          "#5E4028",
+          "#9B7A50",
+          "#C0AC85",
+          "#E3DAC2"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-03-04-master-1080p.mp4",
+            "sha256": "181f223edc80533358777a3f6602e9e6df9974ed86bde0dd68c437f558f83ef9",
+            "bytes": 2065104
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-03-04-poster-1280.jpg",
+            "sha256": "f8d5c2c9664bca004c533436550f0c2f3b9f694450dee98a18037fbfa429228b",
+            "bytes": 162285
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“汤品慢炖” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Slow-simmered soup\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-04"
+      }
+    },
+    {
+      "id": "V15-03-05",
+      "slug": "v15-03-05-grill-smoke",
+      "parentPack": "VL-V15-03",
+      "parentPackSlug": "vl-v15-03-staples-cooking",
+      "domainId": "V15",
+      "subfamilyId": "V15-03",
+      "titleZh": "烧烤烟火",
+      "titleEn": "Grill smoke",
+      "altZh": "烧烤烟火：主食与烹饪主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Grill smoke: AI-generated stock visual for the Staples & cooking theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO03",
+          "MO05",
+          "MO08",
+          "MO12",
+          "MO06"
+        ],
+        "palettes": [
+          "PA01",
+          "PA09",
+          "PA03",
+          "PA07",
+          "PA10"
+        ],
+        "time": [
+          "T04",
+          "T07"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L09"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH04",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM03"
+        ],
+        "functions": [
+          "UF06",
+          "UF02",
+          "UF04",
+          "UF05"
+        ],
+        "useCases": [
+          "M04",
+          "M10",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of grill smoke, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 276407,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#CEBDA0",
+          "#7E674E",
+          "#18130E",
+          "#5D3B27",
+          "#3C2E22"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V15-03-05-master-1080p.mp4",
+            "sha256": "c6f4031a970be42afa9e2dde21334046d0d323ff234187ed9b010bb172b82642",
+            "bytes": 2595855
+          },
+          {
+            "role": "poster",
+            "name": "posters/V15-03-05-poster-1280.jpg",
+            "sha256": "d4967f3869e35f0aa64a05261357eae223ead413a23486b5e3539a999877f029",
+            "bytes": 173140
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“烧烤烟火” by TVCN（https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Grill smoke\" by TVCN (https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V15-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V15-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v15-03-staples-cooking/#V15-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v15-03-staples-cooking/#V15-03-05"
+      }
+    }
+  ]
+}

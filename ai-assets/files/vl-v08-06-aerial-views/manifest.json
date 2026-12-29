@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V08-06",
+  "packSlug": "vl-v08-06-aerial-views",
+  "titleZh": "航拍与特殊视角 · 城市与聚落",
+  "titleEn": "Aerial views — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V08-06-01",
+      "slug": "v08-06-01-aerial-top-view-of-city-grid-roads",
+      "parentPack": "VL-V08-06",
+      "parentPackSlug": "vl-v08-06-aerial-views",
+      "domainId": "V08",
+      "subfamilyId": "V08-06",
+      "titleZh": "俯瞰城市棋盘路网",
+      "titleEn": "Aerial top view of city grid roads",
+      "altZh": "俯瞰城市棋盘路网：航拍与特殊视角主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Aerial top view of city grid roads: AI-generated stock visual for the Aerial views theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO07",
+          "MO08"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA01",
+          "PA10"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02",
+          "SH08"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF04",
+          "UF05"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of aerial top view of city grid roads, aerial drone photography, clean geometric patterns, soft atmospheric haze, no text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270623,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#6F7474",
+          "#29353C",
+          "#A39E95",
+          "#565D60",
+          "#424E54"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-06-01-master-1080p.mp4",
+            "sha256": "6e18e3bd48f45850cdfc17c5dcbe78cb50866cb9704e09f41d9f75b63bccbc98",
+            "bytes": 5216396
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-06-01-poster-1280.jpg",
+            "sha256": "28aaeb21faa78d4e27c9c6eb8627dca3e84329122db1500c8c5d6e64eee77477",
+            "bytes": 317756
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“俯瞰城市棋盘路网” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Aerial top view of city grid roads\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-06-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-06-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/#V08-06-01"
+      }
+    },
+    {
+      "id": "V08-06-02",
+      "slug": "v08-06-02-city-above-the-clouds-aerial",
+      "parentPack": "VL-V08-06",
+      "parentPackSlug": "vl-v08-06-aerial-views",
+      "domainId": "V08",
+      "subfamilyId": "V08-06",
+      "titleZh": "城市云端航拍",
+      "titleEn": "City above the clouds aerial",
+      "altZh": "城市云端航拍：航拍与特殊视角主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "City above the clouds aerial: AI-generated stock visual for the Aerial views theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01",
+          "W03",
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02",
+          "SH08"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07",
+          "CM08"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of city above the clouds aerial, aerial drone photography, clean geometric patterns, soft atmospheric haze, no text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270663,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#4F5B5F",
+          "#29383D",
+          "#C9CAC8",
+          "#8E928F",
+          "#E8E1D6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-06-02-master-1080p.mp4",
+            "sha256": "ebd605bb7370f5da556468413601471f9a034829947144a5623bf75194eb9437",
+            "bytes": 4059068
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-06-02-poster-1280.jpg",
+            "sha256": "cd5c54d4bce76447558ad235df432b2de5a6e30e723c42babb44bc2ee84de762",
+            "bytes": 212362
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“城市云端航拍” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"City above the clouds aerial\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-06-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-06-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/#V08-06-02"
+      }
+    },
+    {
+      "id": "V08-06-03",
+      "slug": "v08-06-03-neon-reflections-in-puddles",
+      "parentPack": "VL-V08-06",
+      "parentPackSlug": "vl-v08-06-aerial-views",
+      "domainId": "V08",
+      "subfamilyId": "V08-06",
+      "titleZh": "霓虹反射积水",
+      "titleEn": "Neon reflections in puddles",
+      "altZh": "霓虹反射积水：航拍与特殊视角主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Neon reflections in puddles: AI-generated stock visual for the Aerial views theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12",
+          "MO08",
+          "MO09",
+          "MO01"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA04",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01",
+          "W06",
+          "W07",
+          "W12"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05",
+          "L08"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of neon reflections in puddles, aerial drone photography, clean geometric patterns, soft atmospheric haze, no text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270703,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#58636F",
+          "#0E1A22",
+          "#A2A8B0",
+          "#3A414A",
+          "#23303A"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-06-03-master-1080p.mp4",
+            "sha256": "955b6c6e4fb00c80e629417e17fa9cfb1d1ec331a9ef891fc2a6fce3e7eaf153",
+            "bytes": 2076312
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-06-03-poster-1280.jpg",
+            "sha256": "979a4a32d25ee94498cbce6b79a54772a6dc3325f06d8f370230ce89178fe3ea",
+            "bytes": 225086
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“霓虹反射积水” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Neon reflections in puddles\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-06-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-06-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/#V08-06-03"
+      }
+    },
+    {
+      "id": "V08-06-04",
+      "slug": "v08-06-04-miniature-tilt-shift-city-imagery",
+      "parentPack": "VL-V08-06",
+      "parentPackSlug": "vl-v08-06-aerial-views",
+      "domainId": "V08",
+      "subfamilyId": "V08-06",
+      "titleZh": "城市微缩移轴意象",
+      "titleEn": "Miniature tilt-shift city imagery",
+      "altZh": "城市微缩移轴意象：航拍与特殊视角主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Miniature tilt-shift city imagery: AI-generated stock visual for the Aerial views theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO06",
+          "MO12"
+        ],
+        "palettes": [
+          "PA03",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T10"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L05"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M04",
+          "M06",
+          "M07",
+          "M09",
+          "M11",
+          "M12"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of miniature tilt-shift city imagery, aerial drone photography, clean geometric patterns, soft atmospheric haze, no text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 270743,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#BBB5AA",
+          "#747470",
+          "#1C252A",
+          "#4C4F4F",
+          "#353F43"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V08-06-04-master-1080p.mp4",
+            "sha256": "76a52390d8b2a36ce483ed23c56df0373ef68f181425f7e59e1dd5cb781196a2",
+            "bytes": 2612964
+          },
+          {
+            "role": "poster",
+            "name": "posters/V08-06-04-poster-1280.jpg",
+            "sha256": "66242c94f00651c8b64da63f80466713245597d122976981732c4f74f109c609",
+            "bytes": 196159
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“城市微缩移轴意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Miniature tilt-shift city imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V08-06-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V08-06-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v08-06-aerial-views/#V08-06-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v08-06-aerial-views/#V08-06-04"
+      }
+    }
+  ]
+}

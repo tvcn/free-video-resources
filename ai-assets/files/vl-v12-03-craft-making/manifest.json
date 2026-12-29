@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V12-03",
+  "packSlug": "vl-v12-03-craft-making",
+  "titleZh": "手工艺与匠造 · 工业、能源与制造",
+  "titleEn": "Craft & making — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V12-03-01",
+      "slug": "v12-03-01-potter-s-wheel",
+      "parentPack": "VL-V12-03",
+      "parentPackSlug": "vl-v12-03-craft-making",
+      "domainId": "V12",
+      "subfamilyId": "V12-03",
+      "titleZh": "陶轮拉坯",
+      "titleEn": "Potter's wheel",
+      "altZh": "陶轮拉坯：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Potter's wheel: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of a wet clay vessel forming on a spinning potter's wheel, curved clay texture and motion blur on the wheel, wooden pottery tools and bowls resting beside it, rustic studio workshop background, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273805,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#32261C",
+          "#120F0A",
+          "#5E4F40",
+          "#8E7F6D",
+          "#BDB1A1"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-03-01-master-1080p.mp4",
+            "sha256": "72f94ab5aff57d8b0ee5627e93a1aaa6df63b7fe3df11af9540790748e536479",
+            "bytes": 1994997
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-03-01-poster-1280.jpg",
+            "sha256": "325d069dc76848321252f19b9baf6291546e1e915f6b9905533a8180397c0062",
+            "bytes": 154995
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“陶轮拉坯” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Potter's wheel\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-01"
+      }
+    },
+    {
+      "id": "V12-03-02",
+      "slug": "v12-03-02-woodworking-shavings",
+      "parentPack": "VL-V12-03",
+      "parentPackSlug": "vl-v12-03-craft-making",
+      "domainId": "V12",
+      "subfamilyId": "V12-03",
+      "titleZh": "木工刨花",
+      "titleEn": "Woodworking shavings",
+      "altZh": "木工刨花：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Woodworking shavings: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12",
+          "MO04",
+          "MO02",
+          "MO05"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA02",
+          "PA09",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05",
+          "SE01"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of a classic wooden hand plane resting on a carpenter's workbench surrounded by curled wood shavings, warm workshop light, chisels and timber boards nearby, no hands, no arms, no person, tools only, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273845,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#C2A17F",
+          "#422E20",
+          "#684A34",
+          "#221810",
+          "#3F2110"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-03-02-master-1080p.mp4",
+            "sha256": "c322f6a59cc41427cb3bae8121712b9c87a57c2c8bc87ffb0b006fe60732e840",
+            "bytes": 2517345
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-03-02-poster-1280.jpg",
+            "sha256": "ec71765cab205a4fdfff210b44d8c75cfdee7e895c7ceca28e083708cc861776",
+            "bytes": 178466
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“木工刨花” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Woodworking shavings\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-02"
+      }
+    },
+    {
+      "id": "V12-03-03",
+      "slug": "v12-03-03-loom-shuttle",
+      "parentPack": "VL-V12-03",
+      "parentPackSlug": "vl-v12-03-craft-making",
+      "domainId": "V12",
+      "subfamilyId": "V12-03",
+      "titleZh": "织布机梭",
+      "titleEn": "Loom shuttle",
+      "altZh": "织布机梭：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Loom shuttle: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of a traditional wooden weaving loom with a wooden shuttle and taut colorful threads, detailed textile machinery, warm daylight from a workshop window, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273885,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#432A19",
+          "#191109",
+          "#72533C",
+          "#A28466",
+          "#D3C3A6"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-03-03-master-1080p.mp4",
+            "sha256": "9a71804f9b8e1a4f3b394502ba697449ae6e7ffa47e6b9e2c16ae6b00f627853",
+            "bytes": 2615866
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-03-03-poster-1280.jpg",
+            "sha256": "618dcce6dfc1bbaaa4eee29f53249e96d58b31df8e4c5f253d17449fb33bcd72",
+            "bytes": 240807
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“织布机梭” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Loom shuttle\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-03"
+      }
+    },
+    {
+      "id": "V12-03-04",
+      "slug": "v12-03-04-glassblowing",
+      "parentPack": "VL-V12-03",
+      "parentPackSlug": "vl-v12-03-craft-making",
+      "domainId": "V12",
+      "subfamilyId": "V12-03",
+      "titleZh": "玻璃吹制",
+      "titleEn": "Glassblowing",
+      "altZh": "玻璃吹制：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Glassblowing: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07",
+          "PA12"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of glowing molten glass on the end of a long metal blowpipe, bright orange glass and furnace glow in a dark glassblowing workshop, metal tools nearby, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273925,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#352520",
+          "#070807",
+          "#11110F",
+          "#845C3A",
+          "#241510"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-03-04-master-1080p.mp4",
+            "sha256": "5165d4e104ec2dfc53e950539fda5954ccd95dc25e905ab07e7f6f0741d4d339",
+            "bytes": 2020929
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-03-04-poster-1280.jpg",
+            "sha256": "c5ebe80f86b40700de26cfde1724a5547a0c1c720b06b4c5c6233215626e71d3",
+            "bytes": 172017
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“玻璃吹制” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Glassblowing\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-04"
+      }
+    },
+    {
+      "id": "V12-03-05",
+      "slug": "v12-03-05-blacksmith-forging",
+      "parentPack": "VL-V12-03",
+      "parentPackSlug": "vl-v12-03-craft-making",
+      "domainId": "V12",
+      "subfamilyId": "V12-03",
+      "titleZh": "铁匠锻打",
+      "titleEn": "Blacksmith forging",
+      "altZh": "铁匠锻打：手工艺与匠造主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Blacksmith forging: AI-generated stock visual for the Craft & making theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO07",
+          "MO12"
+        ],
+        "palettes": [
+          "PA06",
+          "PA07"
+        ],
+        "time": [
+          "T10",
+          "T04"
+        ],
+        "weather": [
+          "W16"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L01",
+          "L10"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH03",
+          "SH05"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M08",
+          "M09",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1-override",
+        "prompt": "High-end editorial still-life stock photograph of a glowing hot metal bar on a blacksmith anvil with hammer and tongs resting nearby, bright sparks and forge fire glow, dark workshop background, no hands, no arms, no person, tools and metal only, ultra detailed, 8k, professional photography, cinematic composition",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 273965,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#2E2523",
+          "#08090B",
+          "#78604F",
+          "#1F1917",
+          "#121314"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V12-03-05-master-1080p.mp4",
+            "sha256": "7e3f8149f0a8eefe12209e4eebc384bec697cbf50739f180539809f3753ba0c4",
+            "bytes": 2804004
+          },
+          {
+            "role": "poster",
+            "name": "posters/V12-03-05-poster-1280.jpg",
+            "sha256": "8b5c96269f4faf702fa9fe11f37cdabceeb1da82175a2795d8d1e579c057d7df",
+            "bytes": 199552
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“铁匠锻打” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Blacksmith forging\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v12-03-craft-making/#V12-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-03-craft-making/#V12-03-05"
+      }
+    }
+  ]
+}

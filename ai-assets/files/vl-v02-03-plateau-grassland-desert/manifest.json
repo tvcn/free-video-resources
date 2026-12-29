@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V02-03",
+  "packSlug": "vl-v02-03-plateau-grassland-desert",
+  "titleZh": "高原、草原与荒漠 · 山岳与陆地形貌",
+  "titleEn": "Plateau, grassland & desert — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V02-03-01",
+      "slug": "v02-03-01-alpine-meadow",
+      "parentPack": "VL-V02-03",
+      "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+      "domainId": "V02",
+      "subfamilyId": "V02-03",
+      "titleZh": "高山草甸",
+      "titleEn": "Alpine meadow",
+      "altZh": "高山草甸：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Alpine meadow: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of alpine meadow, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262779,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#464436",
+          "#73654A",
+          "#24251B",
+          "#ECE3D1",
+          "#ABA08D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-03-01-master-1080p.mp4",
+            "sha256": "237bbb366e2eb9e6cd98abadd2dcbeb66ab2b7e82d6f406e20936851271e653d",
+            "bytes": 5593030
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-03-01-poster-1280.jpg",
+            "sha256": "1e24e44c5b72a46b42ffd7d52229871f942a3713f66b36253fa057cca29afcf0",
+            "bytes": 357761
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“高山草甸” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Alpine meadow\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-01"
+      }
+    },
+    {
+      "id": "V02-03-02",
+      "slug": "v02-03-02-temperate-grassland",
+      "parentPack": "VL-V02-03",
+      "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+      "domainId": "V02",
+      "subfamilyId": "V02-03",
+      "titleZh": "温带草原",
+      "titleEn": "Temperate grassland",
+      "altZh": "温带草原：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Temperate grassland: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11",
+          "RS06"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of temperate grassland, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262819,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#E0DCD3",
+          "#A18560",
+          "#2A2920",
+          "#48493F",
+          "#705837"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-03-02-master-1080p.mp4",
+            "sha256": "9e8cdb8b8cb3b8f736db501415b73f012a2eb4f4dc364a7f5e41c21fdf29fcb9",
+            "bytes": 6601733
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-03-02-poster-1280.jpg",
+            "sha256": "fa2c4e1c7879cdcf0b18a648d7b95211f9c6254cc8149618b80ee4ced778ca94",
+            "bytes": 337286
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“温带草原” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Temperate grassland\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-02"
+      }
+    },
+    {
+      "id": "V02-03-03",
+      "slug": "v02-03-03-desert-sand-dunes",
+      "parentPack": "VL-V02-03",
+      "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+      "domainId": "V02",
+      "subfamilyId": "V02-03",
+      "titleZh": "荒漠沙丘",
+      "titleEn": "Desert sand dunes",
+      "altZh": "荒漠沙丘：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Desert sand dunes: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of desert sand dunes, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262859,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#967B60",
+          "#64574B",
+          "#393530",
+          "#ECEBE2",
+          "#CBB9A0"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-03-03-master-1080p.mp4",
+            "sha256": "d6e344b174bbeaafbbc1804f8fd39fcca6f8b00f353ba88c0efbbe3f03bc9eb9",
+            "bytes": 4068807
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-03-03-poster-1280.jpg",
+            "sha256": "b3fe09503be22b67031152e5f574ecb5bcb34c8c2148c84c1794319cff6268f8",
+            "bytes": 325264
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“荒漠沙丘” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Desert sand dunes\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-03"
+      }
+    },
+    {
+      "id": "V02-03-04",
+      "slug": "v02-03-04-gobi-gravel-plain",
+      "parentPack": "VL-V02-03",
+      "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+      "domainId": "V02",
+      "subfamilyId": "V02-03",
+      "titleZh": "戈壁砾石滩",
+      "titleEn": "Gobi gravel plain",
+      "altZh": "戈壁砾石滩：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Gobi gravel plain: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08",
+          "PA12"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of gobi gravel plain, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262899,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#E5E2DA",
+          "#232828",
+          "#9A876E",
+          "#6A5B48",
+          "#464A48"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-03-04-master-1080p.mp4",
+            "sha256": "e2b987aa33f21de4228a4c3353a903e321c3a52067f7509c04212a843a9f85e3",
+            "bytes": 4609866
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-03-04-poster-1280.jpg",
+            "sha256": "1458dd24d6ad2b18bbe42e2c533a6de8c6e2383f028771438357ef5ade937a38",
+            "bytes": 358810
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“戈壁砾石滩” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Gobi gravel plain\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-04"
+      }
+    },
+    {
+      "id": "V02-03-05",
+      "slug": "v02-03-05-salt-lake-and-salt-flats",
+      "parentPack": "VL-V02-03",
+      "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+      "domainId": "V02",
+      "subfamilyId": "V02-03",
+      "titleZh": "盐湖盐滩",
+      "titleEn": "Salt lake and salt flats",
+      "altZh": "盐湖盐滩：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Salt lake and salt flats: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of salt lake and salt flats, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262939,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#27221F",
+          "#928781",
+          "#5A4E49",
+          "#C5C0B8",
+          "#E9E0CD"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-03-05-master-1080p.mp4",
+            "sha256": "7a78453f85a23359491c2e9cc6f2dcb4e85bcdd7de9e82043bbe7a02db563bd0",
+            "bytes": 3627713
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-03-05-poster-1280.jpg",
+            "sha256": "bca4193f098e889ed0de0085132fa599644abc4fe607e65d9b849e0835ea2303",
+            "bytes": 262398
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“盐湖盐滩” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Salt lake and salt flats\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-05"
+      }
+    },
+    {
+      "id": "V02-03-06",
+      "slug": "v02-03-06-high-plateau-desert",
+      "parentPack": "VL-V02-03",
+      "parentPackSlug": "vl-v02-03-plateau-grassland-desert",
+      "domainId": "V02",
+      "subfamilyId": "V02-03",
+      "titleZh": "高原荒漠",
+      "titleEn": "High plateau desert",
+      "altZh": "高原荒漠：高原、草原与荒漠主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "High plateau desert: AI-generated stock visual for the Plateau, grassland & desert theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO01",
+          "MO07"
+        ],
+        "palettes": [
+          "PA03",
+          "PA08"
+        ],
+        "time": [
+          "T03",
+          "T07"
+        ],
+        "weather": [
+          "W01"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH01",
+          "SH02"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM07"
+        ],
+        "functions": [
+          "UF01",
+          "UF02"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M06",
+          "M09"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of high plateau desert, expansive open landform, natural texture, distant horizon, wide landscape, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 262979,
+        "generatedAt": "2026-12-29",
+        "motion": "pull"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#594D41",
+          "#2C251E",
+          "#9B8166",
+          "#C8D1C9",
+          "#EBE6D7"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V02-03-06-master-1080p.mp4",
+            "sha256": "6dfae85800faf275e56ae7e3966cf35f278efb32b44daecf88fe393acafecf4f",
+            "bytes": 3592174
+          },
+          {
+            "role": "poster",
+            "name": "posters/V02-03-06-poster-1280.jpg",
+            "sha256": "0dbf476438914d92786ac597c860887a9e435298155648a6f561aa6b896d5939",
+            "bytes": 338065
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“高原荒漠” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-06），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"High plateau desert\" by TVCN (https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-06), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V02-03-06/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V02-03-06/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-06",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v02-03-plateau-grassland-desert/#V02-03-06"
+      }
+    }
+  ]
+}

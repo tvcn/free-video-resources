@@ -1,0 +1,132 @@
+{
+  "id": "V13-04-01",
+  "slug": "v13-04-01-cyberpunk-city-imagery",
+  "parentPack": "VL-V13-04",
+  "parentPackSlug": "vl-v13-04-digital-space",
+  "domainId": "V13",
+  "subfamilyId": "V13-04",
+  "titleZh": "赛博城市意象",
+  "titleEn": "Cyberpunk city imagery",
+  "altZh": "赛博城市意象：数字空间主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Cyberpunk city imagery: AI-generated stock visual for the Digital space theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO08",
+      "MO12",
+      "MO06"
+    ],
+    "palettes": [
+      "PA03",
+      "PA07"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L10",
+      "L08"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM06"
+    ],
+    "functions": [
+      "UF02",
+      "UF03",
+      "UF04"
+    ],
+    "useCases": [
+      "M03",
+      "M08",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of cyberpunk city imagery, abstract digital environment, refined cinematic lighting, no readable text or UI, elegant not cluttered, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 274730,
+    "generatedAt": "2026-12-29",
+    "motion": "pull"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#1D4969",
+      "#0B2237",
+      "#34779A",
+      "#529DBD",
+      "#78C2DA"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V13-04-01-master-1080p.mp4",
+        "sha256": "ec47b4aa2f73f235de0e9f0072db401f9f14da6a49fe77df7438a0a87c5a16ca",
+        "bytes": 3405775
+      },
+      {
+        "role": "poster",
+        "name": "posters/V13-04-01-poster-1280.jpg",
+        "sha256": "475c26083424f15af13d80bb5adf9edab28270476b73a2ce5545c937588c1480",
+        "bytes": 253452
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“赛博城市意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v13-04-digital-space/#V13-04-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Cyberpunk city imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v13-04-digital-space/#V13-04-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V13-04-01/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V13-04-01/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v13-04-digital-space/#V13-04-01",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v13-04-digital-space/#V13-04-01"
+  }
+}

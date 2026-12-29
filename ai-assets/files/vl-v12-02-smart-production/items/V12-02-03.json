@@ -1,0 +1,130 @@
+{
+  "id": "V12-02-03",
+  "slug": "v12-02-03-logistics-sorting-center",
+  "parentPack": "VL-V12-02",
+  "parentPackSlug": "vl-v12-02-smart-production",
+  "domainId": "V12",
+  "subfamilyId": "V12-02",
+  "titleZh": "物流分拣中心",
+  "titleEn": "Logistics sorting center",
+  "altZh": "物流分拣中心：智能产线主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Logistics sorting center: AI-generated stock visual for the Smart production theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO07",
+      "MO12"
+    ],
+    "palettes": [
+      "PA06",
+      "PA07",
+      "PA12"
+    ],
+    "time": [
+      "T10",
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L01",
+      "L10"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M08",
+      "M09",
+      "M11"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of logistics sorting center, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 273700,
+    "generatedAt": "2026-12-29",
+    "motion": "panRight"
+  },
+  "media": {
+    "durationSec": 8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9"
+    ],
+    "paletteHex": [
+      "#25343C",
+      "#0E171D",
+      "#3E5057",
+      "#5D6E75",
+      "#85989E"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V12-02-03-master-1080p.mp4",
+        "sha256": "9098d5d8874c9cd27618dda4c7f62e0b086b47ae8be75319c1537d7a7123d71e",
+        "bytes": 3320850
+      },
+      {
+        "role": "poster",
+        "name": "posters/V12-02-03-poster-1280.jpg",
+        "sha256": "f3afefd8d56fac7d4008a167e31d1085f6f0ff57921f9299513d3db6dfce788b",
+        "bytes": 214574
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“物流分拣中心” by TVCN（https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Logistics sorting center\" by TVCN (https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V12-02-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V12-02-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v12-02-smart-production/#V12-02-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v12-02-smart-production/#V12-02-03"
+  }
+}

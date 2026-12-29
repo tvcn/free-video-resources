@@ -1,0 +1,141 @@
+{
+  "id": "V16-05-02",
+  "slug": "v16-05-02-peeling-paint",
+  "parentPack": "VL-V16-05",
+  "parentPackSlug": "vl-v16-05-aged-textures",
+  "domainId": "V16",
+  "subfamilyId": "V16-05",
+  "titleZh": "剥落漆面",
+  "titleEn": "Peeling paint",
+  "altZh": "剥落漆面：复古与时间质感主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Peeling paint: AI-generated stock visual for the Aged textures theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO01",
+      "MO11"
+    ],
+    "palettes": [
+      "PA05",
+      "PA08",
+      "PA12"
+    ],
+    "time": [
+      "T04"
+    ],
+    "weather": [
+      "W16"
+    ],
+    "season": [
+      "SE05"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH05",
+      "SH04"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM04"
+    ],
+    "functions": [
+      "UF03",
+      "UF05",
+      "UF06"
+    ],
+    "useCases": [
+      "M03",
+      "M04",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of peeling paint, macro aged surface texture, patina and wear detail, soft side light, full-frame composition, fine-art material photography, tactile texture, soft raking light, clean abstract composition, full-frame detail. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 277360,
+    "generatedAt": "2026-12-29",
+    "motion": "diag"
+  },
+  "media": {
+    "durationSec": 7,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#363C33",
+      "#ACA186",
+      "#75745F",
+      "#C0B7A0",
+      "#D1C9B6"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V16-05-02-master-1080p.mp4",
+        "sha256": "8c6c3c6c1bdd5ab42d8145ecc31ad5fd5ba975336faa38af477da1c08060d5a3",
+        "bytes": 2334477
+      },
+      {
+        "role": "poster",
+        "name": "posters/V16-05-02-poster-1280.jpg",
+        "sha256": "b57d167ae925fdf8c329ffca4469ad5b5657ab37f8b098c05c27a8bf2cb25ed3",
+        "bytes": 174690
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V16-05-02-vertical-1080x1920.mp4",
+        "sha256": "fe63add14fda0bbb2a365775c2f96ac21f26dedc7b01b3a2b7bdf3ebe9f2001c",
+        "bytes": 2454906
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“剥落漆面” by TVCN（https://res.tvcn.org/ai-assets/vl-v16-05-aged-textures/#V16-05-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Peeling paint\" by TVCN (https://res.tvcn.org/ai-assets/vl-v16-05-aged-textures/#V16-05-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V16-05-02/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V16-05-02/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v16-05-aged-textures/#V16-05-02",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v16-05-aged-textures/#V16-05-02"
+  }
+}

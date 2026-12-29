@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 1,
+  "packId": "VL-V20-01",
+  "packSlug": "vl-v20-01-ancient-ruins",
+  "titleZh": "古遗址与遗迹 · 历史遗迹与遗产意象",
+  "titleEn": "Ancient ruins — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "generatedAt": "2026-12-29",
+  "note": "Keyframes generated with Qwen-Image 2512 (Apache-2.0, allowed zero-condition list); motion added with FFmpeg 2.5D (slow push/pull/pan); no audio; not video-diffusion output.",
+  "clips": [
+    {
+      "id": "V20-01-01",
+      "slug": "v20-01-01-ancient-stone-path-steps",
+      "parentPack": "VL-V20-01",
+      "parentPackSlug": "vl-v20-01-ancient-ruins",
+      "domainId": "V20",
+      "subfamilyId": "V20-01",
+      "titleZh": "古道石阶",
+      "titleEn": "Ancient stone path steps",
+      "altZh": "古道石阶：古遗址与遗迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ancient stone path steps: AI-generated stock visual for the Ancient ruins theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ancient stone path steps, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279947,
+        "generatedAt": "2026-12-29",
+        "motion": "panRight"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#28261E",
+          "#10120E",
+          "#534939",
+          "#86755D",
+          "#C4AC8C"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-01-01-master-1080p.mp4",
+            "sha256": "5cdb0eed29606bdcd93e0f25403612871fd47c96be37ea419fd1da641e9b4a2f",
+            "bytes": 3175633
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-01-01-poster-1280.jpg",
+            "sha256": "5028c4889a9d029684df78595436274808a099936f5681d8b52716d8571f59fc",
+            "bytes": 214356
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古道石阶” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-01），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ancient stone path steps\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-01), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-01-01/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-01-01/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-01",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-01-ancient-ruins/#V20-01-01"
+      }
+    },
+    {
+      "id": "V20-01-02",
+      "slug": "v20-01-02-ruined-ancient-city-wall",
+      "parentPack": "VL-V20-01",
+      "parentPackSlug": "vl-v20-01-ancient-ruins",
+      "domainId": "V20",
+      "subfamilyId": "V20-01",
+      "titleZh": "古城墙残段",
+      "titleEn": "Ruined ancient city wall",
+      "altZh": "古城墙残段：古遗址与遗迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ruined ancient city wall: AI-generated stock visual for the Ancient ruins theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ruined ancient city wall, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 279987,
+        "generatedAt": "2026-12-29",
+        "motion": "panLeft"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#48402F",
+          "#1E2015",
+          "#7A664A",
+          "#EBECEB",
+          "#C8A179"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-01-02-master-1080p.mp4",
+            "sha256": "f6c53796aa79f54a62e2396976e1302c3307bc76d8ff5128d0a7c137ee928091",
+            "bytes": 4385546
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-01-02-poster-1280.jpg",
+            "sha256": "a5da6db9862b404bb88a24850f011ec63a77e57d5efbc3b46bc14bad57af0007",
+            "bytes": 299186
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古城墙残段” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-02），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ruined ancient city wall\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-02), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-01-02/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-01-02/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-02",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-01-ancient-ruins/#V20-01-02"
+      }
+    },
+    {
+      "id": "V20-01-03",
+      "slug": "v20-01-03-ancient-stone-bridge",
+      "parentPack": "VL-V20-01",
+      "parentPackSlug": "vl-v20-01-ancient-ruins",
+      "domainId": "V20",
+      "subfamilyId": "V20-01",
+      "titleZh": "古桥",
+      "titleEn": "Ancient stone bridge",
+      "altZh": "古桥：古遗址与遗迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ancient stone bridge: AI-generated stock visual for the Ancient ruins theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ancient stone bridge, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280027,
+        "generatedAt": "2026-12-29",
+        "motion": "driftUp"
+      },
+      "media": {
+        "durationSec": 7,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#3F3A2A",
+          "#1D1C12",
+          "#655946",
+          "#97866C",
+          "#C0AC91"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-01-03-master-1080p.mp4",
+            "sha256": "2c7b207104ae6176e13f634e379d81160626582711a383ded2ac2ab79751f127",
+            "bytes": 2607213
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-01-03-poster-1280.jpg",
+            "sha256": "8a82b69895a47f03d3ca3082db8e5b7401ba212408e06d4ad171b1a7f2f4abab",
+            "bytes": 247637
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古桥” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ancient stone bridge\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-01-03/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-01-03/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-03",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-01-ancient-ruins/#V20-01-03"
+      }
+    },
+    {
+      "id": "V20-01-04",
+      "slug": "v20-01-04-ruined-stone-colonnade-imagery",
+      "parentPack": "VL-V20-01",
+      "parentPackSlug": "vl-v20-01-ancient-ruins",
+      "domainId": "V20",
+      "subfamilyId": "V20-01",
+      "titleZh": "荒废石柱柱廊意象",
+      "titleEn": "Ruined stone colonnade imagery",
+      "altZh": "荒废石柱柱廊意象：古遗址与遗迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ruined stone colonnade imagery: AI-generated stock visual for the Ancient ruins theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ruined stone colonnade imagery, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280067,
+        "generatedAt": "2026-12-29",
+        "motion": "diag"
+      },
+      "media": {
+        "durationSec": 8,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#5D5443",
+          "#483F2E",
+          "#211D12",
+          "#E9E0D3",
+          "#8B775D"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-01-04-master-1080p.mp4",
+            "sha256": "2cd655b84a225d324c952cadf9c8122a9d17ad072ca2cedf4f86508fb88c07b4",
+            "bytes": 2882221
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-01-04-poster-1280.jpg",
+            "sha256": "3ab958917201abefaf14edba42595869ae961626639a157ad372077273ce52a4",
+            "bytes": 189628
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“荒废石柱柱廊意象” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-04），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ruined stone colonnade imagery\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-04), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-01-04/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-01-04/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-04",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-01-ancient-ruins/#V20-01-04"
+      }
+    },
+    {
+      "id": "V20-01-05",
+      "slug": "v20-01-05-ancient-village-ruins",
+      "parentPack": "VL-V20-01",
+      "parentPackSlug": "vl-v20-01-ancient-ruins",
+      "domainId": "V20",
+      "subfamilyId": "V20-01",
+      "titleZh": "古村落遗址",
+      "titleEn": "Ancient village ruins",
+      "altZh": "古村落遗址：古遗址与遗迹主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+      "altEn": "Ancient village ruins: AI-generated stock visual for the Ancient ruins theme, usable as B-roll, background or mood plate; no people, text or brands.",
+      "tags": {
+        "moods": [
+          "MO10",
+          "MO11"
+        ],
+        "palettes": [
+          "PA08",
+          "PA05",
+          "PA12"
+        ],
+        "time": [
+          "T07",
+          "T03"
+        ],
+        "weather": [
+          "W05"
+        ],
+        "season": [
+          "SE05"
+        ],
+        "light": [
+          "L02"
+        ],
+        "regionStyle": [
+          "RS11"
+        ],
+        "shotScales": [
+          "SH02",
+          "SH04"
+        ],
+        "cameraMoves": [
+          "CM02",
+          "CM04"
+        ],
+        "functions": [
+          "UF01",
+          "UF02",
+          "UF06"
+        ],
+        "useCases": [
+          "M01",
+          "M05",
+          "M09",
+          "M10",
+          "M11"
+        ]
+      },
+      "production": {
+        "route": "A",
+        "model": "Qwen-Image 2512",
+        "tools": [
+          "FFmpeg"
+        ],
+        "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+        "promptVersion": "vl-prompt-v1",
+        "prompt": "High-end editorial stock photograph of ancient village ruins, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+        "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+        "seed": 280107,
+        "generatedAt": "2026-12-29",
+        "motion": "push"
+      },
+      "media": {
+        "durationSec": 6,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "aspect": "16:9",
+        "hasAudio": false,
+        "loop": "noLoop",
+        "loopVerified": false,
+        "safeAspects": [
+          "16:9"
+        ],
+        "paletteHex": [
+          "#63523A",
+          "#19160C",
+          "#312D1E",
+          "#473A27",
+          "#A99880"
+        ],
+        "files": [
+          {
+            "role": "video",
+            "name": "videos/V20-01-05-master-1080p.mp4",
+            "sha256": "0c494b46bde8a3645d720f3f5a8234b6aa91d3fc0d89942f7df878ca46d79ec2",
+            "bytes": 2991242
+          },
+          {
+            "role": "poster",
+            "name": "posters/V20-01-05-poster-1280.jpg",
+            "sha256": "ebdaa31b5a72d581ab3647fb429ee90fb782048a5d8db85f226e523429dce070",
+            "bytes": 282958
+          }
+        ]
+      },
+      "qc": {
+        "verdict": "pass",
+        "tier": "standard",
+        "scores": {
+          "subject": 4,
+          "motion": 4,
+          "clean": 5,
+          "composition": 5,
+          "utility": 4
+        },
+        "rubricVersion": "vl-qc-v1",
+        "rejectCodes": [],
+        "reviewedAt": "2026-12-29",
+        "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+      },
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "creditLineZh": "“古村落遗址” by TVCN（https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-05），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+      "creditLineEn": "\"Ancient village ruins\" by TVCN (https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-05), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+      "urls": {
+        "pageZh": "https://res.tvcn.org/ai-assets/clip/V20-01-05/",
+        "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V20-01-05/",
+        "packZh": "https://res.tvcn.org/ai-assets/vl-v20-01-ancient-ruins/#V20-01-05",
+        "packEn": "https://res.tvcn.org/en/ai-assets/vl-v20-01-ancient-ruins/#V20-01-05"
+      }
+    }
+  ]
+}

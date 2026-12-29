@@ -1,0 +1,142 @@
+{
+  "id": "V04-03-03",
+  "slug": "v04-03-03-lotus-pond",
+  "parentPack": "VL-V04-03",
+  "parentPackSlug": "vl-v04-03-flowers-blooms",
+  "domainId": "V04",
+  "subfamilyId": "V04-03",
+  "titleZh": "荷花池",
+  "titleEn": "Lotus pond",
+  "altZh": "荷花池：花卉与花境主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。",
+  "altEn": "Lotus pond: AI-generated stock visual for the Flowers & blooms theme, usable as B-roll, background or mood plate; no people, text or brands.",
+  "tags": {
+    "moods": [
+      "MO02",
+      "MO05",
+      "MO04"
+    ],
+    "palettes": [
+      "PA04",
+      "PA05",
+      "PA02",
+      "PA09",
+      "PA12"
+    ],
+    "time": [
+      "T03",
+      "T06"
+    ],
+    "weather": [
+      "W01"
+    ],
+    "season": [
+      "SE01"
+    ],
+    "light": [
+      "L02"
+    ],
+    "regionStyle": [
+      "RS11"
+    ],
+    "shotScales": [
+      "SH03",
+      "SH05"
+    ],
+    "cameraMoves": [
+      "CM02",
+      "CM03"
+    ],
+    "functions": [
+      "UF02",
+      "UF06"
+    ],
+    "useCases": [
+      "M01",
+      "M02",
+      "M05",
+      "M06",
+      "M09",
+      "M10"
+    ]
+  },
+  "production": {
+    "route": "A",
+    "model": "Qwen-Image 2512",
+    "tools": [
+      "FFmpeg"
+    ],
+    "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+    "promptVersion": "vl-prompt-v1",
+    "prompt": "High-end editorial stock photograph of lotus pond, lush natural flowers, crisp petals, soft natural light, shallow depth of field, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+    "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+    "seed": 265079,
+    "generatedAt": "2026-12-29",
+    "motion": "push"
+  },
+  "media": {
+    "durationSec": 6,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "hasAudio": false,
+    "loop": "noLoop",
+    "loopVerified": false,
+    "safeAspects": [
+      "16:9",
+      "9:16"
+    ],
+    "paletteHex": [
+      "#4A563F",
+      "#1B3725",
+      "#65734A",
+      "#D2B2A2",
+      "#908C65"
+    ],
+    "files": [
+      {
+        "role": "video",
+        "name": "videos/V04-03-03-master-1080p.mp4",
+        "sha256": "d48f41a5394303650d21ce9bf9b19d24d67f7a1c2d1119d2cd80d45d9a4b18f5",
+        "bytes": 1779631
+      },
+      {
+        "role": "poster",
+        "name": "posters/V04-03-03-poster-1280.jpg",
+        "sha256": "a1e520989c84240ef2723bbd0cb827a2fbb0b486b6245b2c1f193298e2dc9458",
+        "bytes": 149521
+      },
+      {
+        "role": "vertical",
+        "name": "videos/V04-03-03-vertical-1080x1920.mp4",
+        "sha256": "303db090d4ecc6cdfa6019e4660cd607075efbbd048d95d80ab0417251fdf7bb",
+        "bytes": 1732804
+      }
+    ]
+  },
+  "qc": {
+    "verdict": "pass",
+    "tier": "standard",
+    "scores": {
+      "subject": 4,
+      "motion": 4,
+      "clean": 5,
+      "composition": 5,
+      "utility": 4
+    },
+    "rubricVersion": "vl-qc-v1",
+    "rejectCodes": [],
+    "reviewedAt": "2026-12-29",
+    "method": "rule-tech + AI visual checklist + independent recheck (unverified dimensions recorded)"
+  },
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "creditLineZh": "“荷花池” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-03），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。",
+  "creditLineEn": "\"Lotus pond\" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-03), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).",
+  "urls": {
+    "pageZh": "https://res.tvcn.org/ai-assets/clip/V04-03-03/",
+    "pageEn": "https://res.tvcn.org/en/ai-assets/clip/V04-03-03/",
+    "packZh": "https://res.tvcn.org/ai-assets/vl-v04-03-flowers-blooms/#V04-03-03",
+    "packEn": "https://res.tvcn.org/en/ai-assets/vl-v04-03-flowers-blooms/#V04-03-03"
+  }
+}
