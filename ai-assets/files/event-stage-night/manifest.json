@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "FA04",
+  "slug": "event-stage-night",
+  "version": "1.0",
+  "createdAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+  "licenseNameEn": "CC BY 4.0",
+  "titleZh": "活动与空间 · 舞台灯光与城市夜景 bokeh",
+  "titleEn": "Event & space: stage lights and city night bokeh",
+  "summaryZh": "2 条 6 秒 720p 现场氛围：空场舞台光束、雨夜城市光斑（无可读招牌/品牌/人物）。适合活动开场、婚礼与文旅片头。",
+  "summaryEn": "Two 6s 720p event atmosphere plates: empty-hall stage beams and rainy-night city bokeh with no readable signs, brands or people — for event openers, weddings and travel intros.",
+  "creditLineZh": "“活动与空间 · 舞台灯光与城市夜景 bokeh” by TVCN（https://res.tvcn.org/ai-assets/event-stage-night/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+  "creditLineEn": "“Event & space: stage lights and city night bokeh” by TVCN (https://res.tvcn.org/ai-assets/event-stage-night/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "files": [
+    {
+      "name": "videos/fa04-stage-lights.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "舞台灯光 bokeh",
+      "titleEn": "Stage lights bokeh",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 781447,
+      "sha256": "67738a4f197cccc645a1945052e900ccef0291cdadee30a94c2042a3b90d8fc4",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Concert stage lighting seen from back of empty hall, warm gold and violet beams cutting through haze, large soft bokeh, silhouetted truss without readable text, cinematic, no people, no text, no logo, 16:9",
+      "seed": 290107,
+      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/videos/fa04-stage-lights.mp4",
+      "releaseKey": "free-assets--event-stage-night--videos--fa04-stage-lights.mp4"
+    },
+    {
+      "name": "previews/fa04-stage-lights.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "舞台灯光 bokeh 海报",
+      "titleEn": "Stage lights bokeh poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 84198,
+      "sha256": "179d0fcae985a6b70aa98413e48f1afbf769f10ede8def7e907da6aca5d52cbe",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-stage-lights.jpg",
+      "releaseKey": "free-assets--event-stage-night--previews--fa04-stage-lights.jpg"
+    },
+    {
+      "name": "videos/fa04-city-night.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "城市夜景光斑",
+      "titleEn": "City night lights bokeh",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 707722,
+      "sha256": "606c2f97dc457cc771e2975a816853ddd11dccf6c6d81bd0c1cab05e9404a291",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Rainy city skyline at night completely out of focus into luxurious warm and cool bokeh, cinematic anamorphic look, no readable signs, no brand, no people, no text, no logo, 16:9",
+      "seed": 290108,
+      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/videos/fa04-city-night.mp4",
+      "releaseKey": "free-assets--event-stage-night--videos--fa04-city-night.mp4"
+    },
+    {
+      "name": "previews/fa04-city-night.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "城市夜景光斑 海报",
+      "titleEn": "City night lights bokeh poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 99225,
+      "sha256": "fa926ba82110212dcf52df6b778aee88c71d6b0850d9024c34c212361d20045d",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-city-night.jpg",
+      "releaseKey": "free-assets--event-stage-night--previews--fa04-city-night.jpg"
+    }
+  ],
+  "checksums": {
+    "videos/fa04-stage-lights.mp4": "67738a4f197cccc645a1945052e900ccef0291cdadee30a94c2042a3b90d8fc4",
+    "previews/fa04-stage-lights.jpg": "179d0fcae985a6b70aa98413e48f1afbf769f10ede8def7e907da6aca5d52cbe",
+    "videos/fa04-city-night.mp4": "606c2f97dc457cc771e2975a816853ddd11dccf6c6d81bd0c1cab05e9404a291",
+    "previews/fa04-city-night.jpg": "fa926ba82110212dcf52df6b778aee88c71d6b0850d9024c34c212361d20045d"
+  }
+}

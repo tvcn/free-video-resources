@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29",
+  "policy": {
+    "license": "CC-BY-4.0",
+    "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+    "licenseNameEn": "CC BY 4.0",
+    "attributionRequired": true,
+    "commercialUse": true,
+    "derivatives": true,
+    "sourceModels": "仅收零条件宽松许可（Apache-2.0 / MIT / CC0 等）本地模型生成的干净通用素材；附条件模型（含 LTX-2.5、MiniMax H3、HunyuanVideo 1.5 等）的裸输出一律不入库。",
+    "humanSubjects": "不含可识别真人、客户素材、品牌商标、受版权保护角色或来源不明素材。",
+    "compiledContentLicense": "素材站原有的编译、分类与编辑说明仍为 CC BY-SA 4.0；本页新增的 TVCN AI 原创素材文件单独按 CC BY 4.0 提供，形成双许可。"
+  },
+  "packs": [
+    {
+      "schemaVersion": 1,
+      "id": "FA01",
+      "slug": "podcast-abstract-light",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "播客与访谈 · 金蓝光斑与演播室虚化",
+      "titleEn": "Podcast & interview: golden-blue bokeh and defocused studio",
+      "summaryZh": "2 条 6 秒 720p 静帧 2.5D 缓慢推拉背景：金蓝光斑波动、深色演播室虚化。Qwen-Image 2512 零条件生成 + FFmpeg 动效，无人物/文字/品牌/音轨。",
+      "summaryEn": "Two 6s 720p 2.5D slow push plates: golden-blue bokeh waves and a dark defocused studio. Generated with zero-condition Qwen-Image 2512 plus FFmpeg motion; no people, text, brands or audio.",
+      "creditLineZh": "“播客与访谈 · 金蓝光斑与演播室虚化” by TVCN（https://res.tvcn.org/ai-assets/podcast-abstract-light/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Podcast & interview: golden-blue bokeh and defocused studio” by TVCN (https://res.tvcn.org/ai-assets/podcast-abstract-light/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa01-light-waves.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "金蓝光斑波动",
+          "titleEn": "Golden-blue light bokeh waves",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 464182,
+          "sha256": "0fd6446b7042cf8463b7c2a14b19b17682e79e2db861a0ab406c42d31b325fdc",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Abstract cinematic background of soft golden and deep blue light bokeh slowly drifting across dark velvet, subtle lens flares, no people, no text, no logo, ultra clean premium studio backdrop, 16:9",
+          "seed": 290101,
+          "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/videos/fa01-light-waves.mp4",
+          "releaseKey": "free-assets--podcast-abstract-light--videos--fa01-light-waves.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light--videos--fa01-light-waves.mp4"
+        },
+        {
+          "name": "previews/fa01-light-waves.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "金蓝光斑波动 海报",
+          "titleEn": "Golden-blue light bokeh waves poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 45168,
+          "sha256": "dd38f98a9edd0b925d434136a0c2be5d25f16972b8596193bca81ead605c05aa",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-light-waves.jpg",
+          "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-light-waves.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light--previews--fa01-light-waves.jpg"
+        },
+        {
+          "name": "videos/fa01-studio-blur.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "深色演播室虚化背景",
+          "titleEn": "Dark studio defocused background",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 378014,
+          "sha256": "6bc29065aa0b75449ac3359f1fcbbcc8c36a95838a5945e9a681ac6645d458e7",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Cinematic dark podcast studio background, warm amber rim lights and cool teal shadows heavily defocused, gentle volumetric haze, empty room, no people, no microphone, no text, no logo, premium editorial still, 16:9",
+          "seed": 290102,
+          "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/videos/fa01-studio-blur.mp4",
+          "releaseKey": "free-assets--podcast-abstract-light--videos--fa01-studio-blur.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light--videos--fa01-studio-blur.mp4"
+        },
+        {
+          "name": "previews/fa01-studio-blur.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "深色演播室虚化背景 海报",
+          "titleEn": "Dark studio defocused background poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 43101,
+          "sha256": "e458a78e755e4c876e59be3dcefa189a0b22530ab16aa1db49f5ced4b47e1664",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-studio-blur.jpg",
+          "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-studio-blur.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light--previews--fa01-studio-blur.jpg"
+        }
+      ],
+      "theme": "podcast-abstract-light",
+      "useCases": [
+        "M03",
+        "M07"
+      ],
+      "pipelineIds": [
+        "P15"
+      ],
+      "sceneIds": [
+        "S09",
+        "S10"
+      ],
+      "zip": {
+        "name": "podcast-abstract-light.zip",
+        "bytes": 940223,
+        "sha256": "4ce646af091cb8e2df656218501de57c5bb3d5ddcb1ed47d176b6a9f08a4b914",
+        "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light.zip",
+        "releaseKey": "free-assets--podcast-abstract-light.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "金蓝光斑波动 海报",
+          "titleEn": "Golden-blue light bokeh waves poster",
+          "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-light-waves.jpg",
+          "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-light-waves.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light--previews--fa01-light-waves.jpg"
+        },
+        {
+          "titleZh": "深色演播室虚化背景 海报",
+          "titleEn": "Dark studio defocused background poster",
+          "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-studio-blur.jpg",
+          "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-studio-blur.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--podcast-abstract-light--previews--fa01-studio-blur.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA02",
+      "slug": "repurpose-transitions",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "存量重剪 · 墨色与漏光转场底",
+      "titleEn": "Repurposing: ink bloom and light leak transition plates",
+      "summaryZh": "2 条 6 秒 720p 转场底：靛蓝墨晕、暖橙漏光，适合叠加标题/剪映转场底。零条件模型生成，无文字/品牌/音轨。",
+      "summaryEn": "Two 6s 720p transition plates: indigo ink bloom and warm orange light leak for title overlays and edit transitions. Zero-condition models; no text, brands or audio.",
+      "creditLineZh": "“存量重剪 · 墨色与漏光转场底” by TVCN（https://res.tvcn.org/ai-assets/repurpose-transitions/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Repurposing: ink bloom and light leak transition plates” by TVCN (https://res.tvcn.org/ai-assets/repurpose-transitions/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa02-ink-transition.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "墨色晕染转场底",
+          "titleEn": "Ink bloom transition plate",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 811845,
+          "sha256": "3f0e674aa860383259821d99eb31f334682a91bdf479429998f01a98f9faea14",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Elegant abstract ink blooming in clear water, deep indigo and warm cream swirls, cinematic studio lighting, organic fluid motion feel, empty center, no text, no logo, high detail, 16:9",
+          "seed": 290103,
+          "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/videos/fa02-ink-transition.mp4",
+          "releaseKey": "free-assets--repurpose-transitions--videos--fa02-ink-transition.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions--videos--fa02-ink-transition.mp4"
+        },
+        {
+          "name": "previews/fa02-ink-transition.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "墨色晕染转场底 海报",
+          "titleEn": "Ink bloom transition plate poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 97083,
+          "sha256": "cf3b98313153660be677bb463066de948b69875f0c0d210c46bd3352bdd70502",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-ink-transition.jpg",
+          "releaseKey": "free-assets--repurpose-transitions--previews--fa02-ink-transition.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions--previews--fa02-ink-transition.jpg"
+        },
+        {
+          "name": "videos/fa02-light-leak.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "暖橙漏光转场底",
+          "titleEn": "Warm orange light leak plate",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 355858,
+          "sha256": "5a8de2d75d3866126aa6f75ff86f80ef5fd4e4d52b8f1a7ecb50c2f5fb11ab02",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Cinematic anamorphic light leak on black, warm orange and soft magenta gradient streaks, subtle film grain, premium transition plate, no objects, no people, no text, no logo, 16:9",
+          "seed": 290104,
+          "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/videos/fa02-light-leak.mp4",
+          "releaseKey": "free-assets--repurpose-transitions--videos--fa02-light-leak.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions--videos--fa02-light-leak.mp4"
+        },
+        {
+          "name": "previews/fa02-light-leak.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "暖橙漏光转场底 海报",
+          "titleEn": "Warm orange light leak plate poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 29988,
+          "sha256": "4d0713fc3becde7e50471f13ea72526a084980ddb9fb12e989eb699f95d2cf4b",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-light-leak.jpg",
+          "releaseKey": "free-assets--repurpose-transitions--previews--fa02-light-leak.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions--previews--fa02-light-leak.jpg"
+        }
+      ],
+      "theme": "repurpose-transitions",
+      "useCases": [
+        "M07",
+        "M04"
+      ],
+      "pipelineIds": [
+        "P16"
+      ],
+      "sceneIds": [
+        "S28",
+        "S29"
+      ],
+      "zip": {
+        "name": "repurpose-transitions.zip",
+        "bytes": 1304256,
+        "sha256": "44b5fc1c3de50e7753e395056206d0347ecb4400f5a285e022929922e511f6bc",
+        "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions.zip",
+        "releaseKey": "free-assets--repurpose-transitions.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "墨色晕染转场底 海报",
+          "titleEn": "Ink bloom transition plate poster",
+          "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-ink-transition.jpg",
+          "releaseKey": "free-assets--repurpose-transitions--previews--fa02-ink-transition.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions--previews--fa02-ink-transition.jpg"
+        },
+        {
+          "titleZh": "暖橙漏光转场底 海报",
+          "titleEn": "Warm orange light leak plate poster",
+          "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-light-leak.jpg",
+          "releaseKey": "free-assets--repurpose-transitions--previews--fa02-light-leak.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--repurpose-transitions--previews--fa02-light-leak.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA03",
+      "slug": "localization-world-atmosphere",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "本地化与旅拍 · 云海日出与经纬光线",
+      "titleEn": "Localization & travel: cloud sea sunrise and abstract latitude light",
+      "summaryZh": "2 条 6 秒 720p 通用氛围：云海日出、抽象经纬光线（无地图文字）。适合多语言片头、旅拍与全球化叙事空镜。",
+      "summaryEn": "Two 6s 720p generic atmosphere plates: sea-of-clouds sunrise and abstract glowing latitude arcs with no map text — for multilingual intros, travel and global storytelling.",
+      "creditLineZh": "“本地化与旅拍 · 云海日出与经纬光线” by TVCN（https://res.tvcn.org/ai-assets/localization-world-atmosphere/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Localization & travel: cloud sea sunrise and abstract latitude light” by TVCN (https://res.tvcn.org/ai-assets/localization-world-atmosphere/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa03-cloud-sea.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "云海日出",
+          "titleEn": "Sea of clouds at sunrise",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 506498,
+          "sha256": "55eabf4aa782116ae47d0bab6f3ba7453ac663d80ff9ae9885e8b5f16cf152e6",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Breathtaking sea of clouds at dawn, soft peach sunlight rimming layered white mist, distant dark mountain silhouettes, cinematic wide landscape, natural color grade, no people, no buildings, no text, no logo, 16:9",
+          "seed": 290105,
+          "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/videos/fa03-cloud-sea.mp4",
+          "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-cloud-sea.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere--videos--fa03-cloud-sea.mp4"
+        },
+        {
+          "name": "previews/fa03-cloud-sea.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "云海日出 海报",
+          "titleEn": "Sea of clouds at sunrise poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 53710,
+          "sha256": "a2d5fa03a740cabbeae6b82c51ef86c61d5f2a93da8c18100c24db5d42f6f8e0",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-cloud-sea.jpg",
+          "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-cloud-sea.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere--previews--fa03-cloud-sea.jpg"
+        },
+        {
+          "name": "videos/fa03-abstract-globe.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "抽象经纬光线",
+          "titleEn": "Abstract latitude lines glow",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 1609833,
+          "sha256": "83ccc1b5d602b8f166957092f5ac48152d4bbdfbca1663dac66f7f7fe98aa3a2",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Abstract dark navy background with delicate glowing latitude and longitude arcs of pale gold light forming an elegant globe impression, no continents text, no map labels, no logo, minimalist premium motion background plate, 16:9",
+          "seed": 290106,
+          "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/videos/fa03-abstract-globe.mp4",
+          "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-abstract-globe.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere--videos--fa03-abstract-globe.mp4"
+        },
+        {
+          "name": "previews/fa03-abstract-globe.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "抽象经纬光线 海报",
+          "titleEn": "Abstract latitude lines glow poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 189965,
+          "sha256": "2ecc63202151e8c03e171148fcfeb352673a142ff23122e7acca95c2a43e5665",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-abstract-globe.jpg",
+          "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-abstract-globe.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere--previews--fa03-abstract-globe.jpg"
+        }
+      ],
+      "theme": "localization-world-atmosphere",
+      "useCases": [
+        "M01",
+        "M07"
+      ],
+      "pipelineIds": [
+        "P17"
+      ],
+      "sceneIds": [
+        "S01",
+        "S02"
+      ],
+      "zip": {
+        "name": "localization-world-atmosphere.zip",
+        "bytes": 2369904,
+        "sha256": "aeaf4f3c2f772ce9e291d6ec6c9791f7c0742e0c11cc723ca63e1af2e18b9a9b",
+        "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere.zip",
+        "releaseKey": "free-assets--localization-world-atmosphere.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "云海日出 海报",
+          "titleEn": "Sea of clouds at sunrise poster",
+          "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-cloud-sea.jpg",
+          "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-cloud-sea.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere--previews--fa03-cloud-sea.jpg"
+        },
+        {
+          "titleZh": "抽象经纬光线 海报",
+          "titleEn": "Abstract latitude lines glow poster",
+          "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-abstract-globe.jpg",
+          "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-abstract-globe.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--localization-world-atmosphere--previews--fa03-abstract-globe.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA04",
+      "slug": "event-stage-night",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "活动与空间 · 舞台灯光与城市夜景 bokeh",
+      "titleEn": "Event & space: stage lights and city night bokeh",
+      "summaryZh": "2 条 6 秒 720p 现场氛围：空场舞台光束、雨夜城市光斑（无可读招牌/品牌/人物）。适合活动开场、婚礼与文旅片头。",
+      "summaryEn": "Two 6s 720p event atmosphere plates: empty-hall stage beams and rainy-night city bokeh with no readable signs, brands or people — for event openers, weddings and travel intros.",
+      "creditLineZh": "“活动与空间 · 舞台灯光与城市夜景 bokeh” by TVCN（https://res.tvcn.org/ai-assets/event-stage-night/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Event & space: stage lights and city night bokeh” by TVCN (https://res.tvcn.org/ai-assets/event-stage-night/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa04-stage-lights.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "舞台灯光 bokeh",
+          "titleEn": "Stage lights bokeh",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 781447,
+          "sha256": "67738a4f197cccc645a1945052e900ccef0291cdadee30a94c2042a3b90d8fc4",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Concert stage lighting seen from back of empty hall, warm gold and violet beams cutting through haze, large soft bokeh, silhouetted truss without readable text, cinematic, no people, no text, no logo, 16:9",
+          "seed": 290107,
+          "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/videos/fa04-stage-lights.mp4",
+          "releaseKey": "free-assets--event-stage-night--videos--fa04-stage-lights.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night--videos--fa04-stage-lights.mp4"
+        },
+        {
+          "name": "previews/fa04-stage-lights.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "舞台灯光 bokeh 海报",
+          "titleEn": "Stage lights bokeh poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 84198,
+          "sha256": "179d0fcae985a6b70aa98413e48f1afbf769f10ede8def7e907da6aca5d52cbe",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-stage-lights.jpg",
+          "releaseKey": "free-assets--event-stage-night--previews--fa04-stage-lights.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night--previews--fa04-stage-lights.jpg"
+        },
+        {
+          "name": "videos/fa04-city-night.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "城市夜景光斑",
+          "titleEn": "City night lights bokeh",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 707722,
+          "sha256": "606c2f97dc457cc771e2975a816853ddd11dccf6c6d81bd0c1cab05e9404a291",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Rainy city skyline at night completely out of focus into luxurious warm and cool bokeh, cinematic anamorphic look, no readable signs, no brand, no people, no text, no logo, 16:9",
+          "seed": 290108,
+          "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/videos/fa04-city-night.mp4",
+          "releaseKey": "free-assets--event-stage-night--videos--fa04-city-night.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night--videos--fa04-city-night.mp4"
+        },
+        {
+          "name": "previews/fa04-city-night.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "城市夜景光斑 海报",
+          "titleEn": "City night lights bokeh poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 99225,
+          "sha256": "fa926ba82110212dcf52df6b778aee88c71d6b0850d9024c34c212361d20045d",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-city-night.jpg",
+          "releaseKey": "free-assets--event-stage-night--previews--fa04-city-night.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night--previews--fa04-city-night.jpg"
+        }
+      ],
+      "theme": "event-stage-night",
+      "useCases": [
+        "M06"
+      ],
+      "pipelineIds": [
+        "P18"
+      ],
+      "sceneIds": [
+        "S24",
+        "S25"
+      ],
+      "zip": {
+        "name": "event-stage-night.zip",
+        "bytes": 1681931,
+        "sha256": "b0ac23cd5c1168c2859f7ee89f7f785fb28cdab7d57655591b4566bf00b2fe4f",
+        "url": "https://res.tvcn.org/ai-assets/files/event-stage-night.zip",
+        "releaseKey": "free-assets--event-stage-night.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "舞台灯光 bokeh 海报",
+          "titleEn": "Stage lights bokeh poster",
+          "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-stage-lights.jpg",
+          "releaseKey": "free-assets--event-stage-night--previews--fa04-stage-lights.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night--previews--fa04-stage-lights.jpg"
+        },
+        {
+          "titleZh": "城市夜景光斑 海报",
+          "titleEn": "City night lights bokeh poster",
+          "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-city-night.jpg",
+          "releaseKey": "free-assets--event-stage-night--previews--fa04-city-night.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--event-stage-night--previews--fa04-city-night.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA05",
+      "slug": "local-food-atmosphere",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "本地生活 · 清茶蒸汽与柑橘气泡水",
+      "titleEn": "Local life: tea steam and citrus sparkling water",
+      "summaryZh": "2 条 6 秒 720p 无品牌美食氛围：白瓷杯清茶蒸汽、柑橘气泡水微距。不含门店/菜单/价格/品牌/手部；AI 生成示意，不冒充实拍。",
+      "summaryEn": "Two 6s 720p brand-free food atmosphere plates: tea steam in a plain white cup and citrus sparkling water macro. No storefront, menu, price, brand or hands; AI-generated illustration, not real footage.",
+      "creditLineZh": "“本地生活 · 清茶蒸汽与柑橘气泡水” by TVCN（https://res.tvcn.org/ai-assets/local-food-atmosphere/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Local life: tea steam and citrus sparkling water” by TVCN (https://res.tvcn.org/ai-assets/local-food-atmosphere/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa05-tea-steam.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "清茶蒸汽",
+          "titleEn": "Tea steam in morning light",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 535794,
+          "sha256": "19fecbc3b6e8d10966534d47239b79d914f967fae2b0af806ff6b86d9e6f7779",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Close-up of plain white ceramic cup with hot tea, delicate steam curling in soft morning window light, warm wooden table, shallow depth of field, no brand, no label, no text, no people, editorial food photography, 16:9",
+          "seed": 290109,
+          "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere/videos/fa05-tea-steam.mp4",
+          "releaseKey": "free-assets--local-food-atmosphere--videos--fa05-tea-steam.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere--videos--fa05-tea-steam.mp4"
+        },
+        {
+          "name": "previews/fa05-tea-steam.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "清茶蒸汽 海报",
+          "titleEn": "Tea steam in morning light poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 64216,
+          "sha256": "904b15cbbb2f760b673d16490c496f14a45cd889f059f7c1c31e244eb1657b45",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere/previews/fa05-tea-steam.jpg",
+          "releaseKey": "free-assets--local-food-atmosphere--previews--fa05-tea-steam.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere--previews--fa05-tea-steam.jpg"
+        },
+        {
+          "name": "videos/fa05-citrus-water.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "柑橘气泡水微距",
+          "titleEn": "Citrus sparkling water macro",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 1050567,
+          "sha256": "2c778c2a3c395b975ed67cb79204de840d76d228d9607a4d786410914530f087",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Macro shot of fresh orange slices and clear sparkling water bubbles in a glass, sunlit kitchen backdrop, vibrant natural colors, no brand, no text, no logo, no hands, editorial food photography, 16:9",
+          "seed": 290110,
+          "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere/videos/fa05-citrus-water.mp4",
+          "releaseKey": "free-assets--local-food-atmosphere--videos--fa05-citrus-water.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere--videos--fa05-citrus-water.mp4"
+        },
+        {
+          "name": "previews/fa05-citrus-water.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "柑橘气泡水微距 海报",
+          "titleEn": "Citrus sparkling water macro poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 128538,
+          "sha256": "e4122306837c5951ea047589dc749b69aca73ef2afbf5b55339275153ae937b7",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere/previews/fa05-citrus-water.jpg",
+          "releaseKey": "free-assets--local-food-atmosphere--previews--fa05-citrus-water.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere--previews--fa05-citrus-water.jpg"
+        }
+      ],
+      "theme": "local-food-atmosphere",
+      "useCases": [
+        "M04",
+        "M06"
+      ],
+      "pipelineIds": [
+        "P19"
+      ],
+      "sceneIds": [
+        "S13",
+        "S14"
+      ],
+      "zip": {
+        "name": "local-food-atmosphere.zip",
+        "bytes": 1788681,
+        "sha256": "e46363b0f73f5b10c3eb30249d0c0989423fe7bf4828b729fa38b9897274bfe7",
+        "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere.zip",
+        "releaseKey": "free-assets--local-food-atmosphere.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "清茶蒸汽 海报",
+          "titleEn": "Tea steam in morning light poster",
+          "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere/previews/fa05-tea-steam.jpg",
+          "releaseKey": "free-assets--local-food-atmosphere--previews--fa05-tea-steam.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere--previews--fa05-tea-steam.jpg"
+        },
+        {
+          "titleZh": "柑橘气泡水微距 海报",
+          "titleEn": "Citrus sparkling water macro poster",
+          "url": "https://res.tvcn.org/ai-assets/files/local-food-atmosphere/previews/fa05-citrus-water.jpg",
+          "releaseKey": "free-assets--local-food-atmosphere--previews--fa05-citrus-water.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--local-food-atmosphere--previews--fa05-citrus-water.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA06",
+      "slug": "property-light-texture",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "家装空间 · 窗纱日光与木石材质",
+      "titleEn": "Interior space: sheer-curtain light and wood-stone texture",
+      "summaryZh": "2 条 6 秒 720p 通用空间光影：窗纱晨光、木纹与洞石斜阳。不含真实房源/户型/业主信息，仅作氛围背景，不冒充实拍房源。",
+      "summaryEn": "Two 6s 720p generic interior light plates: morning light through a sheer curtain, and oak with travertine in diagonal light. No real listing, floor plan or owner info; mood plates only, not real-estate footage.",
+      "creditLineZh": "“家装空间 · 窗纱日光与木石材质” by TVCN（https://res.tvcn.org/ai-assets/property-light-texture/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Interior space: sheer-curtain light and wood-stone texture” by TVCN (https://res.tvcn.org/ai-assets/property-light-texture/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa06-curtain-light.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "窗纱日光",
+          "titleEn": "Sunlight through sheer curtain",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 456595,
+          "sha256": "60f00399a5a3fb11d2f85af741021429acdde360a8174ffd536206a4afc7b8ae",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Soft morning sunlight filtering through sheer linen curtain in an empty minimalist room, warm shadows on pale plaster wall, quiet luxury interior atmosphere, no furniture brand, no people, no text, no logo, 16:9",
+          "seed": 290111,
+          "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/videos/fa06-curtain-light.mp4",
+          "releaseKey": "free-assets--property-light-texture--videos--fa06-curtain-light.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture--videos--fa06-curtain-light.mp4"
+        },
+        {
+          "name": "previews/fa06-curtain-light.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "窗纱日光 海报",
+          "titleEn": "Sunlight through sheer curtain poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 63068,
+          "sha256": "1368466940df147e3c0067fe422b45574131548941a24e6fb7698579fca6d735",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-curtain-light.jpg",
+          "releaseKey": "free-assets--property-light-texture--previews--fa06-curtain-light.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture--previews--fa06-curtain-light.jpg"
+        },
+        {
+          "name": "videos/fa06-wood-stone.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "木石材质光影",
+          "titleEn": "Wood and stone texture light",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 717197,
+          "sha256": "187e3ee720b9382f6846cd753b199fe9191be3a76c56b0f42b11ce4183947d29",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Abstract architectural texture of warm oak wood and pale travertine stone with diagonal afternoon light and soft shadow, minimalist luxury interior detail, no text, no logo, no people, 16:9",
+          "seed": 290112,
+          "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/videos/fa06-wood-stone.mp4",
+          "releaseKey": "free-assets--property-light-texture--videos--fa06-wood-stone.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture--videos--fa06-wood-stone.mp4"
+        },
+        {
+          "name": "previews/fa06-wood-stone.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "木石材质光影 海报",
+          "titleEn": "Wood and stone texture light poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 82060,
+          "sha256": "3528b386f42f1e8a3e68733e966fbc87d958dcc25174f98c97acf0df394ab9b1",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-wood-stone.jpg",
+          "releaseKey": "free-assets--property-light-texture--previews--fa06-wood-stone.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture--previews--fa06-wood-stone.jpg"
+        }
+      ],
+      "theme": "property-light-texture",
+      "useCases": [
+        "M06"
+      ],
+      "pipelineIds": [
+        "P20"
+      ],
+      "sceneIds": [
+        "S24",
+        "S25"
+      ],
+      "zip": {
+        "name": "property-light-texture.zip",
+        "bytes": 1328585,
+        "sha256": "f805a8f57c711c50cf262863dcfe999a520c16511696d189cf6c6ce1142b5a12",
+        "url": "https://res.tvcn.org/ai-assets/files/property-light-texture.zip",
+        "releaseKey": "free-assets--property-light-texture.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "窗纱日光 海报",
+          "titleEn": "Sunlight through sheer curtain poster",
+          "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-curtain-light.jpg",
+          "releaseKey": "free-assets--property-light-texture--previews--fa06-curtain-light.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture--previews--fa06-curtain-light.jpg"
+        },
+        {
+          "titleZh": "木石材质光影 海报",
+          "titleEn": "Wood and stone texture light poster",
+          "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-wood-stone.jpg",
+          "releaseKey": "free-assets--property-light-texture--previews--fa06-wood-stone.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--property-light-texture--previews--fa06-wood-stone.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA07",
+      "slug": "audiobook-ambience",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "有声书与绘本 · 雨叶与壁炉画面",
+      "titleEn": "Audiobook & storybook: rain on leaves and fireplace embers",
+      "summaryZh": "2 条 6 秒 720p 无声氛围画面：雨打绿叶、壁炉余烬，可作为有声书章节/睡前故事的循环视觉底（本包为纯画面，不含音轨）。",
+      "summaryEn": "Two 6s 720p silent ambience visuals: rain on green leaves and fireplace embers for audiobook chapters or bedtime stories (picture-only pack, no audio tracks).",
+      "creditLineZh": "“有声书与绘本 · 雨叶与壁炉画面” by TVCN（https://res.tvcn.org/ai-assets/audiobook-ambience/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Audiobook & storybook: rain on leaves and fireplace embers” by TVCN (https://res.tvcn.org/ai-assets/audiobook-ambience/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa07-rain-leaves.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "雨打绿叶",
+          "titleEn": "Rain on green leaves",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 748193,
+          "sha256": "0cdf8b9e122e08a2c835b4cd67de4077fec045514bf33a2fe0b2c5174269c43d",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Close-up of gentle rain drops on deep green leaves with moody soft bokeh background, cool cinematic tones, calm reading ambience, no people, no text, no logo, 16:9",
+          "seed": 290113,
+          "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/videos/fa07-rain-leaves.mp4",
+          "releaseKey": "free-assets--audiobook-ambience--videos--fa07-rain-leaves.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience--videos--fa07-rain-leaves.mp4"
+        },
+        {
+          "name": "previews/fa07-rain-leaves.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "雨打绿叶 海报",
+          "titleEn": "Rain on green leaves poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 88547,
+          "sha256": "6ab0f3767bd401e632b6f6e896e69ce12f25ba6cdb7e9e4505b0f529a57ea8ab",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-rain-leaves.jpg",
+          "releaseKey": "free-assets--audiobook-ambience--previews--fa07-rain-leaves.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience--previews--fa07-rain-leaves.jpg"
+        },
+        {
+          "name": "videos/fa07-fireplace.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "壁炉余烬",
+          "titleEn": "Fireplace embers",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 726986,
+          "sha256": "8bdc2a54be66918e07c24acb1e7d452d4a0aef947bfbb19c263a9a237a6068b1",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Close-up of glowing fireplace embers and soft warm flames in a quiet dark room, cozy cinematic mood, shallow depth of field, no text, no logo, no people, 16:9",
+          "seed": 290114,
+          "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/videos/fa07-fireplace.mp4",
+          "releaseKey": "free-assets--audiobook-ambience--videos--fa07-fireplace.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience--videos--fa07-fireplace.mp4"
+        },
+        {
+          "name": "previews/fa07-fireplace.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "壁炉余烬 海报",
+          "titleEn": "Fireplace embers poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 84177,
+          "sha256": "af5c966333e936330d208d90d5847436acbbd1b17c74e3db0793777c8530276a",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-fireplace.jpg",
+          "releaseKey": "free-assets--audiobook-ambience--previews--fa07-fireplace.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience--previews--fa07-fireplace.jpg"
+        }
+      ],
+      "theme": "audiobook-ambience",
+      "useCases": [
+        "M05",
+        "M02"
+      ],
+      "pipelineIds": [
+        "P21"
+      ],
+      "sceneIds": [
+        "S18",
+        "S19"
+      ],
+      "zip": {
+        "name": "audiobook-ambience.zip",
+        "bytes": 1657101,
+        "sha256": "012824a53fb7214111214571fc534c8bb347b7ec4712f8486133ca9413c76558",
+        "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience.zip",
+        "releaseKey": "free-assets--audiobook-ambience.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "雨打绿叶 海报",
+          "titleEn": "Rain on green leaves poster",
+          "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-rain-leaves.jpg",
+          "releaseKey": "free-assets--audiobook-ambience--previews--fa07-rain-leaves.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience--previews--fa07-rain-leaves.jpg"
+        },
+        {
+          "titleZh": "壁炉余烬 海报",
+          "titleEn": "Fireplace embers poster",
+          "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-fireplace.jpg",
+          "releaseKey": "free-assets--audiobook-ambience--previews--fa07-fireplace.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--audiobook-ambience--previews--fa07-fireplace.jpg"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "FA08",
+      "slug": "game-neon-loop",
+      "version": "1.0",
+      "createdAt": "2026-12-29",
+      "license": "CC-BY-4.0",
+      "aiGenerated": true,
+      "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+      "licenseNameEn": "CC BY 4.0",
+      "titleZh": "游戏与虚拟主播 · 霓虹网格与粒子光隧道",
+      "titleEn": "Game & VTuber: neon grid horizon and particle light tunnel",
+      "summaryZh": "2 条 6 秒 720p 霓虹抽象底：复古未来网格、青金光粒隧道。纯原创抽象，不含游戏画面/受保护角色/UI/文字，适合科技与虚拟主播包装。",
+      "summaryEn": "Two 6s 720p abstract neon plates: retrowave grid horizon and cyan-gold particle tunnel. Original abstract art with no game footage, protected characters, UI or text — for tech and VTuber packaging.",
+      "creditLineZh": "“游戏与虚拟主播 · 霓虹网格与粒子光隧道” by TVCN（https://res.tvcn.org/ai-assets/game-neon-loop/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+      "creditLineEn": "“Game & VTuber: neon grid horizon and particle light tunnel” by TVCN (https://res.tvcn.org/ai-assets/game-neon-loop/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+      "sourceModels": [
+        "Qwen-Image 2512"
+      ],
+      "tools": [
+        "FFmpeg"
+      ],
+      "files": [
+        {
+          "name": "videos/fa08-neon-grid.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "霓虹抽象网格",
+          "titleEn": "Abstract neon grid horizon",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 936748,
+          "sha256": "635f6101802d0817ec79a31ba62e13c1aaf1754b08c2248b33b575c9c0163433",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Abstract retrowave neon grid horizon, cyan and magenta glow over dark reflective surface, clean minimalist digital art, no text, no logo, no characters, no UI, cinematic depth, 16:9",
+          "seed": 290115,
+          "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/videos/fa08-neon-grid.mp4",
+          "releaseKey": "free-assets--game-neon-loop--videos--fa08-neon-grid.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--videos--fa08-neon-grid.mp4"
+        },
+        {
+          "name": "previews/fa08-neon-grid.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "霓虹抽象网格 海报",
+          "titleEn": "Abstract neon grid horizon poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 107526,
+          "sha256": "a127d99675453cc849617d621d2887f22eb22563b82d11409175810c14a22a0c",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-neon-grid.jpg",
+          "releaseKey": "free-assets--game-neon-loop--previews--fa08-neon-grid.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--previews--fa08-neon-grid.jpg"
+        },
+        {
+          "name": "videos/fa08-particle-tunnel.mp4",
+          "role": "video",
+          "type": "video/mp4",
+          "titleZh": "粒子光隧道",
+          "titleEn": "Particle light tunnel",
+          "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+          "width": 1280,
+          "height": 720,
+          "fps": 24,
+          "durationSec": 6,
+          "loop": false,
+          "bytes": 1502100,
+          "sha256": "2e2829b25d19393fa01767bdb4c25ec344695b7496bcacb1b5a83eda0d9cbc19",
+          "model": "Qwen-Image 2512",
+          "tool": "FFmpeg Ken Burns 2.5D",
+          "prompt": "Abstract tunnel of luminous cyan and warm gold particles on deep dark background, soft glow, premium motion background plate, no text, no logo, no characters, no UI, 16:9",
+          "seed": 290116,
+          "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/videos/fa08-particle-tunnel.mp4",
+          "releaseKey": "free-assets--game-neon-loop--videos--fa08-particle-tunnel.mp4",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--videos--fa08-particle-tunnel.mp4"
+        },
+        {
+          "name": "previews/fa08-particle-tunnel.jpg",
+          "role": "poster",
+          "type": "image/jpeg",
+          "titleZh": "粒子光隧道 海报",
+          "titleEn": "Particle light tunnel poster",
+          "spec": "1280×720 JPEG preview",
+          "bytes": 176035,
+          "sha256": "cec994e173e33970d66fd7aaeb649f24d20fa1a7823bb946810ef7b0b0234140",
+          "model": "Qwen-Image 2512",
+          "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-particle-tunnel.jpg",
+          "releaseKey": "free-assets--game-neon-loop--previews--fa08-particle-tunnel.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--previews--fa08-particle-tunnel.jpg"
+        }
+      ],
+      "theme": "game-neon-loop",
+      "useCases": [
+        "M08"
+      ],
+      "pipelineIds": [
+        "P22"
+      ],
+      "sceneIds": [
+        "S32",
+        "S33"
+      ],
+      "zip": {
+        "name": "game-neon-loop.zip",
+        "bytes": 2731839,
+        "sha256": "20e4a799a91367d9e9ff2e08a1602515d058c5ba8038fc84daf80c33603a7f24",
+        "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop.zip",
+        "releaseKey": "free-assets--game-neon-loop.zip",
+        "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop.zip"
+      },
+      "previews": [
+        {
+          "titleZh": "霓虹抽象网格 海报",
+          "titleEn": "Abstract neon grid horizon poster",
+          "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-neon-grid.jpg",
+          "releaseKey": "free-assets--game-neon-loop--previews--fa08-neon-grid.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--previews--fa08-neon-grid.jpg"
+        },
+        {
+          "titleZh": "粒子光隧道 海报",
+          "titleEn": "Particle light tunnel poster",
+          "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-particle-tunnel.jpg",
+          "releaseKey": "free-assets--game-neon-loop--previews--fa08-particle-tunnel.jpg",
+          "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets--game-neon-loop--previews--fa08-particle-tunnel.jpg"
+        }
+      ]
+    }
+  ],
+  "program": {
+    "nameZh": "TVCN AI 原创免费素材库",
+    "nameEn": "TVCN AI Original Free Assets",
+    "provenance": "Qwen-Image 2512 (Apache-2.0) + FFmpeg 2.5D; zero-condition models only",
+    "qc": "16 条 720p 静帧 2.5D 动效逐条检查：无人物/人脸/手/文字/品牌/Logo；分辨率 1280×720、24fps、6.0s、H.264、无音轨；SHA-256 写入 manifest 与 checksums。",
+    "releasePlan": "本地上架与验证阶段 URL 指向 res.tvcn.org 本地文件；用户确认上传后由 ai-release-assets.mjs --scope free-assets 上传 GitHub Release，并用 TVCN_AI_FREE_ASSETS_RELEASE_BASE 重建重写 URL 与裁剪本地文件。"
+  }
+}

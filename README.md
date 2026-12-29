@@ -5,14 +5,20 @@
 本仓是 [TVCN](https://tvcn.org/) 的开源内容/数据仓之一，只对应素材站：
 
 - 素材站：<https://res.tvcn.org/>（五步筛选向导 + 许可速览 + [成片素材包与许可指南](https://res.tvcn.org/guides/)）
+- AI 原创免费素材库（CC BY 4.0）：<https://res.tvcn.org/ai-assets/>（9 个素材使用场景 M01–M09、许可与署名格式；首批真实素材包生产完成后才在 `ai-assets.json` 的 `packs` 中上架）
 - 姊妹内容仓：
   - 学视频：[video-production-course](https://github.com/tvcn/video-production-course)
   - AI 做视频：[local-ai-video-production](https://github.com/tvcn/local-ai-video-production)
   - 影像史：[visual-media-history](https://github.com/tvcn/visual-media-history)
   - 看视频指南与直播/短剧数据：[video-watch-guide](https://github.com/tvcn/video-watch-guide)
 - 完整机读目录：[CATALOG.md](CATALOG.md)
-- 数据文件：`items.json`、`guides.json`
-- 更新日期：2026-12-27
+- 数据文件：`items.json`、`guides.json`、`ai-assets.json`（AI 原创素材包清单，当前 `packs: []`，只列用途与政策，没有虚构下载）
+- 更新日期：2026-12-29
+
+## 双许可（2026-12-29 起）
+
+- **外部来源索引、分类与编辑说明**：CC BY-SA 4.0（本仓 `items.json`、`guides.json`、CATALOG 与页面文字）。
+- **TVCN AI 原创素材文件**（`ai-assets.json` 中登记的素材包）：单独按 **CC BY 4.0** 提供——可免费商用、改编与再分发，但必须署名 TVCN、附来源与许可链接、注明是否修改。只收零条件宽松许可本地模型（Apache-2.0 / MIT / CC0 等）生成的干净通用素材；附条件模型（LTX-2.5、MiniMax H3、HunyuanVideo 1.5 等）的裸输出不入库。详见 `LICENSE` 与 <https://res.tvcn.org/ai-assets/license/>。
 
 ## 这里有什么
 

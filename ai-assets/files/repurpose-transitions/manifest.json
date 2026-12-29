@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "FA02",
+  "slug": "repurpose-transitions",
+  "version": "1.0",
+  "createdAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+  "licenseNameEn": "CC BY 4.0",
+  "titleZh": "存量重剪 · 墨色与漏光转场底",
+  "titleEn": "Repurposing: ink bloom and light leak transition plates",
+  "summaryZh": "2 条 6 秒 720p 转场底：靛蓝墨晕、暖橙漏光，适合叠加标题/剪映转场底。零条件模型生成，无文字/品牌/音轨。",
+  "summaryEn": "Two 6s 720p transition plates: indigo ink bloom and warm orange light leak for title overlays and edit transitions. Zero-condition models; no text, brands or audio.",
+  "creditLineZh": "“存量重剪 · 墨色与漏光转场底” by TVCN（https://res.tvcn.org/ai-assets/repurpose-transitions/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+  "creditLineEn": "“Repurposing: ink bloom and light leak transition plates” by TVCN (https://res.tvcn.org/ai-assets/repurpose-transitions/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "files": [
+    {
+      "name": "videos/fa02-ink-transition.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "墨色晕染转场底",
+      "titleEn": "Ink bloom transition plate",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 811845,
+      "sha256": "3f0e674aa860383259821d99eb31f334682a91bdf479429998f01a98f9faea14",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Elegant abstract ink blooming in clear water, deep indigo and warm cream swirls, cinematic studio lighting, organic fluid motion feel, empty center, no text, no logo, high detail, 16:9",
+      "seed": 290103,
+      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/videos/fa02-ink-transition.mp4",
+      "releaseKey": "free-assets--repurpose-transitions--videos--fa02-ink-transition.mp4"
+    },
+    {
+      "name": "previews/fa02-ink-transition.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "墨色晕染转场底 海报",
+      "titleEn": "Ink bloom transition plate poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 97083,
+      "sha256": "cf3b98313153660be677bb463066de948b69875f0c0d210c46bd3352bdd70502",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-ink-transition.jpg",
+      "releaseKey": "free-assets--repurpose-transitions--previews--fa02-ink-transition.jpg"
+    },
+    {
+      "name": "videos/fa02-light-leak.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "暖橙漏光转场底",
+      "titleEn": "Warm orange light leak plate",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 355858,
+      "sha256": "5a8de2d75d3866126aa6f75ff86f80ef5fd4e4d52b8f1a7ecb50c2f5fb11ab02",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Cinematic anamorphic light leak on black, warm orange and soft magenta gradient streaks, subtle film grain, premium transition plate, no objects, no people, no text, no logo, 16:9",
+      "seed": 290104,
+      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/videos/fa02-light-leak.mp4",
+      "releaseKey": "free-assets--repurpose-transitions--videos--fa02-light-leak.mp4"
+    },
+    {
+      "name": "previews/fa02-light-leak.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "暖橙漏光转场底 海报",
+      "titleEn": "Warm orange light leak plate poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 29988,
+      "sha256": "4d0713fc3becde7e50471f13ea72526a084980ddb9fb12e989eb699f95d2cf4b",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-light-leak.jpg",
+      "releaseKey": "free-assets--repurpose-transitions--previews--fa02-light-leak.jpg"
+    }
+  ],
+  "checksums": {
+    "videos/fa02-ink-transition.mp4": "3f0e674aa860383259821d99eb31f334682a91bdf479429998f01a98f9faea14",
+    "previews/fa02-ink-transition.jpg": "cf3b98313153660be677bb463066de948b69875f0c0d210c46bd3352bdd70502",
+    "videos/fa02-light-leak.mp4": "5a8de2d75d3866126aa6f75ff86f80ef5fd4e4d52b8f1a7ecb50c2f5fb11ab02",
+    "previews/fa02-light-leak.jpg": "4d0713fc3becde7e50471f13ea72526a084980ddb9fb12e989eb699f95d2cf4b"
+  }
+}

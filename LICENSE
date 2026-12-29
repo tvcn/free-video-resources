@@ -1,20 +1,44 @@
 TVCN free video resources data license
 ======================================
 
-The compilation, classification, structure and editorial notes in this
-repository are licensed under the Creative Commons Attribution-ShareAlike 4.0
-International License (CC BY-SA 4.0).
+This repository uses a dual-license split:
+
+A. Compilation, classification, structure and editorial notes
+   (items.json, guides.json, CATALOG.md, site pages, and other editorial data)
+   -> Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+B. TVCN AI original asset files and their per-pack manifests
+   (listed in ai-assets.json, e.g. original sunrise/sunset footage, abstract
+   loops, transitions, stills and ambience produced by TVCN)
+   -> Creative Commons Attribution 4.0 International (CC BY 4.0).
+   Commercial use, adaptation and redistribution are allowed, provided that
+   you give appropriate credit to TVCN, link to the source and to the CC BY
+   4.0 license, and indicate whether changes were made.
+
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+CC BY 4.0:    https://creativecommons.org/licenses/by/4.0/legalcode
 
 You may copy, redistribute, remix, transform, and build upon the material for
 any purpose, including commercial use, provided that you:
 
 1. give appropriate credit to TVCN and link to this repository and license;
 2. indicate whether changes were made;
-3. distribute your contributions under the same license.
+3. for part A only, distribute your contributions under the same license.
 
-Full license text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+The TVCN name and logo are not licensed under CC BY-SA 4.0 or CC BY 4.0.
 
-The TVCN name and logo are not licensed under CC BY-SA 4.0.
+AI original asset rules (part B)
+--------------------------------
+
+1. Only assets whose production models carry zero-condition permissive
+   licenses (e.g. Apache-2.0, MIT, CC0) may enter the library. Bare outputs of
+   conditional models (including but not limited to LTX-2.5, MiniMax H3,
+   HunyuanVideo 1.5) are excluded.
+2. Assets must not contain identifiable real people, client footage,
+   trademarks, protected characters or unverified third-party material.
+3. No asset pack is published under part B until it has a real pack manifest
+   with files, provenance and SHA-256 hashes. An empty pack list means nothing
+   has been released yet.
 
 Scope and disclaimers
 ---------------------

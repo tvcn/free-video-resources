@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "FA03",
+  "slug": "localization-world-atmosphere",
+  "version": "1.0",
+  "createdAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+  "licenseNameEn": "CC BY 4.0",
+  "titleZh": "本地化与旅拍 · 云海日出与经纬光线",
+  "titleEn": "Localization & travel: cloud sea sunrise and abstract latitude light",
+  "summaryZh": "2 条 6 秒 720p 通用氛围：云海日出、抽象经纬光线（无地图文字）。适合多语言片头、旅拍与全球化叙事空镜。",
+  "summaryEn": "Two 6s 720p generic atmosphere plates: sea-of-clouds sunrise and abstract glowing latitude arcs with no map text — for multilingual intros, travel and global storytelling.",
+  "creditLineZh": "“本地化与旅拍 · 云海日出与经纬光线” by TVCN（https://res.tvcn.org/ai-assets/localization-world-atmosphere/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+  "creditLineEn": "“Localization & travel: cloud sea sunrise and abstract latitude light” by TVCN (https://res.tvcn.org/ai-assets/localization-world-atmosphere/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "files": [
+    {
+      "name": "videos/fa03-cloud-sea.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "云海日出",
+      "titleEn": "Sea of clouds at sunrise",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 506498,
+      "sha256": "55eabf4aa782116ae47d0bab6f3ba7453ac663d80ff9ae9885e8b5f16cf152e6",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Breathtaking sea of clouds at dawn, soft peach sunlight rimming layered white mist, distant dark mountain silhouettes, cinematic wide landscape, natural color grade, no people, no buildings, no text, no logo, 16:9",
+      "seed": 290105,
+      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/videos/fa03-cloud-sea.mp4",
+      "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-cloud-sea.mp4"
+    },
+    {
+      "name": "previews/fa03-cloud-sea.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "云海日出 海报",
+      "titleEn": "Sea of clouds at sunrise poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 53710,
+      "sha256": "a2d5fa03a740cabbeae6b82c51ef86c61d5f2a93da8c18100c24db5d42f6f8e0",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-cloud-sea.jpg",
+      "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-cloud-sea.jpg"
+    },
+    {
+      "name": "videos/fa03-abstract-globe.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "抽象经纬光线",
+      "titleEn": "Abstract latitude lines glow",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 1609833,
+      "sha256": "83ccc1b5d602b8f166957092f5ac48152d4bbdfbca1663dac66f7f7fe98aa3a2",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Abstract dark navy background with delicate glowing latitude and longitude arcs of pale gold light forming an elegant globe impression, no continents text, no map labels, no logo, minimalist premium motion background plate, 16:9",
+      "seed": 290106,
+      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/videos/fa03-abstract-globe.mp4",
+      "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-abstract-globe.mp4"
+    },
+    {
+      "name": "previews/fa03-abstract-globe.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "抽象经纬光线 海报",
+      "titleEn": "Abstract latitude lines glow poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 189965,
+      "sha256": "2ecc63202151e8c03e171148fcfeb352673a142ff23122e7acca95c2a43e5665",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-abstract-globe.jpg",
+      "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-abstract-globe.jpg"
+    }
+  ],
+  "checksums": {
+    "videos/fa03-cloud-sea.mp4": "55eabf4aa782116ae47d0bab6f3ba7453ac663d80ff9ae9885e8b5f16cf152e6",
+    "previews/fa03-cloud-sea.jpg": "a2d5fa03a740cabbeae6b82c51ef86c61d5f2a93da8c18100c24db5d42f6f8e0",
+    "videos/fa03-abstract-globe.mp4": "83ccc1b5d602b8f166957092f5ac48152d4bbdfbca1663dac66f7f7fe98aa3a2",
+    "previews/fa03-abstract-globe.jpg": "2ecc63202151e8c03e171148fcfeb352673a142ff23122e7acca95c2a43e5665"
+  }
+}

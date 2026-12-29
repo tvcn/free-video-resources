@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "FA06",
+  "slug": "property-light-texture",
+  "version": "1.0",
+  "createdAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "licenseNameZh": "CC BY 4.0（署名 4.0 国际）",
+  "licenseNameEn": "CC BY 4.0",
+  "titleZh": "家装空间 · 窗纱日光与木石材质",
+  "titleEn": "Interior space: sheer-curtain light and wood-stone texture",
+  "summaryZh": "2 条 6 秒 720p 通用空间光影：窗纱晨光、木纹与洞石斜阳。不含真实房源/户型/业主信息，仅作氛围背景，不冒充实拍房源。",
+  "summaryEn": "Two 6s 720p generic interior light plates: morning light through a sheer curtain, and oak with travertine in diagonal light. No real listing, floor plan or owner info; mood plates only, not real-estate footage.",
+  "creditLineZh": "“家装空间 · 窗纱日光与木石材质” by TVCN（https://res.tvcn.org/ai-assets/property-light-texture/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），已修改（如适用）。",
+  "creditLineEn": "“Interior space: sheer-curtain light and wood-stone texture” by TVCN (https://res.tvcn.org/ai-assets/property-light-texture/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changes were made (if applicable).",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "FFmpeg"
+  ],
+  "files": [
+    {
+      "name": "videos/fa06-curtain-light.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "窗纱日光",
+      "titleEn": "Sunlight through sheer curtain",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 456595,
+      "sha256": "60f00399a5a3fb11d2f85af741021429acdde360a8174ffd536206a4afc7b8ae",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Soft morning sunlight filtering through sheer linen curtain in an empty minimalist room, warm shadows on pale plaster wall, quiet luxury interior atmosphere, no furniture brand, no people, no text, no logo, 16:9",
+      "seed": 290111,
+      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/videos/fa06-curtain-light.mp4",
+      "releaseKey": "free-assets--property-light-texture--videos--fa06-curtain-light.mp4"
+    },
+    {
+      "name": "previews/fa06-curtain-light.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "窗纱日光 海报",
+      "titleEn": "Sunlight through sheer curtain poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 63068,
+      "sha256": "1368466940df147e3c0067fe422b45574131548941a24e6fb7698579fca6d735",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-curtain-light.jpg",
+      "releaseKey": "free-assets--property-light-texture--previews--fa06-curtain-light.jpg"
+    },
+    {
+      "name": "videos/fa06-wood-stone.mp4",
+      "role": "video",
+      "type": "video/mp4",
+      "titleZh": "木石材质光影",
+      "titleEn": "Wood and stone texture light",
+      "spec": "1280×720 · 24fps · 6s · H.264 · 无音轨",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6,
+      "loop": false,
+      "bytes": 717197,
+      "sha256": "187e3ee720b9382f6846cd753b199fe9191be3a76c56b0f42b11ce4183947d29",
+      "model": "Qwen-Image 2512",
+      "tool": "FFmpeg Ken Burns 2.5D",
+      "prompt": "Abstract architectural texture of warm oak wood and pale travertine stone with diagonal afternoon light and soft shadow, minimalist luxury interior detail, no text, no logo, no people, 16:9",
+      "seed": 290112,
+      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/videos/fa06-wood-stone.mp4",
+      "releaseKey": "free-assets--property-light-texture--videos--fa06-wood-stone.mp4"
+    },
+    {
+      "name": "previews/fa06-wood-stone.jpg",
+      "role": "poster",
+      "type": "image/jpeg",
+      "titleZh": "木石材质光影 海报",
+      "titleEn": "Wood and stone texture light poster",
+      "spec": "1280×720 JPEG preview",
+      "bytes": 82060,
+      "sha256": "3528b386f42f1e8a3e68733e966fbc87d958dcc25174f98c97acf0df394ab9b1",
+      "model": "Qwen-Image 2512",
+      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-wood-stone.jpg",
+      "releaseKey": "free-assets--property-light-texture--previews--fa06-wood-stone.jpg"
+    }
+  ],
+  "checksums": {
+    "videos/fa06-curtain-light.mp4": "60f00399a5a3fb11d2f85af741021429acdde360a8174ffd536206a4afc7b8ae",
+    "previews/fa06-curtain-light.jpg": "1368466940df147e3c0067fe422b45574131548941a24e6fb7698579fca6d735",
+    "videos/fa06-wood-stone.mp4": "187e3ee720b9382f6846cd753b199fe9191be3a76c56b0f42b11ce4183947d29",
+    "previews/fa06-wood-stone.jpg": "3528b386f42f1e8a3e68733e966fbc87d958dcc25174f98c97acf0df394ab9b1"
+  }
+}

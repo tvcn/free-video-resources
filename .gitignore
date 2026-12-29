@@ -1,0 +1,3 @@
+# AI asset media bundles are hosted via GitHub Releases; keep metadata, manifests, checksums, readmes and preview stills.
+ai-assets/files/**/*.mp4
+ai-assets/files/*.zip
