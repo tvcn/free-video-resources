@@ -2364,7 +2364,7 @@
           "uiOnly": true
         }
       ],
-      "uploadStatus": "pending-local",
+      "uploadStatus": "uploaded",
       "releaseTag": "ai-free-assets-2026-12-29",
       "domainIds": [
         "V07",
@@ -2647,7 +2647,7 @@
           "uiOnly": true
         }
       ],
-      "uploadStatus": "pending-local",
+      "uploadStatus": "uploaded",
       "releaseTag": "ai-free-assets-2026-12-29",
       "domainIds": [
         "V04",
@@ -2938,7 +2938,7 @@
           "uiOnly": true
         }
       ],
-      "uploadStatus": "pending-local",
+      "uploadStatus": "uploaded",
       "releaseTag": "ai-free-assets-2026-12-29",
       "domainIds": [
         "V13",
@@ -3224,7 +3224,7 @@
           "uiOnly": true
         }
       ],
-      "uploadStatus": "pending-local",
+      "uploadStatus": "uploaded",
       "releaseTag": "ai-free-assets-2026-12-29",
       "domainIds": [
         "V16",
