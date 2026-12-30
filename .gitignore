@@ -1,5 +1,7 @@
-# AI asset media bundles are hosted via GitHub Releases; keep metadata, manifests, checksums, readmes and preview stills.
+# AI asset media bundles are hosted via GitHub Releases; keep metadata, manifests, checksums, readmes and UI preview thumbnails.
+# 素材库只交付视频素材：VL 包内只保留 videos/、items/ 与元数据；站内封面缩略图放在 ai-assets/previews/（仅预览，不进包/Release，不提供下载）。
 ai-assets/files/**/*.mp4
 ai-assets/files/*.zip
-# VL 主题包 1280 海报只随 Release 发布，仓库保留 ≤60KB 缩略图（previews/*.webp）与元数据
+# 防止误把预览/海报图片放进 VL 包目录
+ai-assets/files/vl-*/previews/
 ai-assets/files/vl-*/posters/

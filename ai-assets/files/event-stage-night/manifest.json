@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--event-stage-night--videos--fa04-stage-lights.mp4"
     },
     {
-      "name": "previews/fa04-stage-lights.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "舞台灯光 bokeh 海报",
-      "titleEn": "Stage lights bokeh poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 84198,
-      "sha256": "179d0fcae985a6b70aa98413e48f1afbf769f10ede8def7e907da6aca5d52cbe",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-stage-lights.jpg",
-      "releaseKey": "free-assets--event-stage-night--previews--fa04-stage-lights.jpg"
-    },
-    {
       "name": "videos/fa04-city-night.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290108,
       "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/videos/fa04-city-night.mp4",
       "releaseKey": "free-assets--event-stage-night--videos--fa04-city-night.mp4"
-    },
-    {
-      "name": "previews/fa04-city-night.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "城市夜景光斑 海报",
-      "titleEn": "City night lights bokeh poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 99225,
-      "sha256": "fa926ba82110212dcf52df6b778aee88c71d6b0850d9024c34c212361d20045d",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-city-night.jpg",
-      "releaseKey": "free-assets--event-stage-night--previews--fa04-city-night.jpg"
     },
     {
       "name": "videos/fa04-stage-lights-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa04-stage-lights-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "舞台灯光 bokeh · 1080p 延展版 海报",
-      "titleEn": "Stage lights bokeh · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 257546,
-      "sha256": "fc47451c50932773263cf9aff878244efce30c3904199906f3c4505bd9861a96",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-stage-lights-1080p-extended.jpg",
-      "releaseKey": "free-assets--event-stage-night--previews--fa04-stage-lights-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa04-stage-lights-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/videos/fa04-stage-lights-vertical-9x16.mp4",
       "releaseKey": "free-assets--event-stage-night--videos--fa04-stage-lights-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa04-stage-lights-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "舞台灯光 bokeh · 9:16 竖版 海报",
-      "titleEn": "Stage lights bokeh · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 229768,
-      "sha256": "b0a320ba4e6bf99208280447ca325ce72e858a0231d4989a3cbbca6ee22440ac",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/event-stage-night/previews/fa04-stage-lights-vertical-9x16.jpg",
-      "releaseKey": "free-assets--event-stage-night--previews--fa04-stage-lights-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa04-stage-lights.mp4": "67738a4f197cccc645a1945052e900ccef0291cdadee30a94c2042a3b90d8fc4",
-    "previews/fa04-stage-lights.jpg": "179d0fcae985a6b70aa98413e48f1afbf769f10ede8def7e907da6aca5d52cbe",
     "videos/fa04-city-night.mp4": "606c2f97dc457cc771e2975a816853ddd11dccf6c6d81bd0c1cab05e9404a291",
-    "previews/fa04-city-night.jpg": "fa926ba82110212dcf52df6b778aee88c71d6b0850d9024c34c212361d20045d",
     "videos/fa04-stage-lights-1080p-extended.mp4": "81f9592a64fccc5627a29a842779283a01f88360fa5f5e8bdaf07c021f21e0ac",
-    "previews/fa04-stage-lights-1080p-extended.jpg": "fc47451c50932773263cf9aff878244efce30c3904199906f3c4505bd9861a96",
-    "videos/fa04-stage-lights-vertical-9x16.mp4": "8c74668b0b3a4af22f8dd99b2e43265c81c2be3dd2e08807d3c413aa5383eada",
-    "previews/fa04-stage-lights-vertical-9x16.jpg": "b0a320ba4e6bf99208280447ca325ce72e858a0231d4989a3cbbca6ee22440ac"
+    "videos/fa04-stage-lights-vertical-9x16.mp4": "8c74668b0b3a4af22f8dd99b2e43265c81c2be3dd2e08807d3c413aa5383eada"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/event-stage-night/fa04-stage-lights.jpg",
+      "titleZh": "舞台灯光 bokeh",
+      "titleEn": "Stage lights bokeh",
+      "url": "https://res.tvcn.org/ai-assets/previews/event-stage-night/fa04-stage-lights.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/event-stage-night/fa04-city-night.jpg",
+      "titleZh": "城市夜景光斑",
+      "titleEn": "City night lights bokeh",
+      "url": "https://res.tvcn.org/ai-assets/previews/event-stage-night/fa04-city-night.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/event-stage-night/fa04-stage-lights-1080p-extended.jpg",
+      "titleZh": "舞台灯光 bokeh · 1080p 延展版",
+      "titleEn": "Stage lights bokeh · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/event-stage-night/fa04-stage-lights-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/event-stage-night/fa04-stage-lights-vertical-9x16.jpg",
+      "titleZh": "舞台灯光 bokeh · 9:16 竖版",
+      "titleEn": "Stage lights bokeh · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/event-stage-night/fa04-stage-lights-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

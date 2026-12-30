@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--repurpose-transitions--videos--fa02-ink-transition.mp4"
     },
     {
-      "name": "previews/fa02-ink-transition.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "墨色晕染转场底 海报",
-      "titleEn": "Ink bloom transition plate poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 97083,
-      "sha256": "cf3b98313153660be677bb463066de948b69875f0c0d210c46bd3352bdd70502",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-ink-transition.jpg",
-      "releaseKey": "free-assets--repurpose-transitions--previews--fa02-ink-transition.jpg"
-    },
-    {
       "name": "videos/fa02-light-leak.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290104,
       "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/videos/fa02-light-leak.mp4",
       "releaseKey": "free-assets--repurpose-transitions--videos--fa02-light-leak.mp4"
-    },
-    {
-      "name": "previews/fa02-light-leak.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "暖橙漏光转场底 海报",
-      "titleEn": "Warm orange light leak plate poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 29988,
-      "sha256": "4d0713fc3becde7e50471f13ea72526a084980ddb9fb12e989eb699f95d2cf4b",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-light-leak.jpg",
-      "releaseKey": "free-assets--repurpose-transitions--previews--fa02-light-leak.jpg"
     },
     {
       "name": "videos/fa02-ink-transition-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa02-ink-transition-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "墨色晕染转场底 · 1080p 延展版 海报",
-      "titleEn": "Ink bloom transition plate · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 275976,
-      "sha256": "ea963084f145f62d22279aa927a410c0010d573586035fbd86293cbd9c65329a",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-ink-transition-1080p-extended.jpg",
-      "releaseKey": "free-assets--repurpose-transitions--previews--fa02-ink-transition-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa02-ink-transition-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/videos/fa02-ink-transition-vertical-9x16.mp4",
       "releaseKey": "free-assets--repurpose-transitions--videos--fa02-ink-transition-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa02-ink-transition-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "墨色晕染转场底 · 9:16 竖版 海报",
-      "titleEn": "Ink bloom transition plate · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 281903,
-      "sha256": "6710b47e37a09b5b0ad989864e956df5c6897d37b3cabb9a44b293c2df4b6351",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/repurpose-transitions/previews/fa02-ink-transition-vertical-9x16.jpg",
-      "releaseKey": "free-assets--repurpose-transitions--previews--fa02-ink-transition-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa02-ink-transition.mp4": "3f0e674aa860383259821d99eb31f334682a91bdf479429998f01a98f9faea14",
-    "previews/fa02-ink-transition.jpg": "cf3b98313153660be677bb463066de948b69875f0c0d210c46bd3352bdd70502",
     "videos/fa02-light-leak.mp4": "5a8de2d75d3866126aa6f75ff86f80ef5fd4e4d52b8f1a7ecb50c2f5fb11ab02",
-    "previews/fa02-light-leak.jpg": "4d0713fc3becde7e50471f13ea72526a084980ddb9fb12e989eb699f95d2cf4b",
     "videos/fa02-ink-transition-1080p-extended.mp4": "f288d633a21872eba9c8f1eb8c658356184faa6d97b310350ee5d73c7b5a437c",
-    "previews/fa02-ink-transition-1080p-extended.jpg": "ea963084f145f62d22279aa927a410c0010d573586035fbd86293cbd9c65329a",
-    "videos/fa02-ink-transition-vertical-9x16.mp4": "02af3374bf34bbd2d2488c13084a3511170ee1476958da9d507226d9af6dc68e",
-    "previews/fa02-ink-transition-vertical-9x16.jpg": "6710b47e37a09b5b0ad989864e956df5c6897d37b3cabb9a44b293c2df4b6351"
+    "videos/fa02-ink-transition-vertical-9x16.mp4": "02af3374bf34bbd2d2488c13084a3511170ee1476958da9d507226d9af6dc68e"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/repurpose-transitions/fa02-ink-transition.jpg",
+      "titleZh": "墨色晕染转场底",
+      "titleEn": "Ink bloom transition plate",
+      "url": "https://res.tvcn.org/ai-assets/previews/repurpose-transitions/fa02-ink-transition.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/repurpose-transitions/fa02-light-leak.jpg",
+      "titleZh": "暖橙漏光转场底",
+      "titleEn": "Warm orange light leak plate",
+      "url": "https://res.tvcn.org/ai-assets/previews/repurpose-transitions/fa02-light-leak.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/repurpose-transitions/fa02-ink-transition-1080p-extended.jpg",
+      "titleZh": "墨色晕染转场底 · 1080p 延展版",
+      "titleEn": "Ink bloom transition plate · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/repurpose-transitions/fa02-ink-transition-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/repurpose-transitions/fa02-ink-transition-vertical-9x16.jpg",
+      "titleZh": "墨色晕染转场底 · 9:16 竖版",
+      "titleEn": "Ink bloom transition plate · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/repurpose-transitions/fa02-ink-transition-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

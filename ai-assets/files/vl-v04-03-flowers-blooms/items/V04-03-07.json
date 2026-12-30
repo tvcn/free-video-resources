@@ -97,12 +97,6 @@
         "name": "videos/V04-03-07-master-1080p.mp4",
         "sha256": "2bb250aba7e0f352dc4522c1dc4696399e3467ee2ce7d80f60635771dd549eea",
         "bytes": 2187030
-      },
-      {
-        "role": "poster",
-        "name": "posters/V04-03-07-poster-1280.jpg",
-        "sha256": "6243babd4bd98402db6a60f099d64042a236f767a490af5c94d7fef166012edd",
-        "bytes": 214573
       }
     ]
   },

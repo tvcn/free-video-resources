@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--work-career-clean-grid--videos--fa11-minimal-desk.mp4"
     },
     {
-      "name": "previews/fa11-minimal-desk.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "明亮极简空白办公桌 海报",
-      "titleEn": "Bright minimal desk with blank notebook poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 88534,
-      "sha256": "7ad932e3eb51a703cced3cf0f2c9e2b836ae9c21250dc19b3681983350bc6129",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-minimal-desk.jpg",
-      "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-minimal-desk.jpg"
-    },
-    {
       "name": "videos/fa11-blue-grid.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 291106,
       "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/videos/fa11-blue-grid.mp4",
       "releaseKey": "free-assets--work-career-clean-grid--videos--fa11-blue-grid.mp4"
-    },
-    {
-      "name": "previews/fa11-blue-grid.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "蓝白几何网格抽象背景 海报",
-      "titleEn": "Blue-white abstract geometric grid poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 97197,
-      "sha256": "dbe5233861f7c60ee118122cff3f3fc4a104286ba4992521ab64a8f274d86201",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-blue-grid.jpg",
-      "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-blue-grid.jpg"
     },
     {
       "name": "videos/fa11-minimal-desk-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa11-minimal-desk-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "明亮极简空白办公桌 · 1080p 延展版 海报",
-      "titleEn": "Bright minimal desk with blank notebook · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 203392,
-      "sha256": "ca07f87f0eb583d97f64a47af812dc541a13ad4df6213f9159e198551a0686a2",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-minimal-desk-1080p-extended.jpg",
-      "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-minimal-desk-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa11-minimal-desk-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/videos/fa11-minimal-desk-vertical-9x16.mp4",
       "releaseKey": "free-assets--work-career-clean-grid--videos--fa11-minimal-desk-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa11-minimal-desk-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "明亮极简空白办公桌 · 9:16 竖版 海报",
-      "titleEn": "Bright minimal desk with blank notebook · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 169204,
-      "sha256": "f323f4ef7b86f325431e3c9c995c83805cf0a5d2cb5ab1a584026b245a5282d4",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/work-career-clean-grid/previews/fa11-minimal-desk-vertical-9x16.jpg",
-      "releaseKey": "free-assets--work-career-clean-grid--previews--fa11-minimal-desk-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa11-minimal-desk.mp4": "7523747857c0f4e943f3217a25fcc21187c5e29447cfcaab81ed99220f753afd",
-    "previews/fa11-minimal-desk.jpg": "7ad932e3eb51a703cced3cf0f2c9e2b836ae9c21250dc19b3681983350bc6129",
     "videos/fa11-blue-grid.mp4": "c91ecf280fa4335563b2d9f9f51bab415424b674b8b155199dbfee758f6fcb19",
-    "previews/fa11-blue-grid.jpg": "dbe5233861f7c60ee118122cff3f3fc4a104286ba4992521ab64a8f274d86201",
     "videos/fa11-minimal-desk-1080p-extended.mp4": "36af830ab1049967afb64fe62841592c757f6f02475a331ffb84e47206ea5630",
-    "previews/fa11-minimal-desk-1080p-extended.jpg": "ca07f87f0eb583d97f64a47af812dc541a13ad4df6213f9159e198551a0686a2",
-    "videos/fa11-minimal-desk-vertical-9x16.mp4": "1fc463af3ed3e8ee689cf47fe631c16cf8ef6f15d908eabeeadbdbab160effa6",
-    "previews/fa11-minimal-desk-vertical-9x16.jpg": "f323f4ef7b86f325431e3c9c995c83805cf0a5d2cb5ab1a584026b245a5282d4"
+    "videos/fa11-minimal-desk-vertical-9x16.mp4": "1fc463af3ed3e8ee689cf47fe631c16cf8ef6f15d908eabeeadbdbab160effa6"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/work-career-clean-grid/fa11-minimal-desk.jpg",
+      "titleZh": "明亮极简空白办公桌",
+      "titleEn": "Bright minimal desk with blank notebook",
+      "url": "https://res.tvcn.org/ai-assets/previews/work-career-clean-grid/fa11-minimal-desk.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/work-career-clean-grid/fa11-blue-grid.jpg",
+      "titleZh": "蓝白几何网格抽象背景",
+      "titleEn": "Blue-white abstract geometric grid",
+      "url": "https://res.tvcn.org/ai-assets/previews/work-career-clean-grid/fa11-blue-grid.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/work-career-clean-grid/fa11-minimal-desk-1080p-extended.jpg",
+      "titleZh": "明亮极简空白办公桌 · 1080p 延展版",
+      "titleEn": "Bright minimal desk with blank notebook · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/work-career-clean-grid/fa11-minimal-desk-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/work-career-clean-grid/fa11-minimal-desk-vertical-9x16.jpg",
+      "titleZh": "明亮极简空白办公桌 · 9:16 竖版",
+      "titleEn": "Bright minimal desk with blank notebook · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/work-career-clean-grid/fa11-minimal-desk-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-yoga-morning.mp4"
     },
     {
-      "name": "previews/fa10-yoga-morning.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "晨光瑜伽垫与绿植 海报",
-      "titleEn": "Sunlit yoga mat and plants poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 115918,
-      "sha256": "24329820a57a0f24a57d97b184b759e80c28d2235ef639e79b7110f3d59a3ddf",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-yoga-morning.jpg",
-      "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning.jpg"
-    },
-    {
       "name": "videos/fa10-light-food.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 291104,
       "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/videos/fa10-light-food.mp4",
       "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-light-food.mp4"
-    },
-    {
-      "name": "previews/fa10-light-food.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "轻食桌面与柑橘清水 海报",
-      "titleEn": "Light-food table with citrus and water poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 183676,
-      "sha256": "1bea59b196f147c74a775941948aa1fed752f4175584ac0c3f80321fcbc45388",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-light-food.jpg",
-      "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-light-food.jpg"
     },
     {
       "name": "videos/fa10-yoga-morning-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa10-yoga-morning-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "晨光瑜伽垫与绿植 · 1080p 延展版 海报",
-      "titleEn": "Sunlit yoga mat and plants · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 254750,
-      "sha256": "fdac9aa75ec7bd375c11a384344c5b712581e6351b5da6d667d5f5549b73107c",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-yoga-morning-1080p-extended.jpg",
-      "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa10-yoga-morning-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/videos/fa10-yoga-morning-vertical-9x16.mp4",
       "releaseKey": "free-assets--wellness-calm-backgrounds--videos--fa10-yoga-morning-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa10-yoga-morning-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "晨光瑜伽垫与绿植 · 9:16 竖版 海报",
-      "titleEn": "Sunlit yoga mat and plants · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 256982,
-      "sha256": "9fc5cbad37ce93e7d75209c92772cf9fc5509d8b575293cab8bf8a48d5bbbc53",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/wellness-calm-backgrounds/previews/fa10-yoga-morning-vertical-9x16.jpg",
-      "releaseKey": "free-assets--wellness-calm-backgrounds--previews--fa10-yoga-morning-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa10-yoga-morning.mp4": "e882872a62b7d1a2c6d1ea38f82b306b724218351799ab121044da201ef23234",
-    "previews/fa10-yoga-morning.jpg": "24329820a57a0f24a57d97b184b759e80c28d2235ef639e79b7110f3d59a3ddf",
     "videos/fa10-light-food.mp4": "a12d2e126d80d31513a59ed4a6bbd90db53912620b52fb289d31b2d91e2df995",
-    "previews/fa10-light-food.jpg": "1bea59b196f147c74a775941948aa1fed752f4175584ac0c3f80321fcbc45388",
     "videos/fa10-yoga-morning-1080p-extended.mp4": "15f9deb540fad2424e6a600cb5d27e7a1e614ddde71cd8b50d0d19b9a20a5f83",
-    "previews/fa10-yoga-morning-1080p-extended.jpg": "fdac9aa75ec7bd375c11a384344c5b712581e6351b5da6d667d5f5549b73107c",
-    "videos/fa10-yoga-morning-vertical-9x16.mp4": "b6f7cf34410ea91f5c651c7476d35b3c51472a52cb860ed530d60c261d434485",
-    "previews/fa10-yoga-morning-vertical-9x16.jpg": "9fc5cbad37ce93e7d75209c92772cf9fc5509d8b575293cab8bf8a48d5bbbc53"
+    "videos/fa10-yoga-morning-vertical-9x16.mp4": "b6f7cf34410ea91f5c651c7476d35b3c51472a52cb860ed530d60c261d434485"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/wellness-calm-backgrounds/fa10-yoga-morning.jpg",
+      "titleZh": "晨光瑜伽垫与绿植",
+      "titleEn": "Sunlit yoga mat and plants",
+      "url": "https://res.tvcn.org/ai-assets/previews/wellness-calm-backgrounds/fa10-yoga-morning.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/wellness-calm-backgrounds/fa10-light-food.jpg",
+      "titleZh": "轻食桌面与柑橘清水",
+      "titleEn": "Light-food table with citrus and water",
+      "url": "https://res.tvcn.org/ai-assets/previews/wellness-calm-backgrounds/fa10-light-food.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/wellness-calm-backgrounds/fa10-yoga-morning-1080p-extended.jpg",
+      "titleZh": "晨光瑜伽垫与绿植 · 1080p 延展版",
+      "titleEn": "Sunlit yoga mat and plants · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/wellness-calm-backgrounds/fa10-yoga-morning-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/wellness-calm-backgrounds/fa10-yoga-morning-vertical-9x16.jpg",
+      "titleZh": "晨光瑜伽垫与绿植 · 9:16 竖版",
+      "titleEn": "Sunlit yoga mat and plants · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/wellness-calm-backgrounds/fa10-yoga-morning-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-cloud-sea.mp4"
     },
     {
-      "name": "previews/fa03-cloud-sea.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "云海日出 海报",
-      "titleEn": "Sea of clouds at sunrise poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 53710,
-      "sha256": "a2d5fa03a740cabbeae6b82c51ef86c61d5f2a93da8c18100c24db5d42f6f8e0",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-cloud-sea.jpg",
-      "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-cloud-sea.jpg"
-    },
-    {
       "name": "videos/fa03-abstract-globe.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290106,
       "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/videos/fa03-abstract-globe.mp4",
       "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-abstract-globe.mp4"
-    },
-    {
-      "name": "previews/fa03-abstract-globe.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "抽象经纬光线 海报",
-      "titleEn": "Abstract latitude lines glow poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 189965,
-      "sha256": "2ecc63202151e8c03e171148fcfeb352673a142ff23122e7acca95c2a43e5665",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-abstract-globe.jpg",
-      "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-abstract-globe.jpg"
     },
     {
       "name": "videos/fa03-cloud-sea-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa03-cloud-sea-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "云海日出 · 1080p 延展版 海报",
-      "titleEn": "Sea of clouds at sunrise · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 191127,
-      "sha256": "8c29bd10ca80834f89b66cc1907ac0a5688ee5ae2b7b64fc7ddca91a49c585ab",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-cloud-sea-1080p-extended.jpg",
-      "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-cloud-sea-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa03-cloud-sea-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/videos/fa03-cloud-sea-vertical-9x16.mp4",
       "releaseKey": "free-assets--localization-world-atmosphere--videos--fa03-cloud-sea-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa03-cloud-sea-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "云海日出 · 9:16 竖版 海报",
-      "titleEn": "Sea of clouds at sunrise · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 151702,
-      "sha256": "12305776dca1abba11258131b6e71691d0840902c2ea4808b8988fcc86887964",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/localization-world-atmosphere/previews/fa03-cloud-sea-vertical-9x16.jpg",
-      "releaseKey": "free-assets--localization-world-atmosphere--previews--fa03-cloud-sea-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa03-cloud-sea.mp4": "55eabf4aa782116ae47d0bab6f3ba7453ac663d80ff9ae9885e8b5f16cf152e6",
-    "previews/fa03-cloud-sea.jpg": "a2d5fa03a740cabbeae6b82c51ef86c61d5f2a93da8c18100c24db5d42f6f8e0",
     "videos/fa03-abstract-globe.mp4": "83ccc1b5d602b8f166957092f5ac48152d4bbdfbca1663dac66f7f7fe98aa3a2",
-    "previews/fa03-abstract-globe.jpg": "2ecc63202151e8c03e171148fcfeb352673a142ff23122e7acca95c2a43e5665",
     "videos/fa03-cloud-sea-1080p-extended.mp4": "e3cb2c8ab7d97d602b576c0257d9b9e4928f65a94f83e0594668e7d5009e3fd8",
-    "previews/fa03-cloud-sea-1080p-extended.jpg": "8c29bd10ca80834f89b66cc1907ac0a5688ee5ae2b7b64fc7ddca91a49c585ab",
-    "videos/fa03-cloud-sea-vertical-9x16.mp4": "5c7aca09b97278dd0eb9043cad44475310000d0cbeb196d55da82aaa92afa881",
-    "previews/fa03-cloud-sea-vertical-9x16.jpg": "12305776dca1abba11258131b6e71691d0840902c2ea4808b8988fcc86887964"
+    "videos/fa03-cloud-sea-vertical-9x16.mp4": "5c7aca09b97278dd0eb9043cad44475310000d0cbeb196d55da82aaa92afa881"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/localization-world-atmosphere/fa03-cloud-sea.jpg",
+      "titleZh": "云海日出",
+      "titleEn": "Sea of clouds at sunrise",
+      "url": "https://res.tvcn.org/ai-assets/previews/localization-world-atmosphere/fa03-cloud-sea.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/localization-world-atmosphere/fa03-abstract-globe.jpg",
+      "titleZh": "抽象经纬光线",
+      "titleEn": "Abstract latitude lines glow",
+      "url": "https://res.tvcn.org/ai-assets/previews/localization-world-atmosphere/fa03-abstract-globe.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/localization-world-atmosphere/fa03-cloud-sea-1080p-extended.jpg",
+      "titleZh": "云海日出 · 1080p 延展版",
+      "titleEn": "Sea of clouds at sunrise · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/localization-world-atmosphere/fa03-cloud-sea-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/localization-world-atmosphere/fa03-cloud-sea-vertical-9x16.jpg",
+      "titleZh": "云海日出 · 9:16 竖版",
+      "titleEn": "Sea of clouds at sunrise · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/localization-world-atmosphere/fa03-cloud-sea-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

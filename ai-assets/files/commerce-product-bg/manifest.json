@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--commerce-product-bg--videos--fa12-gold-silk.mp4"
     },
     {
-      "name": "previews/fa12-gold-silk.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "暖金丝绸光影展台 海报",
-      "titleEn": "Warm gold silk gradient podium poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 85773,
-      "sha256": "086502721359952b4f794853c5d2133ed607061d5f49c4d3076351ee277aeb50",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-gold-silk.jpg",
-      "releaseKey": "free-assets--commerce-product-bg--previews--fa12-gold-silk.jpg"
-    },
-    {
       "name": "videos/fa12-blue-metal.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 291108,
       "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/videos/fa12-blue-metal.mp4",
       "releaseKey": "free-assets--commerce-product-bg--videos--fa12-blue-metal.mp4"
-    },
-    {
-      "name": "previews/fa12-blue-metal.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "冷蓝金属几何光束 海报",
-      "titleEn": "Cool blue metallic platform and light beams poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 85778,
-      "sha256": "0204f0af6204c052e7d2bfc9794245240f9c9ca7fc4cd0c5e80056ab6a400481",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-blue-metal.jpg",
-      "releaseKey": "free-assets--commerce-product-bg--previews--fa12-blue-metal.jpg"
     },
     {
       "name": "videos/fa12-gold-silk-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa12-gold-silk-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "暖金丝绸光影展台 · 1080p 延展版 海报",
-      "titleEn": "Warm gold silk gradient podium · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 187827,
-      "sha256": "58e596a0d83aa5a0066419bbb8430b5309106825319b1848f7b55a31b637ee33",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-gold-silk-1080p-extended.jpg",
-      "releaseKey": "free-assets--commerce-product-bg--previews--fa12-gold-silk-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa12-gold-silk-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/videos/fa12-gold-silk-vertical-9x16.mp4",
       "releaseKey": "free-assets--commerce-product-bg--videos--fa12-gold-silk-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa12-gold-silk-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "暖金丝绸光影展台 · 9:16 竖版 海报",
-      "titleEn": "Warm gold silk gradient podium · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 162951,
-      "sha256": "0b58f315e75b7f67af542e25578ba557392cc9a66f2e4b9dbe42e6a8dec09e27",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/commerce-product-bg/previews/fa12-gold-silk-vertical-9x16.jpg",
-      "releaseKey": "free-assets--commerce-product-bg--previews--fa12-gold-silk-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa12-gold-silk.mp4": "3c6363f232b2c9a96c48ecf7c08cee2280d22ffe28a75b450ca17ab19c43310a",
-    "previews/fa12-gold-silk.jpg": "086502721359952b4f794853c5d2133ed607061d5f49c4d3076351ee277aeb50",
     "videos/fa12-blue-metal.mp4": "dda85b56fb8bfe1f73f984434eed53f514c653852c45f1db0965ea59c0febe46",
-    "previews/fa12-blue-metal.jpg": "0204f0af6204c052e7d2bfc9794245240f9c9ca7fc4cd0c5e80056ab6a400481",
     "videos/fa12-gold-silk-1080p-extended.mp4": "9179f1405e26f1a06be67258362abe4b7a987d3d61f1642d5600aee9629ec33b",
-    "previews/fa12-gold-silk-1080p-extended.jpg": "58e596a0d83aa5a0066419bbb8430b5309106825319b1848f7b55a31b637ee33",
-    "videos/fa12-gold-silk-vertical-9x16.mp4": "32ff9956d470f58f3832ec0a59b1978fbef8b6301c27c3439837a9b155f93b1d",
-    "previews/fa12-gold-silk-vertical-9x16.jpg": "0b58f315e75b7f67af542e25578ba557392cc9a66f2e4b9dbe42e6a8dec09e27"
+    "videos/fa12-gold-silk-vertical-9x16.mp4": "32ff9956d470f58f3832ec0a59b1978fbef8b6301c27c3439837a9b155f93b1d"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/commerce-product-bg/fa12-gold-silk.jpg",
+      "titleZh": "暖金丝绸光影展台",
+      "titleEn": "Warm gold silk gradient podium",
+      "url": "https://res.tvcn.org/ai-assets/previews/commerce-product-bg/fa12-gold-silk.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/commerce-product-bg/fa12-blue-metal.jpg",
+      "titleZh": "冷蓝金属几何光束",
+      "titleEn": "Cool blue metallic platform and light beams",
+      "url": "https://res.tvcn.org/ai-assets/previews/commerce-product-bg/fa12-blue-metal.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/commerce-product-bg/fa12-gold-silk-1080p-extended.jpg",
+      "titleZh": "暖金丝绸光影展台 · 1080p 延展版",
+      "titleEn": "Warm gold silk gradient podium · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/commerce-product-bg/fa12-gold-silk-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/commerce-product-bg/fa12-gold-silk-vertical-9x16.jpg",
+      "titleZh": "暖金丝绸光影展台 · 9:16 竖版",
+      "titleEn": "Warm gold silk gradient podium · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/commerce-product-bg/fa12-gold-silk-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

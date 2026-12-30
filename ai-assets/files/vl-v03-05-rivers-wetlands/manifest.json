@@ -115,12 +115,6 @@
             "name": "videos/V03-05-01-master-1080p.mp4",
             "sha256": "7d64ac4700b4c968e909bc021211c5cbb289b860c0f9701e3edae0b57126c6ae",
             "bytes": 3502957
-          },
-          {
-            "role": "poster",
-            "name": "posters/V03-05-01-poster-1280.jpg",
-            "sha256": "5465cd1722959df0274ef8be56c9927c721a55a6b918b566f2fa3b7a7f6032b6",
-            "bytes": 268494
           }
         ]
       },
@@ -247,12 +241,6 @@
             "name": "videos/V03-05-02-master-1080p.mp4",
             "sha256": "1f1c60545b4716e12c24bddaf62fa6ca65f6be648b689427f3de69362e9c4d90",
             "bytes": 4910073
-          },
-          {
-            "role": "poster",
-            "name": "posters/V03-05-02-poster-1280.jpg",
-            "sha256": "d92b14927cd73ccd0ea7cc56ff43f5de19df42eb0a7c16b50e091d244d06255c",
-            "bytes": 344759
           },
           {
             "role": "vertical",
@@ -384,12 +372,6 @@
             "name": "videos/V03-05-03-master-1080p.mp4",
             "sha256": "3fe64503383f0ce6faa77d664c1e7075b592ac02eb51e1f34074d2e76cf4e6a0",
             "bytes": 5735483
-          },
-          {
-            "role": "poster",
-            "name": "posters/V03-05-03-poster-1280.jpg",
-            "sha256": "aef76be7ab0ab064eaf5b508345acb0e26e33a3e891a55f8104ac5816858fdd6",
-            "bytes": 423345
           },
           {
             "role": "vertical",
@@ -525,12 +507,6 @@
             "name": "videos/V03-05-04-master-1080p.mp4",
             "sha256": "8d5d18e153b40f66f124985f7dde9d42106f91014d8f2d22ba9f8472f35881db",
             "bytes": 3350158
-          },
-          {
-            "role": "poster",
-            "name": "posters/V03-05-04-poster-1280.jpg",
-            "sha256": "979554f10d113235a2328a947bc3e84197d6bbb3055e5feb8989f65f72844cbe",
-            "bytes": 328907
           }
         ]
       },

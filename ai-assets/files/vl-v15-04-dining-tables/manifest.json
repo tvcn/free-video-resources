@@ -110,12 +110,6 @@
             "name": "videos/V15-04-01-master-1080p.mp4",
             "sha256": "e062269bcda7e068eecc98edc6f97c878cd5ecc09439af1929f0566421276f7e",
             "bytes": 3338279
-          },
-          {
-            "role": "poster",
-            "name": "posters/V15-04-01-poster-1280.jpg",
-            "sha256": "ebc0baf37d508fc090c2f70d61ef21189e2dffb050118c8e69b3ea31b66256e3",
-            "bytes": 236300
           }
         ]
       },
@@ -238,12 +232,6 @@
             "name": "videos/V15-04-02-master-1080p.mp4",
             "sha256": "fbeb8f7684a514677adec31f3070f0d1977e71681280bb570828a4b9ff2b61c5",
             "bytes": 2484938
-          },
-          {
-            "role": "poster",
-            "name": "posters/V15-04-02-poster-1280.jpg",
-            "sha256": "ec324557af82a3e6227c3d98775608de876cfe35fb71e288bf857f4b4e1239f6",
-            "bytes": 265897
           }
         ]
       },
@@ -367,12 +355,6 @@
             "name": "videos/V15-04-03-master-1080p.mp4",
             "sha256": "9fba23c6d0b6cfef2cad624660f833ddb95d6f669ee0538eb277da00df769f06",
             "bytes": 2892318
-          },
-          {
-            "role": "poster",
-            "name": "posters/V15-04-03-poster-1280.jpg",
-            "sha256": "9b4c73533c65a5db46c1bcbe4b2cff9fdaa43e1d70243897003befbe7c57c61e",
-            "bytes": 272173
           }
         ]
       },
@@ -496,12 +478,6 @@
             "name": "videos/V15-04-04-master-1080p.mp4",
             "sha256": "a5099769f267121833554ffefd4c3d6647f861edf3fe4d75e92290bb718bcba8",
             "bytes": 2990313
-          },
-          {
-            "role": "poster",
-            "name": "posters/V15-04-04-poster-1280.jpg",
-            "sha256": "5e124ceb69171bcba1cd7b0176ce559700026b82ded92d090a5db4781518d055",
-            "bytes": 239548
           }
         ]
       },
@@ -625,12 +601,6 @@
             "name": "videos/V15-04-05-master-1080p.mp4",
             "sha256": "4e064c4b9e895ef94ba819d5b7020fe3c4e896c10b9fe4fca80b6ad9bc65f2c7",
             "bytes": 2574958
-          },
-          {
-            "role": "poster",
-            "name": "posters/V15-04-05-poster-1280.jpg",
-            "sha256": "97b9af42456a788ab86df9aa0dd1bf53777df21c1592f5442b5c3d0fb58adaaa",
-            "bytes": 264843
           }
         ]
       },

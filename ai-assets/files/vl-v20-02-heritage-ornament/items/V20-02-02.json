@@ -100,12 +100,6 @@
         "name": "videos/V20-02-02-master-1080p.mp4",
         "sha256": "31667ae92aa9b29138c71c3458bd31e7647e2e1721b25b07fa1b24f4630f8ed2",
         "bytes": 3539795
-      },
-      {
-        "role": "poster",
-        "name": "posters/V20-02-02-poster-1280.jpg",
-        "sha256": "e5c36e1e6ef02f50c3049e7e75eb97ce7d41bda2158975482378fd6025230059",
-        "bytes": 197739
       }
     ]
   },

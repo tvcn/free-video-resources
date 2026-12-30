@@ -95,12 +95,6 @@
         "name": "videos/V20-02-03-master-1080p.mp4",
         "sha256": "99429303bec57999f179ac3ca27d8597fe055e7dfdea21f026d61cb04ab8363f",
         "bytes": 2301804
-      },
-      {
-        "role": "poster",
-        "name": "posters/V20-02-03-poster-1280.jpg",
-        "sha256": "fc1130c51b11a58f2b86a6168a11ee03e44a5a41450b4242ab1d2cc17b8912ca",
-        "bytes": 190197
       }
     ]
   },

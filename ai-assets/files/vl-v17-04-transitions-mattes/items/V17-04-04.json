@@ -98,12 +98,6 @@
         "bytes": 2080760
       },
       {
-        "role": "poster",
-        "name": "posters/V17-04-04-poster-1280.jpg",
-        "sha256": "b260c0fa2f6fd8450aaafe2252b47c1473f67b83f66942601cde011b5399795c",
-        "bytes": 165003
-      },
-      {
         "role": "vertical",
         "name": "videos/V17-04-04-vertical-1080x1920.mp4",
         "sha256": "9ce042bc781ad4de22a135a4171e971e9d04e2a74ce1a655983deeab9bcf91ed",

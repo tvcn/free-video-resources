@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--game-neon-loop--videos--fa08-neon-grid.mp4"
     },
     {
-      "name": "previews/fa08-neon-grid.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "霓虹抽象网格 海报",
-      "titleEn": "Abstract neon grid horizon poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 107526,
-      "sha256": "a127d99675453cc849617d621d2887f22eb22563b82d11409175810c14a22a0c",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-neon-grid.jpg",
-      "releaseKey": "free-assets--game-neon-loop--previews--fa08-neon-grid.jpg"
-    },
-    {
       "name": "videos/fa08-particle-tunnel.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290116,
       "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/videos/fa08-particle-tunnel.mp4",
       "releaseKey": "free-assets--game-neon-loop--videos--fa08-particle-tunnel.mp4"
-    },
-    {
-      "name": "previews/fa08-particle-tunnel.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "粒子光隧道 海报",
-      "titleEn": "Particle light tunnel poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 176035,
-      "sha256": "cec994e173e33970d66fd7aaeb649f24d20fa1a7823bb946810ef7b0b0234140",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-particle-tunnel.jpg",
-      "releaseKey": "free-assets--game-neon-loop--previews--fa08-particle-tunnel.jpg"
     },
     {
       "name": "videos/fa08-neon-grid-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa08-neon-grid-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "霓虹抽象网格 · 1080p 延展版 海报",
-      "titleEn": "Abstract neon grid horizon · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 330092,
-      "sha256": "12d8dec2533341862f03c37bd9fb60ec5baa4761b345d7dd852f92768027dc5e",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-neon-grid-1080p-extended.jpg",
-      "releaseKey": "free-assets--game-neon-loop--previews--fa08-neon-grid-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa08-neon-grid-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/videos/fa08-neon-grid-vertical-9x16.mp4",
       "releaseKey": "free-assets--game-neon-loop--videos--fa08-neon-grid-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa08-neon-grid-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "霓虹抽象网格 · 9:16 竖版 海报",
-      "titleEn": "Abstract neon grid horizon · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 269276,
-      "sha256": "a30b11c3c856cfe9c6b355a45b49cc9c5e101dd9ad401599873d59c3b72d5408",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/game-neon-loop/previews/fa08-neon-grid-vertical-9x16.jpg",
-      "releaseKey": "free-assets--game-neon-loop--previews--fa08-neon-grid-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa08-neon-grid.mp4": "635f6101802d0817ec79a31ba62e13c1aaf1754b08c2248b33b575c9c0163433",
-    "previews/fa08-neon-grid.jpg": "a127d99675453cc849617d621d2887f22eb22563b82d11409175810c14a22a0c",
     "videos/fa08-particle-tunnel.mp4": "2e2829b25d19393fa01767bdb4c25ec344695b7496bcacb1b5a83eda0d9cbc19",
-    "previews/fa08-particle-tunnel.jpg": "cec994e173e33970d66fd7aaeb649f24d20fa1a7823bb946810ef7b0b0234140",
     "videos/fa08-neon-grid-1080p-extended.mp4": "dd1b50fe51570c8d7d827de4a88a502ffdd5a3014df90b1b2adf111917ec3689",
-    "previews/fa08-neon-grid-1080p-extended.jpg": "12d8dec2533341862f03c37bd9fb60ec5baa4761b345d7dd852f92768027dc5e",
-    "videos/fa08-neon-grid-vertical-9x16.mp4": "3403a8ef36eea1b57fb06cd224ef4f1b964f351829f55e1a0c561915022e8fb8",
-    "previews/fa08-neon-grid-vertical-9x16.jpg": "a30b11c3c856cfe9c6b355a45b49cc9c5e101dd9ad401599873d59c3b72d5408"
+    "videos/fa08-neon-grid-vertical-9x16.mp4": "3403a8ef36eea1b57fb06cd224ef4f1b964f351829f55e1a0c561915022e8fb8"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/game-neon-loop/fa08-neon-grid.jpg",
+      "titleZh": "霓虹抽象网格",
+      "titleEn": "Abstract neon grid horizon",
+      "url": "https://res.tvcn.org/ai-assets/previews/game-neon-loop/fa08-neon-grid.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/game-neon-loop/fa08-particle-tunnel.jpg",
+      "titleZh": "粒子光隧道",
+      "titleEn": "Particle light tunnel",
+      "url": "https://res.tvcn.org/ai-assets/previews/game-neon-loop/fa08-particle-tunnel.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/game-neon-loop/fa08-neon-grid-1080p-extended.jpg",
+      "titleZh": "霓虹抽象网格 · 1080p 延展版",
+      "titleEn": "Abstract neon grid horizon · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/game-neon-loop/fa08-neon-grid-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/game-neon-loop/fa08-neon-grid-vertical-9x16.jpg",
+      "titleZh": "霓虹抽象网格 · 9:16 竖版",
+      "titleEn": "Abstract neon grid horizon · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/game-neon-loop/fa08-neon-grid-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--podcast-abstract-light--videos--fa01-light-waves.mp4"
     },
     {
-      "name": "previews/fa01-light-waves.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "金蓝光斑波动 海报",
-      "titleEn": "Golden-blue light bokeh waves poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 45168,
-      "sha256": "dd38f98a9edd0b925d434136a0c2be5d25f16972b8596193bca81ead605c05aa",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-light-waves.jpg",
-      "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-light-waves.jpg"
-    },
-    {
       "name": "videos/fa01-studio-blur.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290102,
       "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/videos/fa01-studio-blur.mp4",
       "releaseKey": "free-assets--podcast-abstract-light--videos--fa01-studio-blur.mp4"
-    },
-    {
-      "name": "previews/fa01-studio-blur.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "深色演播室虚化背景 海报",
-      "titleEn": "Dark studio defocused background poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 43101,
-      "sha256": "e458a78e755e4c876e59be3dcefa189a0b22530ab16aa1db49f5ced4b47e1664",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-studio-blur.jpg",
-      "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-studio-blur.jpg"
     },
     {
       "name": "videos/fa01-light-waves-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa01-light-waves-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "金蓝光斑波动 · 1080p 延展版 海报",
-      "titleEn": "Golden-blue light bokeh waves · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 150345,
-      "sha256": "c46d98a7eaf4dc0922d4d119bb400b4d7ffeaaaaab867460191beea39010c51b",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-light-waves-1080p-extended.jpg",
-      "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-light-waves-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa01-light-waves-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/videos/fa01-light-waves-vertical-9x16.mp4",
       "releaseKey": "free-assets--podcast-abstract-light--videos--fa01-light-waves-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa01-light-waves-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "金蓝光斑波动 · 9:16 竖版 海报",
-      "titleEn": "Golden-blue light bokeh waves · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 147864,
-      "sha256": "7b9470a0b6b763e6adb46da716e10e4cd1e8fe9b3395e5616596a0c461f6239f",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/podcast-abstract-light/previews/fa01-light-waves-vertical-9x16.jpg",
-      "releaseKey": "free-assets--podcast-abstract-light--previews--fa01-light-waves-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa01-light-waves.mp4": "0fd6446b7042cf8463b7c2a14b19b17682e79e2db861a0ab406c42d31b325fdc",
-    "previews/fa01-light-waves.jpg": "dd38f98a9edd0b925d434136a0c2be5d25f16972b8596193bca81ead605c05aa",
     "videos/fa01-studio-blur.mp4": "6bc29065aa0b75449ac3359f1fcbbcc8c36a95838a5945e9a681ac6645d458e7",
-    "previews/fa01-studio-blur.jpg": "e458a78e755e4c876e59be3dcefa189a0b22530ab16aa1db49f5ced4b47e1664",
     "videos/fa01-light-waves-1080p-extended.mp4": "716f7911c2b2be8a8dc12f2b449f99788da6bf368f9972b1bab0dcc676f836c9",
-    "previews/fa01-light-waves-1080p-extended.jpg": "c46d98a7eaf4dc0922d4d119bb400b4d7ffeaaaaab867460191beea39010c51b",
-    "videos/fa01-light-waves-vertical-9x16.mp4": "275d541f42536553c9b84da98b60ceae82224d373d9dbad2ca992c427d7ec3a5",
-    "previews/fa01-light-waves-vertical-9x16.jpg": "7b9470a0b6b763e6adb46da716e10e4cd1e8fe9b3395e5616596a0c461f6239f"
+    "videos/fa01-light-waves-vertical-9x16.mp4": "275d541f42536553c9b84da98b60ceae82224d373d9dbad2ca992c427d7ec3a5"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/podcast-abstract-light/fa01-light-waves.jpg",
+      "titleZh": "金蓝光斑波动",
+      "titleEn": "Golden-blue light bokeh waves",
+      "url": "https://res.tvcn.org/ai-assets/previews/podcast-abstract-light/fa01-light-waves.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/podcast-abstract-light/fa01-studio-blur.jpg",
+      "titleZh": "深色演播室虚化背景",
+      "titleEn": "Dark studio defocused background",
+      "url": "https://res.tvcn.org/ai-assets/previews/podcast-abstract-light/fa01-studio-blur.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/podcast-abstract-light/fa01-light-waves-1080p-extended.jpg",
+      "titleZh": "金蓝光斑波动 · 1080p 延展版",
+      "titleEn": "Golden-blue light bokeh waves · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/podcast-abstract-light/fa01-light-waves-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/podcast-abstract-light/fa01-light-waves-vertical-9x16.jpg",
+      "titleZh": "金蓝光斑波动 · 9:16 竖版",
+      "titleEn": "Golden-blue light bokeh waves · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/podcast-abstract-light/fa01-light-waves-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

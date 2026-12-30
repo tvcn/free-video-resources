@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-misty-lake.mp4"
     },
     {
-      "name": "previews/fa09-misty-lake.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "晨雾森林湖面 海报",
-      "titleEn": "Misty forest lake at dawn poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 97585,
-      "sha256": "e4f2e362275e8481cee71de977b643ebd18a526f04facdb87473816d8e6d7ad9",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-misty-lake.jpg",
-      "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-misty-lake.jpg"
-    },
-    {
       "name": "videos/fa09-city-morning.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 291102,
       "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/videos/fa09-city-morning.mp4",
       "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-city-morning.mp4"
-    },
-    {
-      "name": "previews/fa09-city-morning.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "城市清晨广场树影 海报",
-      "titleEn": "City morning square and tree shadows poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 206305,
-      "sha256": "ef53cb4633a8a5cb46fd72d6ce27316d1063dfa3916a7fa6c00a1b4d75ca154a",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-city-morning.jpg",
-      "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-city-morning.jpg"
     },
     {
       "name": "videos/fa09-misty-lake-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa09-misty-lake-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "晨雾森林湖面 · 1080p 延展版 海报",
-      "titleEn": "Misty forest lake at dawn · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 241553,
-      "sha256": "68ff721734ead5f489662b82ef5c0e2d13789c1a9dd65b1b4c8fc71cd6c29f75",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-misty-lake-1080p-extended.jpg",
-      "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-misty-lake-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa09-misty-lake-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/videos/fa09-misty-lake-vertical-9x16.mp4",
       "releaseKey": "free-assets--public-good-calm-inserts--videos--fa09-misty-lake-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa09-misty-lake-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "晨雾森林湖面 · 9:16 竖版 海报",
-      "titleEn": "Misty forest lake at dawn · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 172679,
-      "sha256": "24af9630ffa63b6cdcc956810786154483a0c62c954ac0f56e07a34424351d56",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/public-good-calm-inserts/previews/fa09-misty-lake-vertical-9x16.jpg",
-      "releaseKey": "free-assets--public-good-calm-inserts--previews--fa09-misty-lake-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa09-misty-lake.mp4": "0762efd65573a30ced3085bd9ec40fabf654d8da90a832025d5a239832fd625d",
-    "previews/fa09-misty-lake.jpg": "e4f2e362275e8481cee71de977b643ebd18a526f04facdb87473816d8e6d7ad9",
     "videos/fa09-city-morning.mp4": "9a1af5a05a319f4a7e49759694038d80c0a842fd2bb4c852ba53f7560c2fa027",
-    "previews/fa09-city-morning.jpg": "ef53cb4633a8a5cb46fd72d6ce27316d1063dfa3916a7fa6c00a1b4d75ca154a",
     "videos/fa09-misty-lake-1080p-extended.mp4": "cd0b7954c2b3e58e9b32851993cd4506683e3999ef0fec39c4fa6838dcd1aa49",
-    "previews/fa09-misty-lake-1080p-extended.jpg": "68ff721734ead5f489662b82ef5c0e2d13789c1a9dd65b1b4c8fc71cd6c29f75",
-    "videos/fa09-misty-lake-vertical-9x16.mp4": "35b6640a249a0e07c5f00f7a56945e3dcaa5758664d35d677153c6ca65b4bd99",
-    "previews/fa09-misty-lake-vertical-9x16.jpg": "24af9630ffa63b6cdcc956810786154483a0c62c954ac0f56e07a34424351d56"
+    "videos/fa09-misty-lake-vertical-9x16.mp4": "35b6640a249a0e07c5f00f7a56945e3dcaa5758664d35d677153c6ca65b4bd99"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/public-good-calm-inserts/fa09-misty-lake.jpg",
+      "titleZh": "晨雾森林湖面",
+      "titleEn": "Misty forest lake at dawn",
+      "url": "https://res.tvcn.org/ai-assets/previews/public-good-calm-inserts/fa09-misty-lake.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/public-good-calm-inserts/fa09-city-morning.jpg",
+      "titleZh": "城市清晨广场树影",
+      "titleEn": "City morning square and tree shadows",
+      "url": "https://res.tvcn.org/ai-assets/previews/public-good-calm-inserts/fa09-city-morning.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/public-good-calm-inserts/fa09-misty-lake-1080p-extended.jpg",
+      "titleZh": "晨雾森林湖面 · 1080p 延展版",
+      "titleEn": "Misty forest lake at dawn · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/public-good-calm-inserts/fa09-misty-lake-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/public-good-calm-inserts/fa09-misty-lake-vertical-9x16.jpg",
+      "titleZh": "晨雾森林湖面 · 9:16 竖版",
+      "titleEn": "Misty forest lake at dawn · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/public-good-calm-inserts/fa09-misty-lake-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

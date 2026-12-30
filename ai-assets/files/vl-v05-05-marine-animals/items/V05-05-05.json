@@ -94,12 +94,6 @@
         "name": "videos/V05-05-05-master-1080p.mp4",
         "sha256": "c18dc7df518b11df6bd445b5cb28442f2ce55c716b1a00e83cb4ab5bcdc49f52",
         "bytes": 2807038
-      },
-      {
-        "role": "poster",
-        "name": "posters/V05-05-05-poster-1280.jpg",
-        "sha256": "e78139d8a9fa604898c796bcd305caadbe111b66b1c009a170e20abf8f611430",
-        "bytes": 193324
       }
     ]
   },

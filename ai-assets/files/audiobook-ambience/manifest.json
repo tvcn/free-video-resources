@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--audiobook-ambience--videos--fa07-rain-leaves.mp4"
     },
     {
-      "name": "previews/fa07-rain-leaves.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "雨打绿叶 海报",
-      "titleEn": "Rain on green leaves poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 88547,
-      "sha256": "6ab0f3767bd401e632b6f6e896e69ce12f25ba6cdb7e9e4505b0f529a57ea8ab",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-rain-leaves.jpg",
-      "releaseKey": "free-assets--audiobook-ambience--previews--fa07-rain-leaves.jpg"
-    },
-    {
       "name": "videos/fa07-fireplace.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290114,
       "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/videos/fa07-fireplace.mp4",
       "releaseKey": "free-assets--audiobook-ambience--videos--fa07-fireplace.mp4"
-    },
-    {
-      "name": "previews/fa07-fireplace.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "壁炉余烬 海报",
-      "titleEn": "Fireplace embers poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 84177,
-      "sha256": "af5c966333e936330d208d90d5847436acbbd1b17c74e3db0793777c8530276a",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-fireplace.jpg",
-      "releaseKey": "free-assets--audiobook-ambience--previews--fa07-fireplace.jpg"
     },
     {
       "name": "videos/fa07-rain-leaves-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa07-rain-leaves-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "雨打绿叶 · 1080p 延展版 海报",
-      "titleEn": "Rain on green leaves · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 245699,
-      "sha256": "c55828ee5ce810a7e31c00a8859e97834889f753d142b7672f1dc832fb0d0055",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-rain-leaves-1080p-extended.jpg",
-      "releaseKey": "free-assets--audiobook-ambience--previews--fa07-rain-leaves-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa07-rain-leaves-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/videos/fa07-rain-leaves-vertical-9x16.mp4",
       "releaseKey": "free-assets--audiobook-ambience--videos--fa07-rain-leaves-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa07-rain-leaves-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "雨打绿叶 · 9:16 竖版 海报",
-      "titleEn": "Rain on green leaves · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 241666,
-      "sha256": "99ac65cc9c50a902b5d120f2a75ea4b97c53ab83175213e4a8373b9a9a05cff0",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/audiobook-ambience/previews/fa07-rain-leaves-vertical-9x16.jpg",
-      "releaseKey": "free-assets--audiobook-ambience--previews--fa07-rain-leaves-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa07-rain-leaves.mp4": "0cdf8b9e122e08a2c835b4cd67de4077fec045514bf33a2fe0b2c5174269c43d",
-    "previews/fa07-rain-leaves.jpg": "6ab0f3767bd401e632b6f6e896e69ce12f25ba6cdb7e9e4505b0f529a57ea8ab",
     "videos/fa07-fireplace.mp4": "8bdc2a54be66918e07c24acb1e7d452d4a0aef947bfbb19c263a9a237a6068b1",
-    "previews/fa07-fireplace.jpg": "af5c966333e936330d208d90d5847436acbbd1b17c74e3db0793777c8530276a",
     "videos/fa07-rain-leaves-1080p-extended.mp4": "69d3ea21f9cd463c9ec7d2b45675d7ea5ae7c0489449ad23d42938329067095a",
-    "previews/fa07-rain-leaves-1080p-extended.jpg": "c55828ee5ce810a7e31c00a8859e97834889f753d142b7672f1dc832fb0d0055",
-    "videos/fa07-rain-leaves-vertical-9x16.mp4": "a7826978788fc29e32a1c462ee38b49cc5390995a588de33bcc6ecc7a5fa9edb",
-    "previews/fa07-rain-leaves-vertical-9x16.jpg": "99ac65cc9c50a902b5d120f2a75ea4b97c53ab83175213e4a8373b9a9a05cff0"
+    "videos/fa07-rain-leaves-vertical-9x16.mp4": "a7826978788fc29e32a1c462ee38b49cc5390995a588de33bcc6ecc7a5fa9edb"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/audiobook-ambience/fa07-rain-leaves.jpg",
+      "titleZh": "雨打绿叶",
+      "titleEn": "Rain on green leaves",
+      "url": "https://res.tvcn.org/ai-assets/previews/audiobook-ambience/fa07-rain-leaves.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/audiobook-ambience/fa07-fireplace.jpg",
+      "titleZh": "壁炉余烬",
+      "titleEn": "Fireplace embers",
+      "url": "https://res.tvcn.org/ai-assets/previews/audiobook-ambience/fa07-fireplace.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/audiobook-ambience/fa07-rain-leaves-1080p-extended.jpg",
+      "titleZh": "雨打绿叶 · 1080p 延展版",
+      "titleEn": "Rain on green leaves · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/audiobook-ambience/fa07-rain-leaves-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/audiobook-ambience/fa07-rain-leaves-vertical-9x16.jpg",
+      "titleZh": "雨打绿叶 · 9:16 竖版",
+      "titleEn": "Rain on green leaves · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/audiobook-ambience/fa07-rain-leaves-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

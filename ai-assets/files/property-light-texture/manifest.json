@@ -43,19 +43,6 @@
       "releaseKey": "free-assets--property-light-texture--videos--fa06-curtain-light.mp4"
     },
     {
-      "name": "previews/fa06-curtain-light.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "窗纱日光 海报",
-      "titleEn": "Sunlight through sheer curtain poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 63068,
-      "sha256": "1368466940df147e3c0067fe422b45574131548941a24e6fb7698579fca6d735",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-curtain-light.jpg",
-      "releaseKey": "free-assets--property-light-texture--previews--fa06-curtain-light.jpg"
-    },
-    {
       "name": "videos/fa06-wood-stone.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -75,19 +62,6 @@
       "seed": 290112,
       "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/videos/fa06-wood-stone.mp4",
       "releaseKey": "free-assets--property-light-texture--videos--fa06-wood-stone.mp4"
-    },
-    {
-      "name": "previews/fa06-wood-stone.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "木石材质光影 海报",
-      "titleEn": "Wood and stone texture light poster",
-      "spec": "1280×720 JPEG preview",
-      "bytes": 82060,
-      "sha256": "3528b386f42f1e8a3e68733e966fbc87d958dcc25174f98c97acf0df394ab9b1",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-wood-stone.jpg",
-      "releaseKey": "free-assets--property-light-texture--previews--fa06-wood-stone.jpg"
     },
     {
       "name": "videos/fa06-curtain-light-1080p-extended.mp4",
@@ -112,22 +86,6 @@
       "upgrade": "FA-upscale-v1.1"
     },
     {
-      "name": "previews/fa06-curtain-light-1080p-extended.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "窗纱日光 · 1080p 延展版 海报",
-      "titleEn": "Sunlight through sheer curtain · 1080p extended poster",
-      "spec": "1920×1080 JPEG poster",
-      "width": 1920,
-      "height": 1080,
-      "bytes": 187645,
-      "sha256": "46c31ebd9738a9f25add9681f98e238c2c207686724de6fe83ced98affecc39e",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-curtain-light-1080p-extended.jpg",
-      "releaseKey": "free-assets--property-light-texture--previews--fa06-curtain-light-1080p-extended.jpg",
-      "upgrade": "FA-upscale-v1.1"
-    },
-    {
       "name": "videos/fa06-curtain-light-vertical-9x16.mp4",
       "role": "video",
       "type": "video/mp4",
@@ -148,33 +106,43 @@
       "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/videos/fa06-curtain-light-vertical-9x16.mp4",
       "releaseKey": "free-assets--property-light-texture--videos--fa06-curtain-light-vertical-9x16.mp4",
       "upgrade": "FA-upscale-v1.1"
-    },
-    {
-      "name": "previews/fa06-curtain-light-vertical-9x16.jpg",
-      "role": "poster",
-      "type": "image/jpeg",
-      "titleZh": "窗纱日光 · 9:16 竖版 海报",
-      "titleEn": "Sunlight through sheer curtain · 9:16 vertical poster",
-      "spec": "1080×1920 JPEG poster",
-      "width": 1080,
-      "height": 1920,
-      "bytes": 195589,
-      "sha256": "7672410af52043bc45785aaea871442ccb29e942116a68f812397d35fc3bd88a",
-      "model": "Qwen-Image 2512",
-      "url": "https://res.tvcn.org/ai-assets/files/property-light-texture/previews/fa06-curtain-light-vertical-9x16.jpg",
-      "releaseKey": "free-assets--property-light-texture--previews--fa06-curtain-light-vertical-9x16.jpg",
-      "upgrade": "FA-upscale-v1.1"
     }
   ],
   "checksums": {
     "videos/fa06-curtain-light.mp4": "60f00399a5a3fb11d2f85af741021429acdde360a8174ffd536206a4afc7b8ae",
-    "previews/fa06-curtain-light.jpg": "1368466940df147e3c0067fe422b45574131548941a24e6fb7698579fca6d735",
     "videos/fa06-wood-stone.mp4": "187e3ee720b9382f6846cd753b199fe9191be3a76c56b0f42b11ce4183947d29",
-    "previews/fa06-wood-stone.jpg": "3528b386f42f1e8a3e68733e966fbc87d958dcc25174f98c97acf0df394ab9b1",
     "videos/fa06-curtain-light-1080p-extended.mp4": "94a9559d95ca6d36b9fd64d8f58eca244056acf4ddb50fc87aa40c8c5b69a422",
-    "previews/fa06-curtain-light-1080p-extended.jpg": "46c31ebd9738a9f25add9681f98e238c2c207686724de6fe83ced98affecc39e",
-    "videos/fa06-curtain-light-vertical-9x16.mp4": "9d25ca20b7f030f3ec23cddbfcee8abeb06b7c553b7f4d5bc83752526dbb99e0",
-    "previews/fa06-curtain-light-vertical-9x16.jpg": "7672410af52043bc45785aaea871442ccb29e942116a68f812397d35fc3bd88a"
+    "videos/fa06-curtain-light-vertical-9x16.mp4": "9d25ca20b7f030f3ec23cddbfcee8abeb06b7c553b7f4d5bc83752526dbb99e0"
   },
-  "upgradedAt": "2026-12-29"
+  "upgradedAt": "2026-12-29",
+  "previews": [
+    {
+      "name": "previews/property-light-texture/fa06-curtain-light.jpg",
+      "titleZh": "窗纱日光",
+      "titleEn": "Sunlight through sheer curtain",
+      "url": "https://res.tvcn.org/ai-assets/previews/property-light-texture/fa06-curtain-light.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/property-light-texture/fa06-wood-stone.jpg",
+      "titleZh": "木石材质光影",
+      "titleEn": "Wood and stone texture light",
+      "url": "https://res.tvcn.org/ai-assets/previews/property-light-texture/fa06-wood-stone.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/property-light-texture/fa06-curtain-light-1080p-extended.jpg",
+      "titleZh": "窗纱日光 · 1080p 延展版",
+      "titleEn": "Sunlight through sheer curtain · 1080p extended",
+      "url": "https://res.tvcn.org/ai-assets/previews/property-light-texture/fa06-curtain-light-1080p-extended.jpg",
+      "uiOnly": true
+    },
+    {
+      "name": "previews/property-light-texture/fa06-curtain-light-vertical-9x16.jpg",
+      "titleZh": "窗纱日光 · 9:16 竖版",
+      "titleEn": "Sunlight through sheer curtain · 9:16 vertical",
+      "url": "https://res.tvcn.org/ai-assets/previews/property-light-texture/fa06-curtain-light-vertical-9x16.jpg",
+      "uiOnly": true
+    }
+  ]
 }

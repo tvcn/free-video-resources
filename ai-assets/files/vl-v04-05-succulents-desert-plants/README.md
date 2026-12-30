@@ -9,7 +9,7 @@
 
 4 条 1080p 无音轨母镜（6–8 秒、24fps、H.264，含 2 条原生竖版 9:16，3 张色板/条），覆盖「多肉、仙人掌与旱生」全部 4 个原子母题。Qwen-Image 2512 零条件模型生成关键帧，FFmpeg 2.5D 缓慢推拉/平移，无人物、无文字、无品牌、无音轨；并非视频扩散生成。
 
-每条母镜均含 1920×1080 母带、1280×720 海报、480×270 WebP 小缩略图、单条 JSON 元数据与 5 色色板；母镜带完整 prompt / 负向 prompt / seed / workflow 记录，可复现。所有素材按 **CC BY 4.0** 提供：可免费商用、改编与再分发，但必须署名 TVCN、附许可链接并注明是否修改。
+每条母镜均含 1920×1080 母带 MP4（部分附原生 9:16 竖版 MP4）、单条 JSON 元数据与 5 色色板；母镜带完整 prompt / 负向 prompt / seed / workflow 记录，可复现。所有视频素材按 **CC BY 4.0** 提供：可免费商用、改编与再分发，但必须署名 TVCN、附许可链接并注明是否修改。站内封面缩略图仅用于预览，不在包内、不提供下载。
 
 **推荐署名（包）**：“多肉、仙人掌与旱生 · 植物、森林与花卉” by TVCN（https://res.tvcn.org/ai-assets/vl-v04-05-succulents-desert-plants/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。
 
@@ -19,7 +19,7 @@
 
 4 silent 1080p master clips (6–8s, 24fps, H.264; including 2 native 9:16 vertical cuts; 5-colour palette per clip) covering all 4 motifs of “Succulents & desert plants”. Keyframes generated with zero-condition Qwen-Image 2512 and motion added with FFmpeg 2.5D slow push/pan; no people, text, brands or audio; not video-diffusion output.
 
-Every clip ships with a 1920×1080 master MP4, 1280×720 poster JPG, 480×270 WebP thumbnail, per-clip JSON metadata and a five-colour palette; each master records the full prompt, negative prompt, seed and workflow ID for reproduction. All files are licensed **CC BY 4.0** (free for commercial use, adaptation and redistribution with credit, licence link and change notice).
+Every clip ships with a 1920×1080 master MP4 (some with a native 9:16 vertical MP4), per-clip JSON metadata and a five-colour palette; each master records the full prompt, negative prompt, seed and workflow ID for reproduction. All video files are licensed **CC BY 4.0** (free for commercial use, adaptation and redistribution with credit, licence link and change notice). Website cover thumbnails are preview-only: they are not included in the pack and are not offered for download.
 
 **Pack attribution**: "Succulents & desert plants — Plants, forests & flowers" by TVCN (https://res.tvcn.org/ai-assets/vl-v04-05-succulents-desert-plants/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), AI-generated, changes were made (if applicable).
 
