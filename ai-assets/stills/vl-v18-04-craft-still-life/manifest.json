@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V18-04",
+  "packSlug": "vl-v18-04-craft-still-life",
+  "titleZh": "手艺与日常静物 · 人文生活、节庆与文化意象",
+  "titleEn": "Craft still life — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V18-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-04-01",
+      "clipSlug": "v18-04-01-ceramics-and-dried-flowers",
+      "titleZh": "陶器与干花 · 源关键帧（横版）",
+      "titleEn": "Ceramics and dried flowers · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1195910,
+      "sha256": "ebccce574e1bc0aa9dfd0c682152ab08212d80c82c12fbf32dd84cf123cf7ffe",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-04-craft-still-life/keyframes/V18-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ceramics and dried flowers, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278948,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-04-02",
+      "clipSlug": "v18-04-02-handmade-paper-and-seal",
+      "titleZh": "手工纸与印章 · 源关键帧（横版）",
+      "titleEn": "Handmade paper and seal · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 944792,
+      "sha256": "988243292d4b69ec71dc7467eb6199b2e7bdf489a48ab68507a82108a264bac2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-04-craft-still-life/keyframes/V18-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of handmade paper and seal, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278988,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-04-03",
+      "clipSlug": "v18-04-03-vintage-camera-and-film",
+      "titleZh": "复古相机与胶片 · 源关键帧（横版）",
+      "titleEn": "Vintage camera and film · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1150383,
+      "sha256": "bb81d241433b744ca95e25529258078ea189135cb0408414b3ff440cb76190c3",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-04-craft-still-life/keyframes/V18-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of an unbranded vintage film camera with a worn leather strap, a few rolls of 35mm film and lens caps arranged on a sunlit wooden desk, warm window light, no logo, no brand name, no readable text, no letters, no people, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279028,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V18-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-04-04",
+      "clipSlug": "v18-04-04-tea-set-and-tea-liquor",
+      "titleZh": "茶具与茶汤 · 源关键帧（横版）",
+      "titleEn": "Tea set and tea liquor · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1007896,
+      "sha256": "5388013b5dd522bf9dd9ee8f1be053b698962e333dafcfc454e82ed73583b0e3",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-04-craft-still-life/keyframes/V18-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tea set and tea liquor, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279068,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-04-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-04-05",
+      "clipSlug": "v18-04-05-woven-basket-and-textiles",
+      "titleZh": "编织篮与织物 · 源关键帧（横版）",
+      "titleEn": "Woven basket and textiles · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1226586,
+      "sha256": "3c5780772e4fcfaadeac1e7d3391b5950263e65cd2da86c7e28703aaf05da9d4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-04-craft-still-life/keyframes/V18-04-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-04-craft-still-life--keyframes--V18-04-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-04-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-04-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of woven basket and textiles, tasteful still life, artisanal objects, soft window light, clean background, no text or labels, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279108,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

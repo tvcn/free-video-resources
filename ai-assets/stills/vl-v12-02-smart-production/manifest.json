@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V12-02",
+  "packSlug": "vl-v12-02-smart-production",
+  "titleZh": "智能产线 · 工业、能源与制造",
+  "titleEn": "Smart production — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V12-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-02-01",
+      "clipSlug": "v12-02-01-robotic-arm-welding",
+      "titleZh": "机械臂焊接 · 源关键帧（横版）",
+      "titleEn": "Robotic arm welding · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1281375,
+      "sha256": "95c839f770c68f305303c32ba8700b1687b63829f654fd3489520bfdf5c87679",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-02-smart-production/keyframes/V12-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-02-smart-production--keyframes--V12-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production--keyframes--V12-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of robotic arm welding, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273620,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-02-02",
+      "clipSlug": "v12-02-02-automated-assembly-line",
+      "titleZh": "自动化流水线 · 源关键帧（横版）",
+      "titleEn": "Automated assembly line · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1378554,
+      "sha256": "8d411adf6bffb31f1c1e4aca0980ab891a04bc753c565c6d396824f6e1780ece",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-02-smart-production/keyframes/V12-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-02-smart-production--keyframes--V12-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production--keyframes--V12-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of automated assembly line, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273660,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-02-03",
+      "clipSlug": "v12-02-03-logistics-sorting-center",
+      "titleZh": "物流分拣中心 · 源关键帧（横版）",
+      "titleEn": "Logistics sorting center · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1226359,
+      "sha256": "dd7696e07fbf2dd55c14a3cb5327e39e5c4a32656cb2fafa24f95586426c74ed",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-02-smart-production/keyframes/V12-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-02-smart-production--keyframes--V12-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production--keyframes--V12-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of logistics sorting center, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273700,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-02-04",
+      "clipSlug": "v12-02-04-laser-cutting-sparks",
+      "titleZh": "激光切割火花 · 源关键帧（横版）",
+      "titleEn": "Laser cutting sparks · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1206553,
+      "sha256": "839a4ccfbcca2592b8dc02bd6b834f0209dbfe45c4e04945699372df7ce0b074",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-02-smart-production/keyframes/V12-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-02-smart-production--keyframes--V12-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production--keyframes--V12-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of laser cutting sparks, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273740,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-02-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-02-05",
+      "clipSlug": "v12-02-05-cleanroom-workshop",
+      "titleZh": "无尘车间 · 源关键帧（横版）",
+      "titleEn": "Cleanroom workshop · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1167428,
+      "sha256": "1eff4d0f559e1c434593b4d196a7abd919b5398f86e5a4cd9256b3d776b29e51",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-02-smart-production/keyframes/V12-02-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-02-smart-production--keyframes--V12-02-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-02-smart-production--keyframes--V12-02-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-02-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-02-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of cleanroom workshop, clean high-tech factory, precise machinery, cool metallic tones, no readable displays or logos, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273780,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

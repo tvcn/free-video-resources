@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V09-03",
+  "packSlug": "vl-v09-03-interiors",
+  "titleZh": "内部空间 · 建筑与室内空间",
+  "titleEn": "Interiors — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V09-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-03-01",
+      "clipSlug": "v09-03-01-empty-library-interior",
+      "titleZh": "空图书馆 · 源关键帧（横版）",
+      "titleEn": "Empty library interior · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1122558,
+      "sha256": "b530077dd26e42b7395d9eba1f60359a63b934060da9d4be7830ea1b95b0df31",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-03-interiors/keyframes/V09-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-03-interiors--keyframes--V09-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-03-interiors--keyframes--V09-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty library interior, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271178,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-03-02",
+      "clipSlug": "v09-03-02-empty-theater-and-concert-hall",
+      "titleZh": "空剧场音乐厅 · 源关键帧（横版）",
+      "titleEn": "Empty theater and concert hall · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1160459,
+      "sha256": "f2406125077e9769c43cd245295ab41122195527ffa5970b06a9a11271c1a45d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-03-interiors/keyframes/V09-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-03-interiors--keyframes--V09-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-03-interiors--keyframes--V09-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty theater and concert hall, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271218,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-03-03",
+      "clipSlug": "v09-03-03-empty-museum-gallery",
+      "titleZh": "空博物馆展厅 · 源关键帧（横版）",
+      "titleEn": "Empty museum gallery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 989210,
+      "sha256": "a97e6f390e73bbe293d51b07cc79f9595b67fc905cd8bc13cfaf478affa8d707",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-03-interiors/keyframes/V09-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-03-interiors--keyframes--V09-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-03-interiors--keyframes--V09-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty museum gallery, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271258,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-03-04",
+      "clipSlug": "v09-03-04-tall-atrium-lobby",
+      "titleZh": "高挑大堂 · 源关键帧（横版）",
+      "titleEn": "Tall atrium lobby · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1165563,
+      "sha256": "bbce6e49a517ecb44028680f274af447f0a7375dd8c7437ee3e6887a6c2d235d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-03-interiors/keyframes/V09-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-03-interiors--keyframes--V09-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-03-interiors--keyframes--V09-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tall atrium lobby, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271298,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-03-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-03-05",
+      "clipSlug": "v09-03-05-spiral-staircase",
+      "titleZh": "旋转楼梯 · 源关键帧（横版）",
+      "titleEn": "Spiral staircase · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1029705,
+      "sha256": "6f59e87d746461f2c59473d45bc284c75c08280d90c479465a965a438cc0fb00",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-03-interiors/keyframes/V09-03-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-03-interiors--keyframes--V09-03-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-03-interiors--keyframes--V09-03-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-03-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-03-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of spiral staircase, empty architectural interior, elegant natural light, clean composition, no text or people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271338,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V20-04",
+  "packSlug": "vl-v20-04-heritage-moods",
+  "titleZh": "历史氛围 · 历史遗迹与遗产意象",
+  "titleEn": "Heritage moods — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 3,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V20-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-04-01",
+      "clipSlug": "v20-04-01-ancient-city-wall-in-morning-mist",
+      "titleZh": "晨雾古城墙 · 源关键帧（横版）",
+      "titleEn": "Ancient city wall in morning mist · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1257787,
+      "sha256": "e2b3c312a626a720a173272300ff336bec12f253a2c8abb2c155e138fc037088",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-04-heritage-moods/keyframes/V20-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-04-heritage-moods--keyframes--V20-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-04-heritage-moods--keyframes--V20-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ancient city wall in morning mist, poetic historical atmosphere, weathered architecture in mist or sunset, no people, no flags or political symbols, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280428,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-04-02",
+      "clipSlug": "v20-04-02-snow-on-heritage-eaves",
+      "titleZh": "雪落古建屋檐 · 源关键帧（横版）",
+      "titleEn": "Snow on heritage eaves · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1147973,
+      "sha256": "084f095981b34b589e59f2446c92d13798f5b7b6e2e0ed7671577419895bdba4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-04-heritage-moods/keyframes/V20-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-04-heritage-moods--keyframes--V20-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-04-heritage-moods--keyframes--V20-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snow on heritage eaves, poetic historical atmosphere, weathered architecture in mist or sunset, no people, no flags or political symbols, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280468,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-04-03",
+      "clipSlug": "v20-04-03-sunset-over-an-old-ferry-crossing",
+      "titleZh": "夕阳古渡口 · 源关键帧（横版）",
+      "titleEn": "Sunset over an old ferry crossing · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1318237,
+      "sha256": "a4db630e2ac3e349f0a223712d4f09dec0545a39797814503c28cec9e181dfa8",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-04-heritage-moods/keyframes/V20-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-04-heritage-moods--keyframes--V20-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-04-heritage-moods--keyframes--V20-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sunset over an old ferry crossing, poetic historical atmosphere, weathered architecture in mist or sunset, no people, no flags or political symbols, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280508,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

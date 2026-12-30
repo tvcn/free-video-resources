@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V05-06",
+  "packSlug": "vl-v05-06-reptiles-amphibians",
+  "titleZh": "爬行与两栖 · 动物与野生生态",
+  "titleEn": "Reptiles & amphibians — Animals & wildlife",
+  "wave": "W2",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V05-06-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V05-06-01",
+      "clipSlug": "v05-06-01-chameleon",
+      "titleZh": "变色龙 · 源关键帧（横版）",
+      "titleEn": "Chameleon · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1357954,
+      "sha256": "f3d1bbb5fddb516f06bf9c1b3880962522ae20f52066d9928a2d96a2f9106b80",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v05-06-reptiles-amphibians/keyframes/V05-06-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V05-06-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V05-06-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of chameleon, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 267293,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V05-06-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V05-06-02",
+      "clipSlug": "v05-06-02-lizard",
+      "titleZh": "蜥蜴 · 源关键帧（横版）",
+      "titleEn": "Lizard · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1305894,
+      "sha256": "1eef3d6e7025ef527f8c3e1c88a137e3f4e818144e1742523734c7c10c49426a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v05-06-reptiles-amphibians/keyframes/V05-06-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V05-06-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V05-06-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of lizard, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 267333,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V05-06-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V05-06-03",
+      "clipSlug": "v05-06-03-snake",
+      "titleZh": "蛇 · 源关键帧（横版）",
+      "titleEn": "Snake · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1222256,
+      "sha256": "e2777312ea5d15522b01e731bbfe3e2ddbb531474b15c09a18143e151aa2efa1",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v05-06-reptiles-amphibians/keyframes/V05-06-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V05-06-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V05-06-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snake, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 267373,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V05-06-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V05-06-04",
+      "clipSlug": "v05-06-04-frog",
+      "titleZh": "青蛙 · 源关键帧（横版）",
+      "titleEn": "Frog · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1278798,
+      "sha256": "8ae72f9d90a0e13e368439ed46ec8f0b51ef749531a794c83b029baba045ee92",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v05-06-reptiles-amphibians/keyframes/V05-06-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V05-06-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V05-06-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of frog, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 267413,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V05-06-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V05-06-05",
+      "clipSlug": "v05-06-05-crocodile",
+      "titleZh": "鳄鱼 · 源关键帧（横版）",
+      "titleEn": "Crocodile · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1410761,
+      "sha256": "2b3b96308e2e82422f5736df5a86322eacf64eaf901bae3a2ed23455885814a5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v05-06-reptiles-amphibians/keyframes/V05-06-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v05-06-reptiles-amphibians--keyframes--V05-06-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V05-06-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V05-06-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of crocodile, macro wildlife photography, detailed scales or skin, natural habitat, shallow depth of field, wildlife documentary photography, natural habitat, realistic animal anatomy, soft telephoto background, natural daylight. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 267453,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

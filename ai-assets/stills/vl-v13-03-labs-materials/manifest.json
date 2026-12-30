@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V13-03",
+  "packSlug": "vl-v13-03-labs-materials",
+  "titleZh": "实验室与未来材料 · 科技、网络与未来",
+  "titleEn": "Labs & future materials — Tech, networks & future",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V13-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-03-01",
+      "clipSlug": "v13-03-01-empty-microscopy-laboratory",
+      "titleZh": "空显微镜实验室 · 源关键帧（横版）",
+      "titleEn": "Empty microscopy laboratory · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1210772,
+      "sha256": "83350fc6146c80a10d716c2feee90ac303d1c4ccb50de842b651c5459e09c4d3",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-03-labs-materials/keyframes/V13-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty microscopy laboratory, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274545,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-03-02",
+      "clipSlug": "v13-03-02-clean-laboratory",
+      "titleZh": "洁净实验室 · 源关键帧（横版）",
+      "titleEn": "Clean laboratory · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1124730,
+      "sha256": "97ac59949cad1830533fae95044567cf70d71061691d0f03ac784d1f0701bac1",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-03-labs-materials/keyframes/V13-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of clean laboratory, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274585,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-03-03",
+      "clipSlug": "v13-03-03-liquid-metal-flow",
+      "titleZh": "液态金属流动 · 源关键帧（横版）",
+      "titleEn": "Liquid metal flow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1173559,
+      "sha256": "1286440283f568ea4976e6390d78ee5f3fdcddac31307e62a585f8d0037b1789",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-03-labs-materials/keyframes/V13-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of liquid metal flow, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274625,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-03-04",
+      "clipSlug": "v13-03-04-flexible-transparent-screen-bending",
+      "titleZh": "透明柔性屏弯折 · 源关键帧（横版）",
+      "titleEn": "Flexible transparent screen bending · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1078262,
+      "sha256": "affc1e54a8d7dc190b4c4db8b587bb1d32b322bb054a676443a67454f70d2dc2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-03-labs-materials/keyframes/V13-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of flexible transparent screen bending, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274665,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-03-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-03-05",
+      "clipSlug": "v13-03-05-luminescent-material-lattice",
+      "titleZh": "发光材料晶格 · 源关键帧（横版）",
+      "titleEn": "Luminescent material lattice · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1337686,
+      "sha256": "40b1c40d70a78a5184979116393e5e56ac60c04c12c423115509dd201b3d246c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-03-labs-materials/keyframes/V13-03-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-03-labs-materials--keyframes--V13-03-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-03-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-03-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of luminescent material lattice, clean modern laboratory or material detail, no readable labels, soft scientific lighting, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274705,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

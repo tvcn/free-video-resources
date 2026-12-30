@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V02-02",
+  "packSlug": "vl-v02-02-canyons-cliffs",
+  "titleZh": "峡谷与岩壁 · 山岳与陆地形貌",
+  "titleEn": "Canyons & cliffs — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V02-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-02-01",
+      "clipSlug": "v02-02-01-grand-canyon-vista",
+      "titleZh": "大峡谷 · 源关键帧（横版）",
+      "titleEn": "Grand canyon vista · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1673121,
+      "sha256": "682131d426b4da404b6bc1d74813e7584e124c2e27852c7c3a819d3db87bad57",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-02-canyons-cliffs/keyframes/V02-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of grand canyon vista, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262594,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-02-02",
+      "clipSlug": "v02-02-02-narrow-slot-canyon",
+      "titleZh": "一线天峡谷 · 源关键帧（横版）",
+      "titleEn": "Narrow slot canyon · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1786849,
+      "sha256": "e9031edc6880713c02bf36e78ead8d0822962ecba6ee2fa839334803c8c3bcf9",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-02-canyons-cliffs/keyframes/V02-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of narrow slot canyon, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262634,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-02-03",
+      "clipSlug": "v02-02-03-sheer-red-rock-cliff",
+      "titleZh": "红色岩壁 · 源关键帧（横版）",
+      "titleEn": "Sheer red rock cliff · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1740764,
+      "sha256": "6eb2f8f343835e9aed3b5baef7213aa95e3ce92ac7c9274ed6082cc7610078ff",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-02-canyons-cliffs/keyframes/V02-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sheer red rock cliff, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262674,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-02-04",
+      "clipSlug": "v02-02-04-inland-high-cliff-face",
+      "titleZh": "内陆悬崖 · 源关键帧（横版）",
+      "titleEn": "Inland high cliff face · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1736435,
+      "sha256": "403c3cf336b87c8041aaf596efd62971fabdf1312cc27b0038cffa7035d9926a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-02-canyons-cliffs/keyframes/V02-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of inland high cliff face, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262714,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-02-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-02-05",
+      "clipSlug": "v02-02-05-yardang-wind-eroded-landforms",
+      "titleZh": "雅丹风蚀地貌 · 源关键帧（横版）",
+      "titleEn": "Yardang wind-eroded landforms · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1617999,
+      "sha256": "43b3ed39f5115e3b3f095690d43a75b99a19b6a5a163a6426b32761f897b4a2a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-02-canyons-cliffs/keyframes/V02-02-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-02-canyons-cliffs--keyframes--V02-02-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-02-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-02-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of yardang wind-eroded landforms, dramatic canyon walls, layered rock strata, warm earth tones, wide sweeping view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262754,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V18-02",
+  "packSlug": "vl-v18-02-festivals-folk",
+  "titleZh": "节庆与民俗意象 · 人文生活、节庆与文化意象",
+  "titleEn": "Festivals & folk imagery — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V18-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-02-01",
+      "clipSlug": "v18-02-01-red-lanterns-at-night",
+      "titleZh": "红灯笼夜景 · 源关键帧（横版）",
+      "titleEn": "Red lanterns at night · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1146662,
+      "sha256": "00b9c983a1e0ca3187b72522873c9a8492cb72fc36b6248177f0b89581572374",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-02-festivals-folk/keyframes/V18-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of red lanterns at night, festive atmosphere, warm lantern light or fireworks, no text, no political or religious symbols, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278578,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-02-02",
+      "clipSlug": "v18-02-02-fireworks-in-the-night-sky",
+      "titleZh": "烟花夜空 · 源关键帧（横版）",
+      "titleEn": "Fireworks in the night sky · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1377001,
+      "sha256": "1040fb68ef326f7fc00da43403447ec5e4423dbe12db32149b7fed7caae94c54",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-02-festivals-folk/keyframes/V18-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of fireworks in the night sky, festive atmosphere, warm lantern light or fireworks, no text, no political or religious symbols, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278618,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-02-03",
+      "clipSlug": "v18-02-03-dragon-boat-race-distant-view",
+      "titleZh": "端午龙舟远景 · 源关键帧（横版）",
+      "titleEn": "Dragon boat race distant view · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1350810,
+      "sha256": "04c41505094f7018c6a243e86f0bec386b530c5ab7a4136a3c8a532916e40ad2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-02-festivals-folk/keyframes/V18-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of dragon boat race distant view, festive atmosphere, warm lantern light or fireworks, no text, no political or religious symbols, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278658,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-02-04",
+      "clipSlug": "v18-02-04-mid-autumn-moon-and-tea-table",
+      "titleZh": "中秋月亮茶席 · 源关键帧（横版）",
+      "titleEn": "Mid-Autumn moon and tea table · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1142218,
+      "sha256": "bb7fa15ea853ddfc22d2c335f9a6a11154a92c274c3fd6d165c216239a22d86a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-02-festivals-folk/keyframes/V18-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of mid-Autumn moon and tea table, festive atmosphere, warm lantern light or fireworks, no text, no political or religious symbols, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278698,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-02-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-02-05",
+      "clipSlug": "v18-02-05-winter-holiday-lights",
+      "titleZh": "冬季节日灯饰 · 源关键帧（横版）",
+      "titleEn": "Winter holiday lights · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1298090,
+      "sha256": "c6a50868f6b87283f99f5863fe1d3a8b8ebfb95c6fd1613d2d1b4847432b40f0",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-02-festivals-folk/keyframes/V18-02-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-02-festivals-folk--keyframes--V18-02-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-02-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-02-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of winter holiday lights, festive atmosphere, warm lantern light or fireworks, no text, no political or religious symbols, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278738,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

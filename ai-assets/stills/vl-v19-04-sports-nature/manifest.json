@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V19-04",
+  "packSlug": "vl-v19-04-sports-nature",
+  "titleZh": "运动与自然 · 运动、场地与活力",
+  "titleEn": "Sports & nature — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V19-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-04-01",
+      "clipSlug": "v19-04-01-skate-park",
+      "titleZh": "滑板公园 · 源关键帧（横版）",
+      "titleEn": "Skate park · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1340077,
+      "sha256": "3bcf52c030746235934b9b5d23906605b0f8a288b39cc1d21fa78e1f01d99728",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-04-sports-nature/keyframes/V19-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of skate park, outdoor sporting environment in nature, wide view, no people or tiny distant silhouettes, no text, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279799,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-04-02",
+      "clipSlug": "v19-04-02-kitesurfing-sea",
+      "titleZh": "风筝冲浪海面 · 源关键帧（横版）",
+      "titleEn": "Kitesurfing sea · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1180231,
+      "sha256": "2b8a38602d0ec12b03d3c2b8a8981680276a74e9d33a453080a973bdb8eaf603",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-04-sports-nature/keyframes/V19-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of kitesurfing sea, outdoor sporting environment in nature, wide view, no people or tiny distant silhouettes, no text, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279839,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-04-03",
+      "clipSlug": "v19-04-03-empty-hiking-trail",
+      "titleZh": "徒步山径空镜 · 源关键帧（横版）",
+      "titleEn": "Empty hiking trail · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1625468,
+      "sha256": "bd05f4ff18cea61e17d2e8b41d1f33df6a1eb1f244b738b3137ec9da2b2b50d0",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-04-sports-nature/keyframes/V19-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty hiking trail, outdoor sporting environment in nature, wide view, no people or tiny distant silhouettes, no text, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279879,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-04-04",
+      "clipSlug": "v19-04-04-marathon-finish-arch",
+      "titleZh": "马拉松终点拱门 · 源关键帧（横版）",
+      "titleEn": "Marathon finish arch · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1257100,
+      "sha256": "b4fb4358ef00a1eaf7fc71d3cc85d984a9a8059f35b536277a84df7b32f6783f",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-04-sports-nature/keyframes/V19-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-04-sports-nature--keyframes--V19-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of marathon finish arch, outdoor sporting environment in nature, wide view, no people or tiny distant silhouettes, no text, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279919,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

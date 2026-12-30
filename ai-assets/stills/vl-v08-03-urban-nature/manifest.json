@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V08-03",
+  "packSlug": "vl-v08-03-urban-nature",
+  "titleZh": "城市自然 · 城市与聚落",
+  "titleEn": "Urban nature — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V08-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-03-01",
+      "clipSlug": "v08-03-01-city-park-in-autumn",
+      "titleZh": "城市公园秋色 · 源关键帧（横版）",
+      "titleEn": "City park in autumn · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1738713,
+      "sha256": "f5d07d041c46517fcde2abe918bff0c5feb82950a1c2c764891b960b9383a62e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-03-urban-nature/keyframes/V08-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of city park in autumn, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270142,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-03-02",
+      "clipSlug": "v08-03-02-river-flowing-through-a-city",
+      "titleZh": "城市河流穿城 · 源关键帧（横版）",
+      "titleEn": "River flowing through a city · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1514612,
+      "sha256": "00d03ea9ba4f2432f03423bf3e0e8f5789871ae07906ef574d6ee2ff48e058c4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-03-urban-nature/keyframes/V08-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of river flowing through a city, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270182,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-03-03",
+      "clipSlug": "v08-03-03-tree-shadows-on-a-city-street",
+      "titleZh": "树影街道 · 源关键帧（横版）",
+      "titleEn": "Tree shadows on a city street · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1548035,
+      "sha256": "e95fa3a99ab1bf76a8eb81eaf130480b87baf958f7f463bee9137c0564d28949",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-03-urban-nature/keyframes/V08-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tree shadows on a city street, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270222,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-03-04",
+      "clipSlug": "v08-03-04-rooftop-garden",
+      "titleZh": "屋顶花园 · 源关键帧（横版）",
+      "titleEn": "Rooftop garden · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1451906,
+      "sha256": "209eb71dd099bbd274a955012070a5d494491e1cb8fa1f016d4a55cbd0982a64",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-03-urban-nature/keyframes/V08-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-03-urban-nature--keyframes--V08-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of rooftop garden, green city space, calm natural light, clean modern urban backdrop without text, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270262,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

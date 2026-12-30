@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V18-03",
+  "packSlug": "vl-v18-03-regional-cultures",
+  "titleZh": "地域文化符号（原型化） · 人文生活、节庆与文化意象",
+  "titleEn": "Regional culture imagery — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V18-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-03-01",
+      "clipSlug": "v18-03-01-eastern-tea-ceremony-table",
+      "titleZh": "东方茶席 · 源关键帧（横版）",
+      "titleEn": "Eastern tea ceremony table · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1167801,
+      "sha256": "8f5aedd3e5de2ecba0a254984bda6f1c5e33e8af9d252ac4ae62d1fa5f5f9c92",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-03-regional-cultures/keyframes/V18-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of eastern tea ceremony table, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278763,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-03-02",
+      "clipSlug": "v18-03-02-mediterranean-white-walls-and-blue-domes-imagery",
+      "titleZh": "地中海白墙蓝顶意象 · 源关键帧（横版）",
+      "titleEn": "Mediterranean white walls and blue domes imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1287627,
+      "sha256": "1f4439f865ec57e17e2507e35ee107607985b57edc5adce9ea74c5761c6f52cb",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-03-regional-cultures/keyframes/V18-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of whitewashed cubic Mediterranean hillside houses with blue doors, blue shutters, blue painted balconies and blue roof awnings, sunlit Aegean island village with white stone alleys overlooking the sea, bright daylight, no domes, no crosses, no church, no religious symbols, no people, no text, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278803,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override2"
+    },
+    {
+      "name": "keyframes/V18-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-03-03",
+      "clipSlug": "v18-03-03-nordic-wooden-cabin-interior",
+      "titleZh": "北欧木屋极简内饰 · 源关键帧（横版）",
+      "titleEn": "Nordic wooden cabin interior · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1257328,
+      "sha256": "0f932edeb304bc61b400a7eb14ddd23d0db4409778d4963f9f5e8df38f507bd7",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-03-regional-cultures/keyframes/V18-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of nordic wooden cabin interior, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278843,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-03-04",
+      "clipSlug": "v18-03-04-north-african-market-arcade-empty",
+      "titleZh": "北非集市拱廊空镜 · 源关键帧（横版）",
+      "titleEn": "North African market arcade empty · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1409129,
+      "sha256": "92561472d8e3bcf6a8b7ab4aa4d58b9d7fb9706b3a07b31430dfea5c8249adae",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-03-regional-cultures/keyframes/V18-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of north African market arcade empty, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278883,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-03-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-03-05",
+      "clipSlug": "v18-03-05-south-american-tropical-courtyard-imagery",
+      "titleZh": "南美热带庭院意象 · 源关键帧（横版）",
+      "titleEn": "South American tropical courtyard imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1578382,
+      "sha256": "7550bcfbded6e26fda16afd964453f9f3d92f1e2347d9d29023e2cec484680c6",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-03-regional-cultures/keyframes/V18-03-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-03-regional-cultures--keyframes--V18-03-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-03-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-03-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of south American tropical courtyard imagery, stylized regional architecture and objects, natural light, no people, no text, no stereotypes, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 278923,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

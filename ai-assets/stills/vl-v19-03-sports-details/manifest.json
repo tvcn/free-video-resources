@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V19-03",
+  "packSlug": "vl-v19-03-sports-details",
+  "titleZh": "运动细节与器材 · 运动、场地与活力",
+  "titleEn": "Sports details — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V19-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-03-01",
+      "clipSlug": "v19-03-01-basketball-bouncing",
+      "titleZh": "篮球落地弹起 · 源关键帧（横版）",
+      "titleEn": "Basketball bouncing · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1187374,
+      "sha256": "bd93d5477eec9689ea2ac6f8b067aec8b6901fe777ac31162d87e59f5fe37bfa",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-03-sports-details/keyframes/V19-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-03-sports-details--keyframes--V19-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-03-sports-details--keyframes--V19-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of basketball bouncing, dynamic sports equipment close-up, clean background, sharp motion feel, no people, no brand logos, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279651,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-03-02",
+      "clipSlug": "v19-03-02-swimming-pool-splash",
+      "titleZh": "泳池水花 · 源关键帧（横版）",
+      "titleEn": "Swimming pool splash · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1661888,
+      "sha256": "e9b890ced224d6bd4584f67b415f835b5df240d7c09b1ecdb9e33890a7a8c7ba",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-03-sports-details/keyframes/V19-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-03-sports-details--keyframes--V19-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-03-sports-details--keyframes--V19-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of an empty blue swimming pool lane with bubbling pool jets and sparkling water splashes, white foam and frozen droplets, blue lane rope floats, sun reflections on turquoise water, no swimmer, no person, no head, no hands, no body, no face, completely empty pool water, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279691,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override2"
+    },
+    {
+      "name": "keyframes/V19-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-03-03",
+      "clipSlug": "v19-03-03-bicycle-wheel-spinning",
+      "titleZh": "自行车轮转动 · 源关键帧（横版）",
+      "titleEn": "Bicycle wheel spinning · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1275816,
+      "sha256": "65ce2216ea22e92bb2e78a52805200a9bc4f01a6158dcc360970ec435f41415a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-03-sports-details/keyframes/V19-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-03-sports-details--keyframes--V19-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-03-sports-details--keyframes--V19-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of bicycle wheel spinning, dynamic sports equipment close-up, clean background, sharp motion feel, no people, no brand logos, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279731,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-03-04",
+      "clipSlug": "v19-03-04-snowboard-carving-snow",
+      "titleZh": "滑雪板划过雪面 · 源关键帧（横版）",
+      "titleEn": "Snowboard carving snow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1238157,
+      "sha256": "4b8747b9b4be898b7e5b59c872263d2238b375c4d0ade699823519ef2d7a0f12",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-03-sports-details/keyframes/V19-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-03-sports-details--keyframes--V19-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-03-sports-details--keyframes--V19-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snowboard carving snow, dynamic sports equipment close-up, clean background, sharp motion feel, no people, no brand logos, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279771,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

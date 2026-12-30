@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V10-02",
+  "packSlug": "vl-v10-02-rail-tunnels",
+  "titleZh": "轨道与隧道 · 交通、桥路与基础设施",
+  "titleEn": "Rail & tunnels — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V10-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-02-01",
+      "clipSlug": "v10-02-01-alpine-railway",
+      "titleZh": "高山铁路 · 源关键帧（横版）",
+      "titleEn": "Alpine railway · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1576270,
+      "sha256": "01e1c2be64235c0cdb7b1c0bdda69cd8fcad6ac17d1426b0b533a5061519bb6a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-02-rail-tunnels/keyframes/V10-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of alpine railway, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272029,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-02-02",
+      "clipSlug": "v10-02-02-city-light-rail",
+      "titleZh": "城市轻轨 · 源关键帧（横版）",
+      "titleEn": "City light rail · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1365889,
+      "sha256": "b21edb2b723ad818ed324d067d0861148941a626145746865892982bbf95632c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-02-rail-tunnels/keyframes/V10-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of city light rail, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272069,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-02-03",
+      "clipSlug": "v10-02-03-train-entering-a-tunnel",
+      "titleZh": "火车穿越隧道 · 源关键帧（横版）",
+      "titleEn": "Train entering a tunnel · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1446023,
+      "sha256": "cbdf75e347cd9b1c919ea256785247e421b1584484d08dd00cc759dfe859ab0d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-02-rail-tunnels/keyframes/V10-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of train entering a tunnel, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272109,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-02-04",
+      "clipSlug": "v10-02-04-snowfield-railway",
+      "titleZh": "雪地铁路 · 源关键帧（横版）",
+      "titleEn": "Snowfield railway · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1496665,
+      "sha256": "e40c9443838c9e63ba56c04e48c8b195929ae128b329133367a4e0eece56f2f5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-02-rail-tunnels/keyframes/V10-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snowfield railway, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272149,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-02-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-02-05",
+      "clipSlug": "v10-02-05-empty-subway-platform",
+      "titleZh": "空地铁站台 · 源关键帧（横版）",
+      "titleEn": "Empty subway platform · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1304028,
+      "sha256": "56730abf556ce4cb11bcbc0ab691252b642bfad64e37c6acb46b43fa84a3d0c4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-02-rail-tunnels/keyframes/V10-02-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-02-rail-tunnels--keyframes--V10-02-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-02-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-02-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty subway platform, clean railway scene, no logos or readable numbers, cinematic perspective, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272189,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V12-01",
+  "packSlug": "vl-v12-01-heavy-energy",
+  "titleZh": "能源与重工 · 工业、能源与制造",
+  "titleEn": "Heavy industry & energy — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V12-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-01-01",
+      "clipSlug": "v12-01-01-steel-mill-furnace-glow",
+      "titleZh": "炼钢厂火光 · 源关键帧（横版）",
+      "titleEn": "Steel mill furnace glow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1172841,
+      "sha256": "aa809646073335506b07f3be04f9eebd1c05fd1396de53c9043bf6ed6d818309",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-01-heavy-energy/keyframes/V12-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of steel mill furnace glow, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273435,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-01-02",
+      "clipSlug": "v12-01-02-oil-refinery-towers",
+      "titleZh": "石油炼化塔群 · 源关键帧（横版）",
+      "titleEn": "Oil refinery towers · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1241057,
+      "sha256": "69f0a6e5f70111743018598870d4e0ff39d549b08701f4f6ecee8d144bdab2cb",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-01-heavy-energy/keyframes/V12-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of oil refinery towers, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273475,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-01-03",
+      "clipSlug": "v12-01-03-open-pit-mine",
+      "titleZh": "露天矿山 · 源关键帧（横版）",
+      "titleEn": "Open-pit mine · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1505015,
+      "sha256": "d6b96366088db313f685e4a812ff7aadbf298fdbe75db32dfbbc54a8675acdfd",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-01-heavy-energy/keyframes/V12-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of open-pit mine, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273515,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-01-04",
+      "clipSlug": "v12-01-04-cooling-tower-steam",
+      "titleZh": "大型冷却塔蒸汽 · 源关键帧（横版）",
+      "titleEn": "Cooling tower steam · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1213808,
+      "sha256": "057b5dd1d8d5c2fcba43c1291d4948f29f698259af18ee77b5028153e20ec367",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-01-heavy-energy/keyframes/V12-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of cooling tower steam, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273555,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-01-05",
+      "clipSlug": "v12-01-05-hydropower-turbine-hall",
+      "titleZh": "水电站涡轮大厅 · 源关键帧（横版）",
+      "titleEn": "Hydropower turbine hall · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1246468,
+      "sha256": "283b24205577d5d43588ccac2c76f4f4967cde9a5f894f16663733cdc11ba279",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-01-heavy-energy/keyframes/V12-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-01-heavy-energy--keyframes--V12-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of hydropower turbine hall, cinematic industrial photography, dramatic firelight or steam, no company logos or safety signs, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273595,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

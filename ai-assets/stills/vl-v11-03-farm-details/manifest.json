@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V11-03",
+  "packSlug": "vl-v11-03-farm-details",
+  "titleZh": "农牧细节 · 农业、乡村与田野",
+  "titleEn": "Farm details — Agriculture & countryside",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V11-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-03-01",
+      "clipSlug": "v11-03-01-wheat-ear-macro",
+      "titleZh": "麦穗微距 · 源关键帧（横版）",
+      "titleEn": "Wheat ear macro · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1255158,
+      "sha256": "0c91b524f047a691ef281e28c207e37e3c214abdd5336cccbaa20df6a3eed2ed",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-03-farm-details/keyframes/V11-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-03-farm-details--keyframes--V11-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-03-farm-details--keyframes--V11-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of wheat ear macro, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273028,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-03-02",
+      "clipSlug": "v11-03-02-rice-ears-after-rain",
+      "titleZh": "稻穗雨后 · 源关键帧（横版）",
+      "titleEn": "Rice ears after rain · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1369945,
+      "sha256": "a97da4cf672f23f57db1e259aee572005fd4b55177a0efb42aa28abf817c41fd",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-03-farm-details/keyframes/V11-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-03-farm-details--keyframes--V11-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-03-farm-details--keyframes--V11-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of rice ears after rain, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273068,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-03-03",
+      "clipSlug": "v11-03-03-melon-and-fruit-vines",
+      "titleZh": "瓜果藤蔓 · 源关键帧（横版）",
+      "titleEn": "Melon and fruit vines · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1511099,
+      "sha256": "4049fbc05efe14d443b8ee191839f7e8906d8f3e966d466539a4e4bac2c61d2e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-03-farm-details/keyframes/V11-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-03-farm-details--keyframes--V11-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-03-farm-details--keyframes--V11-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of melon and fruit vines, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273108,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-03-04",
+      "clipSlug": "v11-03-04-barn-and-haystacks",
+      "titleZh": "谷仓干草垛 · 源关键帧（横版）",
+      "titleEn": "Barn and haystacks · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1795668,
+      "sha256": "cef8eb5b833d99a57de3add12980e9fabccd7e1b19eb86f1d73748e4dcee44c5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-03-farm-details/keyframes/V11-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-03-farm-details--keyframes--V11-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-03-farm-details--keyframes--V11-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of barn and haystacks, close-up agricultural detail, fresh natural texture, soft daylight, shallow depth of field, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273148,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

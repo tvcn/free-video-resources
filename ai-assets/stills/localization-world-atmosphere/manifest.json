@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA03",
+  "packSlug": "localization-world-atmosphere",
+  "titleZh": "本地化与旅拍 · 云海日出与经纬光线",
+  "titleEn": "Localization & travel: cloud sea sunrise and abstract latitude light",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA03",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa03-abstract-globe.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa03-abstract-globe",
+      "clipSlug": "fa03-abstract-globe",
+      "titleZh": "抽象经纬光线 · 源关键帧（横版）",
+      "titleEn": "Abstract latitude lines glow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1478883,
+      "sha256": "766fe5f4465e2c47b5ce871e369c20dfe0f4d6f14bef8f07b724a1c53f18d292",
+      "url": "https://res.tvcn.org/ai-assets/stills/localization-world-atmosphere/keyframes/fa03-abstract-globe.png",
+      "releaseKey": "free-assets-stills--localization-world-atmosphere--keyframes--fa03-abstract-globe.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--localization-world-atmosphere--keyframes--fa03-abstract-globe.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa03-abstract-globe.mp4"
+      ],
+      "sourceVideo": "videos/fa03-abstract-globe.mp4",
+      "prompt": "Abstract dark navy background with delicate glowing latitude and longitude arcs of pale gold light forming an elegant globe impression, no continents text, no map labels, no logo, minimalist premium motion background plate, 16:9",
+      "seed": 290106,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa03-cloud-sea.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa03-cloud-sea",
+      "clipSlug": "fa03-cloud-sea",
+      "titleZh": "云海日出 · 源关键帧（横版）",
+      "titleEn": "Sea of clouds at sunrise · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 997417,
+      "sha256": "70665cf37be5f422eb272878b1e41d2b2a28305885ab74da5ea3907008791443",
+      "url": "https://res.tvcn.org/ai-assets/stills/localization-world-atmosphere/keyframes/fa03-cloud-sea.png",
+      "releaseKey": "free-assets-stills--localization-world-atmosphere--keyframes--fa03-cloud-sea.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--localization-world-atmosphere--keyframes--fa03-cloud-sea.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa03-cloud-sea.mp4",
+        "videos/fa03-cloud-sea-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa03-cloud-sea.mp4",
+      "prompt": "Breathtaking sea of clouds at dawn, soft peach sunlight rimming layered white mist, distant dark mountain silhouettes, cinematic wide landscape, natural color grade, no people, no buildings, no text, no logo, 16:9",
+      "seed": 290105,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa03-cloud-sea-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa03-cloud-sea",
+      "clipSlug": "fa03-cloud-sea",
+      "titleZh": "云海日出 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Sea of clouds at sunrise · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 941801,
+      "sha256": "34c169ae81e46154a673a57b01b0dbe972f44d34b9a1b01f529f078a1ef59955",
+      "url": "https://res.tvcn.org/ai-assets/stills/localization-world-atmosphere/keyframes/fa03-cloud-sea-vertical.png",
+      "releaseKey": "free-assets-stills--localization-world-atmosphere--keyframes--fa03-cloud-sea-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--localization-world-atmosphere--keyframes--fa03-cloud-sea-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa03-cloud-sea-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa03-cloud-sea-vertical-9x16.mp4",
+      "prompt": "Breathtaking sea of clouds at dawn, soft peach sunlight rimming layered white mist, distant dark mountain silhouettes, cinematic wide landscape, natural color grade, no people, no buildings, no text, no logo, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990105,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

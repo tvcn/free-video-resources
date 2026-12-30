@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V01-06",
+  "packSlug": "vl-v01-06-weather-transition",
+  "titleZh": "天气转场 · 天空、天象与天气",
+  "titleEn": "Weather transitions — Sky, celestial & weather",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 2,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V01-06-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V01-06-01",
+      "clipSlug": "v01-06-01-sunny-sky-turning-into-rain-clouds",
+      "titleZh": "晴转雨云压境 · 源关键帧（横版）",
+      "titleEn": "Sunny sky turning into rain clouds · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1007397,
+      "sha256": "224ef5ab94933e7aa373493dc6951b53b06e2b72e83149e1f37a3dd3f1cf1055",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v01-06-weather-transition/keyframes/V01-06-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V01-06-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V01-06-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sunny sky turning into rain clouds, changing weather mood, layered clouds and clearing light, cinematic wide shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262261,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V01-06-01-vertical-keyframe-720x1280.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "V01-06-01",
+      "clipSlug": "v01-06-01-sunny-sky-turning-into-rain-clouds",
+      "titleZh": "晴转雨云压境 · 源关键帧（原生竖版）",
+      "titleEn": "Sunny sky turning into rain clouds · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1012122,
+      "sha256": "e21a897044451d0ff544869abcffd7e20272ee5e94f81282ea1d47717c0d2832",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v01-06-weather-transition/keyframes/V01-06-01-vertical-keyframe-720x1280.png",
+      "releaseKey": "visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-01-vertical-keyframe-720x1280.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-01-vertical-keyframe-720x1280.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceVideo": "videos/V01-06-01-vertical-1080x1920.mp4",
+      "sourceFor": [
+        "videos/V01-06-01-vertical-1080x1920.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sunny sky turning into rain clouds, changing weather mood, layered clouds and clearing light, cinematic wide shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard. Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 762261,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V01-06-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V01-06-02",
+      "clipSlug": "v01-06-02-clearing-light-after-rain",
+      "titleZh": "雨后初晴放光 · 源关键帧（横版）",
+      "titleEn": "Clearing light after rain · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 958472,
+      "sha256": "e978d7ed82175654ccdc3a2e91cece55754b5ae455faf8513ecd1418a80410d0",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v01-06-weather-transition/keyframes/V01-06-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V01-06-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V01-06-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of clearing light after rain, changing weather mood, layered clouds and clearing light, cinematic wide shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 262301,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V01-06-02-vertical-keyframe-720x1280.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "V01-06-02",
+      "clipSlug": "v01-06-02-clearing-light-after-rain",
+      "titleZh": "雨后初晴放光 · 源关键帧（原生竖版）",
+      "titleEn": "Clearing light after rain · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1038906,
+      "sha256": "a240e95c8602ff0977902833d75579db712df3973ca6a469d1561a3ec1ef8efe",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v01-06-weather-transition/keyframes/V01-06-02-vertical-keyframe-720x1280.png",
+      "releaseKey": "visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-02-vertical-keyframe-720x1280.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-06-weather-transition--keyframes--V01-06-02-vertical-keyframe-720x1280.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceVideo": "videos/V01-06-02-vertical-1080x1920.mp4",
+      "sourceFor": [
+        "videos/V01-06-02-vertical-1080x1920.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of clearing light after rain, changing weather mood, layered clouds and clearing light, cinematic wide shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard. Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 762301,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

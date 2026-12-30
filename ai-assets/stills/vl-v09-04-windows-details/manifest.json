@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V09-04",
+  "packSlug": "vl-v09-04-windows-details",
+  "titleZh": "门窗与细节 · 建筑与室内空间",
+  "titleEn": "Windows & details — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V09-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-04-01",
+      "clipSlug": "v09-04-01-arched-window-light-and-shadow",
+      "titleZh": "拱形窗光影 · 源关键帧（横版）",
+      "titleEn": "Arched window light and shadow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1012884,
+      "sha256": "0845968cf7af47e4a7ec9cc497b2845ddf863460da3d66f21e918344adc0484c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-04-windows-details/keyframes/V09-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-04-windows-details--keyframes--V09-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-04-windows-details--keyframes--V09-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of arched window light and shadow, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271363,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-04-02",
+      "clipSlug": "v09-04-02-louvered-window-light-and-shadow",
+      "titleZh": "百叶窗光影 · 源关键帧（横版）",
+      "titleEn": "Louvered window light and shadow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1221428,
+      "sha256": "754f0d6b969d43691ff92ba5d25e7cf75f7807d7171c8aad9ef77177e1dc420b",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-04-windows-details/keyframes/V09-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-04-windows-details--keyframes--V09-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-04-windows-details--keyframes--V09-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of louvered window light and shadow, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271403,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-04-03",
+      "clipSlug": "v09-04-03-glass-skylight",
+      "titleZh": "玻璃天窗 · 源关键帧（横版）",
+      "titleEn": "Glass skylight · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1290046,
+      "sha256": "5d0410945e98b81d9f909ea4ab5db29bc8724f377bd3763130e6b1eb06cec709",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-04-windows-details/keyframes/V09-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-04-windows-details--keyframes--V09-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-04-windows-details--keyframes--V09-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of glass skylight, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271443,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-04-04",
+      "clipSlug": "v09-04-04-carved-door-and-window-imagery",
+      "titleZh": "雕花门窗意象 · 源关键帧（横版）",
+      "titleEn": "Carved door and window imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1361354,
+      "sha256": "6e6e80dca6fc43cfeb438788a19a3f3e7c786c48484a6fa16a81e1f8b332d6a6",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-04-windows-details/keyframes/V09-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-04-windows-details--keyframes--V09-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-04-windows-details--keyframes--V09-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of carved door and window imagery, graphic architectural detail, beautiful light and shadow pattern, minimal clean frame, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271483,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V20-03",
+  "packSlug": "vl-v20-03-museum-time",
+  "titleZh": "馆藏与时间痕迹 · 历史遗迹与遗产意象",
+  "titleEn": "Museum & time — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V20-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-03-01",
+      "clipSlug": "v20-03-01-bronze-vessel-ornament-imagery",
+      "titleZh": "青铜器纹样意象 · 源关键帧（横版）",
+      "titleEn": "Bronze vessel ornament imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1208694,
+      "sha256": "69fe3e025c920fab64325d8dc71c943b3c9e40794b15ef18b14cfc92d4085db4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-03-museum-time/keyframes/V20-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-03-museum-time--keyframes--V20-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-03-museum-time--keyframes--V20-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of bronze vessel ornament imagery, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280280,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-03-02",
+      "clipSlug": "v20-03-02-restored-ancient-ceramic-texture",
+      "titleZh": "古陶瓷修复质感 · 源关键帧（横版）",
+      "titleEn": "Restored ancient ceramic texture · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1177547,
+      "sha256": "59da226a645ab166a64cf495c997cc222d4fca2f6e82f98edeb7a6d1dd6b327f",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-03-museum-time/keyframes/V20-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-03-museum-time--keyframes--V20-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-03-museum-time--keyframes--V20-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of restored ancient ceramic texture, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280320,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-03-03",
+      "clipSlug": "v20-03-03-fragmented-ancient-scroll",
+      "titleZh": "残卷古籍 · 源关键帧（横版）",
+      "titleEn": "Fragmented ancient scroll · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1156633,
+      "sha256": "6cbbb4582338c32ca5bc0fd53ab507970be5883abff788e08ec7b099a5e40bff",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-03-museum-time/keyframes/V20-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-03-museum-time--keyframes--V20-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-03-museum-time--keyframes--V20-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of fragmented ancient scroll, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280360,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-03-04",
+      "clipSlug": "v20-03-04-fossil-and-amber-imagery",
+      "titleZh": "化石与琥珀意象 · 源关键帧（横版）",
+      "titleEn": "Fossil and amber imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1325835,
+      "sha256": "024e18f3e601fc48017c33aca7741917221adb31a0ac3744eb9eee45d09f2979",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-03-museum-time/keyframes/V20-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-03-museum-time--keyframes--V20-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-03-museum-time--keyframes--V20-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of fossil and amber imagery, museum-style still life, aged artifact texture, soft display lighting, no readable text or labels, no real artifact claims, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280400,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

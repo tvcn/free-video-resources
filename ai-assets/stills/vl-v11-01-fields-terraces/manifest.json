@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V11-01",
+  "packSlug": "vl-v11-01-fields-terraces",
+  "titleZh": "大田与梯田 · 农业、乡村与田野",
+  "titleEn": "Fields & terraces — Agriculture & countryside",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V11-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-01-01",
+      "clipSlug": "v11-01-01-green-rice-paddy-waves",
+      "titleZh": "稻田绿浪 · 源关键帧（横版）",
+      "titleEn": "Green rice paddy waves · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1722381,
+      "sha256": "e26448396a9c798f9fcd9bdff6cfebd6ae41c1cca185fb6e2a03de1f01b385d8",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-01-fields-terraces/keyframes/V11-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of green rice paddy waves, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272695,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-01-02",
+      "clipSlug": "v11-01-02-golden-wheat-field",
+      "titleZh": "金色麦田 · 源关键帧（横版）",
+      "titleEn": "Golden wheat field · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1512484,
+      "sha256": "5c0481773cc2b0741a2a16240ba686269d0899a53fccd1993e5510aeecb998fd",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-01-fields-terraces/keyframes/V11-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of golden wheat field, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272735,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-01-03",
+      "clipSlug": "v11-01-03-terraced-fields-above-clouds",
+      "titleZh": "梯田云海 · 源关键帧（横版）",
+      "titleEn": "Terraced fields above clouds · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1433543,
+      "sha256": "654a30c746e68a64069c175062a80e4db4d223ed19ce6fe24416f850e53c49d4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-01-fields-terraces/keyframes/V11-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of terraced fields above clouds, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272775,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-01-04",
+      "clipSlug": "v11-01-04-rapeseed-flower-fields",
+      "titleZh": "油菜花田 · 源关键帧（横版）",
+      "titleEn": "Rapeseed flower fields · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1616743,
+      "sha256": "89fe7b8666301982ad6ac3fedd49854ee57c8db73f23092e7bc9caa1bc241f03",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-01-fields-terraces/keyframes/V11-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of rapeseed flower fields, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272815,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-01-05",
+      "clipSlug": "v11-01-05-silage-corn-field",
+      "titleZh": "青贮玉米田 · 源关键帧（横版）",
+      "titleEn": "Silage corn field · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1669437,
+      "sha256": "aab0a214173a9799b238edb96785992135e1490dedf5caa2d7e1ad9aacf585cc",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-01-fields-terraces/keyframes/V11-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-01-fields-terraces--keyframes--V11-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of silage corn field, lush agricultural landscape, natural patterns, soft golden or green light, wide view, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272855,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

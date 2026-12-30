@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V12-04",
+  "packSlug": "vl-v12-04-industrial-macro",
+  "titleZh": "微观工业与质感 · 工业、能源与制造",
+  "titleEn": "Industrial macro — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V12-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-04-01",
+      "clipSlug": "v12-04-01-meshing-gears",
+      "titleZh": "齿轮啮合 · 源关键帧（横版）",
+      "titleEn": "Meshing gears · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1459688,
+      "sha256": "d4b34e2302f26af58376997361a2ffdb1e6f92859282cc102878576efd573d4b",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-04-industrial-macro/keyframes/V12-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of meshing gears, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273990,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-04-02",
+      "clipSlug": "v12-04-02-hydraulic-press",
+      "titleZh": "液压机压制 · 源关键帧（横版）",
+      "titleEn": "Hydraulic press · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1135178,
+      "sha256": "c52c356b5e5746d3a4ca25d0a15ed2542b68684e7f24826c8e9b545fd0ce2f97",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-04-industrial-macro/keyframes/V12-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of hydraulic press, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274030,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-04-03",
+      "clipSlug": "v12-04-03-coolant-spray",
+      "titleZh": "冷却液喷淋 · 源关键帧（横版）",
+      "titleEn": "Coolant spray · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1223645,
+      "sha256": "244b401cf1aabadef3d79dbdd92edd981e8d3044ec9258a3506d18c28cadab96",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-04-industrial-macro/keyframes/V12-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of coolant spray, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274070,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-04-04",
+      "clipSlug": "v12-04-04-copper-wire-winding",
+      "titleZh": "铜线绕组 · 源关键帧（横版）",
+      "titleEn": "Copper wire winding · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1345314,
+      "sha256": "32e2f59f1e534875bacd3e9d781de9afd5ce0bce941be4b28fcebcea7371e01d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-04-industrial-macro/keyframes/V12-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of copper wire winding, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274110,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V12-04-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-04-05",
+      "clipSlug": "v12-04-05-glass-forming",
+      "titleZh": "玻璃成型 · 源关键帧（横版）",
+      "titleEn": "Glass forming · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1169904,
+      "sha256": "6830b3ec6e67af6eabe17bf132e1634ba841add25783b5ad0aee520da8251370",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-04-industrial-macro/keyframes/V12-04-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-04-industrial-macro--keyframes--V12-04-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-04-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-04-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of glass forming, macro mechanical detail, crisp metal texture, dramatic directional light, no readable gauges, cinematic industrial photography, precise machinery, dramatic directional light, no logos, no readable displays or safety signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274150,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

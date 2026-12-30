@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA04",
+  "packSlug": "event-stage-night",
+  "titleZh": "活动与空间 · 舞台灯光与城市夜景 bokeh",
+  "titleEn": "Event & space: stage lights and city night bokeh",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA04",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa04-city-night.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa04-city-night",
+      "clipSlug": "fa04-city-night",
+      "titleZh": "城市夜景光斑 · 源关键帧（横版）",
+      "titleEn": "City night lights bokeh · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1241128,
+      "sha256": "5d68f67c9724087e42808a92fcbc7a2f832579203ec4a37dab3e66c11094d13f",
+      "url": "https://res.tvcn.org/ai-assets/stills/event-stage-night/keyframes/fa04-city-night.png",
+      "releaseKey": "free-assets-stills--event-stage-night--keyframes--fa04-city-night.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--event-stage-night--keyframes--fa04-city-night.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa04-city-night.mp4"
+      ],
+      "sourceVideo": "videos/fa04-city-night.mp4",
+      "prompt": "Rainy city skyline at night completely out of focus into luxurious warm and cool bokeh, cinematic anamorphic look, no readable signs, no brand, no people, no text, no logo, 16:9",
+      "seed": 290108,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa04-stage-lights.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa04-stage-lights",
+      "clipSlug": "fa04-stage-lights",
+      "titleZh": "舞台灯光 bokeh · 源关键帧（横版）",
+      "titleEn": "Stage lights bokeh · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1104891,
+      "sha256": "2bb87f7e6b6f0c4bc3ae750472325fbdd18064fc3d2083751b3e8832c1919046",
+      "url": "https://res.tvcn.org/ai-assets/stills/event-stage-night/keyframes/fa04-stage-lights.png",
+      "releaseKey": "free-assets-stills--event-stage-night--keyframes--fa04-stage-lights.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--event-stage-night--keyframes--fa04-stage-lights.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa04-stage-lights.mp4",
+        "videos/fa04-stage-lights-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa04-stage-lights.mp4",
+      "prompt": "Concert stage lighting seen from back of empty hall, warm gold and violet beams cutting through haze, large soft bokeh, silhouetted truss without readable text, cinematic, no people, no text, no logo, 16:9",
+      "seed": 290107,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa04-stage-lights-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa04-stage-lights",
+      "clipSlug": "fa04-stage-lights",
+      "titleZh": "舞台灯光 bokeh · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Stage lights bokeh · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1049523,
+      "sha256": "8f3cdb36cf4e9d98a95260e86020c4a05c24d38eb79fa70160e078f02536a71f",
+      "url": "https://res.tvcn.org/ai-assets/stills/event-stage-night/keyframes/fa04-stage-lights-vertical.png",
+      "releaseKey": "free-assets-stills--event-stage-night--keyframes--fa04-stage-lights-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--event-stage-night--keyframes--fa04-stage-lights-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa04-stage-lights-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa04-stage-lights-vertical-9x16.mp4",
+      "prompt": "Concert stage lighting seen from back of empty hall, warm gold and violet beams cutting through haze, large soft bokeh, silhouetted truss without readable text, cinematic, no people, no text, no logo, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990107,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

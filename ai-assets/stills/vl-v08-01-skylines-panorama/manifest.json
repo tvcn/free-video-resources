@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V08-01",
+  "packSlug": "vl-v08-01-skylines-panorama",
+  "titleZh": "天际线与全景 · 城市与聚落",
+  "titleEn": "Skylines & panorama — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V08-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-01-01",
+      "clipSlug": "v08-01-01-modern-cbd-skyline",
+      "titleZh": "现代 CBD 天际线 · 源关键帧（横版）",
+      "titleEn": "Modern CBD skyline · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1312057,
+      "sha256": "a89b76acf3cf572b67d2e36a59e635c60a52b4883afb50f9934d6b56d68a5802",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-01-skylines-panorama/keyframes/V08-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of modern CBD skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269735,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-01-02",
+      "clipSlug": "v08-01-02-waterfront-city-skyline",
+      "titleZh": "滨水城市天际线 · 源关键帧（横版）",
+      "titleEn": "Waterfront city skyline · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1214562,
+      "sha256": "51228d525a0c1c6962668192e27b33c90210417dfaab79d3af0b5c9b73a7540c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-01-skylines-panorama/keyframes/V08-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of waterfront city skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269775,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-01-03",
+      "clipSlug": "v08-01-03-historic-old-town-skyline",
+      "titleZh": "古城天际线 · 源关键帧（横版）",
+      "titleEn": "Historic old town skyline · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1250110,
+      "sha256": "3a6060de9c14214ab6107bf08f75581c67247d4984b41457d0aed96438158424",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-01-skylines-panorama/keyframes/V08-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of historic old town skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269815,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-01-04",
+      "clipSlug": "v08-01-04-mountain-city-skyline",
+      "titleZh": "山城天际线 · 源关键帧（横版）",
+      "titleEn": "Mountain city skyline · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1190103,
+      "sha256": "b26352bda0991205f45adeac96c7429e035f43b9209fd6d60f151a9473947da5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-01-skylines-panorama/keyframes/V08-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of mountain city skyline, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269855,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-01-05",
+      "clipSlug": "v08-01-05-illuminated-city-skyline-at-night",
+      "titleZh": "夜景城市灯光 · 源关键帧（横版）",
+      "titleEn": "Illuminated city skyline at night · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1352910,
+      "sha256": "b5800e95776c32afbb590e9fc56f3dbd6bb7b0ec44eb85d4fc7f8b3c6caae52e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-01-skylines-panorama/keyframes/V08-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-01-skylines-panorama--keyframes--V08-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of illuminated city skyline at night, architectural cityscape photography, clean sky, no readable signage, wide panorama, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269895,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

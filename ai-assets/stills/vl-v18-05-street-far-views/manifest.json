@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V18-05",
+  "packSlug": "vl-v18-05-street-far-views",
+  "titleZh": "人间烟火远景 · 人文生活、节庆与文化意象",
+  "titleEn": "Street far views — Everyday life, festivals & culture",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V18-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-05-01",
+      "clipSlug": "v18-05-01-old-town-rooftops-at-dawn",
+      "titleZh": "古镇清晨屋顶 · 源关键帧（横版）",
+      "titleEn": "Old town rooftops at dawn · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1488875,
+      "sha256": "a8e3fbd76abca16b4dc5171a8bfc152c65ceec0719d0f7044f68597a7fd57f5b",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-05-street-far-views/keyframes/V18-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of old town rooftops at dawn, distant atmospheric view, empty street or rooftop, no faces, no readable signs, cinematic light, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279133,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-05-02",
+      "clipSlug": "v18-05-02-fishing-harbor-in-morning-mist",
+      "titleZh": "渔港晨雾 · 源关键帧（横版）",
+      "titleEn": "Fishing harbor in morning mist · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1265599,
+      "sha256": "d309c2e0de740df9dab699760490a9e4cd1b1a472f7ecb72780271c4dcc41a4e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-05-street-far-views/keyframes/V18-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of fishing harbor in morning mist, distant atmospheric view, empty street or rooftop, no faces, no readable signs, cinematic light, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279173,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-05-03",
+      "clipSlug": "v18-05-03-festival-street-lanterns",
+      "titleZh": "节庆街巷灯饰 · 源关键帧（横版）",
+      "titleEn": "Festival street lanterns · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1216851,
+      "sha256": "8d2665a21be62be722b1a9d07d877fa00aa8d67e09e19fd0d5d06a33d6105659",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-05-street-far-views/keyframes/V18-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of festival street lanterns, distant atmospheric view, empty street or rooftop, no faces, no readable signs, cinematic light, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279213,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V18-05-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V18-05-04",
+      "clipSlug": "v18-05-04-empty-market-stall",
+      "titleZh": "市集摊位空镜 · 源关键帧（横版）",
+      "titleEn": "Empty market stall · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1261170,
+      "sha256": "f2b0d2e22e87acf826acbe029efbf09fb0a0c04998a6a2e908b2007d1f573a59",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v18-05-street-far-views/keyframes/V18-05-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v18-05-street-far-views--keyframes--V18-05-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V18-05-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V18-05-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty market stall, distant atmospheric view, empty street or rooftop, no faces, no readable signs, cinematic light, warm editorial lifestyle still life, natural window light, tasteful composition, no people, no readable signs, no labels. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279253,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

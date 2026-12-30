@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V15-03",
+  "packSlug": "vl-v15-03-staples-cooking",
+  "titleZh": "主食与烹饪 · 食物、饮品与餐桌",
+  "titleEn": "Staples & cooking — Food, drinks & table",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V15-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-03-01",
+      "clipSlug": "v15-03-01-steaming-noodles",
+      "titleZh": "面条热气 · 源关键帧（横版）",
+      "titleEn": "Steaming noodles · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1238161,
+      "sha256": "ed45699f8d94200fc6292aea9329e427d114dcc0d667ddeb43be02389f99adab",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-03-staples-cooking/keyframes/V15-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of a steaming bowl of noodles with chopsticks resting on the bowl rim, fresh scallions and vegetables, warm steam rising, rustic wooden table, no hands, no people, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276247,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V15-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-03-02",
+      "clipSlug": "v15-03-02-bread-out-of-the-oven",
+      "titleZh": "面包出炉 · 源关键帧（横版）",
+      "titleEn": "Bread out of the oven · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1168626,
+      "sha256": "171f345c25be4ed16ff02717ddafa7355604d4f093341a8a6f54b6bab2442fd9",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-03-staples-cooking/keyframes/V15-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of bread out of the oven, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276287,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-03-03",
+      "clipSlug": "v15-03-03-rice-and-grains",
+      "titleZh": "米饭谷物 · 源关键帧（横版）",
+      "titleEn": "Rice and grains · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1169160,
+      "sha256": "f0206f8439787255ebefc6926ed1bfb85e7d0f11b5b218fcf75964ea8d711690",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-03-staples-cooking/keyframes/V15-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of rice and grains, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276327,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-03-04",
+      "clipSlug": "v15-03-04-slow-simmered-soup",
+      "titleZh": "汤品慢炖 · 源关键帧（横版）",
+      "titleEn": "Slow-simmered soup · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1154669,
+      "sha256": "66984563a6c185c9e0047dc78b2c4e9f557a31979bd40f0f652a8c2e2ad485e3",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-03-staples-cooking/keyframes/V15-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of slow-simmered soup, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276367,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-03-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-03-05",
+      "clipSlug": "v15-03-05-grill-smoke",
+      "titleZh": "烧烤烟火 · 源关键帧（横版）",
+      "titleEn": "Grill smoke · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1168417,
+      "sha256": "bdccec318145864e9462ecdca4f840a9784f492a87e479cc892f403d184dd50b",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-03-staples-cooking/keyframes/V15-03-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-03-staples-cooking--keyframes--V15-03-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-03-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-03-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of grill smoke, editorial food photography, warm natural light, appetizing steam, no people or hands, no labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276407,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

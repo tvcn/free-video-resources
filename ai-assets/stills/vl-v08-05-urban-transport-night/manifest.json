@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V08-05",
+  "packSlug": "vl-v08-05-urban-transport-night",
+  "titleZh": "城市交通与夜景 · 城市与聚落",
+  "titleEn": "Urban transport & night — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V08-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-05-01",
+      "clipSlug": "v08-05-01-overpass-car-light-trails",
+      "titleZh": "立交桥车流光轨 · 源关键帧（横版）",
+      "titleEn": "Overpass car light trails · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1522469,
+      "sha256": "7641ce4a12ab35262eff77c59113d55702f8a0cd5a4387eced696760a64ebbae",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-05-urban-transport-night/keyframes/V08-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of overpass car light trails, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270475,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-05-02",
+      "clipSlug": "v08-05-02-city-light-rail-train",
+      "titleZh": "城市轨道列车 · 源关键帧（横版）",
+      "titleEn": "City light rail train · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1409188,
+      "sha256": "6457b2d016115c46e657c7663dc3959406e39b0f0638c55377afcbf41fed4b9f",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-05-urban-transport-night/keyframes/V08-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of city light rail train, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270515,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-05-03",
+      "clipSlug": "v08-05-03-river-bridge-at-night",
+      "titleZh": "过江大桥夜景 · 源关键帧（横版）",
+      "titleEn": "River bridge at night · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1248507,
+      "sha256": "d7712a0e3f325e044085344c5c0b10dc86b40c11a50ed53bd102cfe9cd78769f",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-05-urban-transport-night/keyframes/V08-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of river bridge at night, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270555,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-05-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-05-04",
+      "clipSlug": "v08-05-04-harbor-city-at-night",
+      "titleZh": "港口城市夜景 · 源关键帧（横版）",
+      "titleEn": "Harbor city at night · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1461510,
+      "sha256": "db6e43970ad009c5625b01d0a7e2e47994eb0454c7baa2ec3a643ad8496b3114",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-05-urban-transport-night/keyframes/V08-05-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-05-urban-transport-night--keyframes--V08-05-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-05-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-05-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of harbor city at night, long-exposure city lights, clean night photography, no readable signage or brand marks, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270595,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

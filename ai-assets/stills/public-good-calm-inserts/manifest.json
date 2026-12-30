@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA09",
+  "packSlug": "public-good-calm-inserts",
+  "titleZh": "公益与公共机构 · 晨雾自然与城市清晨空镜",
+  "titleEn": "Public good & institutions: misty nature and city-morning inserts",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA09",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa09-city-morning.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa09-city-morning",
+      "clipSlug": "fa09-city-morning",
+      "titleZh": "城市清晨广场树影 · 源关键帧（横版）",
+      "titleEn": "City morning square and tree shadows · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1497181,
+      "sha256": "8c13cc21a5409ce76769af5ea99c23c33c45ae2a7ee8b1fbe2b70051695fd114",
+      "url": "https://res.tvcn.org/ai-assets/stills/public-good-calm-inserts/keyframes/fa09-city-morning.png",
+      "releaseKey": "free-assets-stills--public-good-calm-inserts--keyframes--fa09-city-morning.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--public-good-calm-inserts--keyframes--fa09-city-morning.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa09-city-morning.mp4"
+      ],
+      "sourceVideo": "videos/fa09-city-morning.mp4",
+      "prompt": "Quiet modern city public park square at early morning, empty paved plaza, rows of green trees, long soft shadows, warm low sunlight, distant clean city skyline without signage, no people, no cars, no text, no logo, calm civic documentary still, 16:9, 1280x720",
+      "seed": 291102,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa09-misty-lake.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa09-misty-lake",
+      "clipSlug": "fa09-misty-lake",
+      "titleZh": "晨雾森林湖面 · 源关键帧（横版）",
+      "titleEn": "Misty forest lake at dawn · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1194014,
+      "sha256": "214bc3986aaa0637677a6ae2ae278bfad562dd29f3d71bd6d411b39e1d39d409",
+      "url": "https://res.tvcn.org/ai-assets/stills/public-good-calm-inserts/keyframes/fa09-misty-lake.png",
+      "releaseKey": "free-assets-stills--public-good-calm-inserts--keyframes--fa09-misty-lake.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--public-good-calm-inserts--keyframes--fa09-misty-lake.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa09-misty-lake.mp4",
+        "videos/fa09-misty-lake-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa09-misty-lake.mp4",
+      "prompt": "Serene early morning mist over a calm lake surrounded by layered pine forest, soft pale gold sunrise light filtering through fog, gentle water reflections, no people, no boats, no buildings, no text, no logo, documentary nature cinematography, 16:9, ultra clean, 1280x720",
+      "seed": 291101,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa09-misty-lake-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa09-misty-lake",
+      "clipSlug": "fa09-misty-lake",
+      "titleZh": "晨雾森林湖面 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Misty forest lake at dawn · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1034657,
+      "sha256": "63bd9ef1d0ebb0833b6f6fedd7ffa06be72826cb97c8dbb7445c28560692351b",
+      "url": "https://res.tvcn.org/ai-assets/stills/public-good-calm-inserts/keyframes/fa09-misty-lake-vertical.png",
+      "releaseKey": "free-assets-stills--public-good-calm-inserts--keyframes--fa09-misty-lake-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--public-good-calm-inserts--keyframes--fa09-misty-lake-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa09-misty-lake-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa09-misty-lake-vertical-9x16.mp4",
+      "prompt": "Serene early morning mist over a calm lake surrounded by layered pine forest, soft pale gold sunrise light filtering through fog, gentle water reflections, no people, no boats, no buildings, no text, no logo, documentary nature cinematography, ultra clean, 1280x720 Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 991101,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

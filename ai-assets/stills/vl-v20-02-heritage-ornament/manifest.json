@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V20-02",
+  "packSlug": "vl-v20-02-heritage-ornament",
+  "titleZh": "古建与雕刻 · 历史遗迹与遗产意象",
+  "titleEn": "Heritage ornament — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V20-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-02-01",
+      "clipSlug": "v20-02-01-stone-relief-ornament",
+      "titleZh": "石刻浮雕纹样 · 源关键帧（横版）",
+      "titleEn": "Stone relief ornament · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1453964,
+      "sha256": "7ddfb6a6592e9210ee53e78c4b6a13b74068ac1f27cccff95340295891d5fd8c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-02-heritage-ornament/keyframes/V20-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of stone relief ornament, close-up traditional ornament, weathered texture, soft side light, no readable characters, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280132,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-02-02",
+      "clipSlug": "v20-02-02-wood-carving-pattern",
+      "titleZh": "木雕花纹 · 源关键帧（横版）",
+      "titleEn": "Wood carving pattern · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1297384,
+      "sha256": "c5cfa5472d9f8c305e9766350725d12607535652aa5895d08f769468ece30221",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-02-heritage-ornament/keyframes/V20-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of wood carving pattern, close-up traditional ornament, weathered texture, soft side light, no readable characters, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280172,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-02-03",
+      "clipSlug": "v20-02-03-brick-carving-and-tile-ends",
+      "titleZh": "砖雕瓦当 · 源关键帧（横版）",
+      "titleEn": "Brick carving and tile ends · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1322063,
+      "sha256": "9b73b7b41b8ff60b0405e3d9a72c28b172fa8cbbbeaf4ed3b4bad5d9d95ed622",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-02-heritage-ornament/keyframes/V20-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of brick carving and tile ends, close-up traditional ornament, weathered texture, soft side light, no readable characters, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280212,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-02-04",
+      "clipSlug": "v20-02-04-ancient-pagoda-distant-view",
+      "titleZh": "古塔远眺 · 源关键帧（横版）",
+      "titleEn": "Ancient pagoda distant view · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1347754,
+      "sha256": "3d74e6d89e9b3e0c9b02b75f35c157cfa78b5050b640505c3a2402549c8e2b1d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-02-heritage-ornament/keyframes/V20-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-02-heritage-ornament--keyframes--V20-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of a generic ancient East Asian multi-tier wooden pagoda standing on a misty forested hillside, curved tiled eaves and weathered timber, soft dawn light and layered mist, no people, no readable inscriptions, no religious symbols, no identifiable real protected site, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280252,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    }
+  ]
+}

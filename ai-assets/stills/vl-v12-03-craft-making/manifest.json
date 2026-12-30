@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V12-03",
+  "packSlug": "vl-v12-03-craft-making",
+  "titleZh": "手工艺与匠造 · 工业、能源与制造",
+  "titleEn": "Craft & making — Industry, energy & making",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V12-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-03-01",
+      "clipSlug": "v12-03-01-potter-s-wheel",
+      "titleZh": "陶轮拉坯 · 源关键帧（横版）",
+      "titleEn": "Potter's wheel · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1130396,
+      "sha256": "91f6afa154449dcf000abcd4399d3a6ba1af42de3f9240adecb423fda90a373c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-03-craft-making/keyframes/V12-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-03-craft-making--keyframes--V12-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-03-craft-making--keyframes--V12-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of a wet clay vessel forming on a spinning potter's wheel, curved clay texture and motion blur on the wheel, wooden pottery tools and bowls resting beside it, rustic studio workshop background, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273805,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V12-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-03-02",
+      "clipSlug": "v12-03-02-woodworking-shavings",
+      "titleZh": "木工刨花 · 源关键帧（横版）",
+      "titleEn": "Woodworking shavings · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1164034,
+      "sha256": "62c31e42aa3bcaa284d4dec5fac347891f70efba4532c08ecbff392d9cf7c2a5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-03-craft-making/keyframes/V12-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-03-craft-making--keyframes--V12-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-03-craft-making--keyframes--V12-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of a classic wooden hand plane resting on a carpenter's workbench surrounded by curled wood shavings, warm workshop light, chisels and timber boards nearby, no hands, no arms, no person, tools only, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273845,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V12-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-03-03",
+      "clipSlug": "v12-03-03-loom-shuttle",
+      "titleZh": "织布机梭 · 源关键帧（横版）",
+      "titleEn": "Loom shuttle · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1344666,
+      "sha256": "8dbb873846f3e63f8890aff27ada7755e40d084391d21c355944f0cde9047140",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-03-craft-making/keyframes/V12-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-03-craft-making--keyframes--V12-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-03-craft-making--keyframes--V12-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of a traditional wooden weaving loom with a wooden shuttle and taut colorful threads, detailed textile machinery, warm daylight from a workshop window, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273885,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V12-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-03-04",
+      "clipSlug": "v12-03-04-glassblowing",
+      "titleZh": "玻璃吹制 · 源关键帧（横版）",
+      "titleEn": "Glassblowing · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1136034,
+      "sha256": "75fa7d311e2ac24b82fd9ae42d3998f9f929d029fa37f40e20b3c84a3b823f41",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-03-craft-making/keyframes/V12-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-03-craft-making--keyframes--V12-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-03-craft-making--keyframes--V12-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of glowing molten glass on the end of a long metal blowpipe, bright orange glass and furnace glow in a dark glassblowing workshop, metal tools nearby, no hands, no arms, no person, object-only, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273925,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V12-03-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V12-03-05",
+      "clipSlug": "v12-03-05-blacksmith-forging",
+      "titleZh": "铁匠锻打 · 源关键帧（横版）",
+      "titleEn": "Blacksmith forging · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1294225,
+      "sha256": "f511a3db432be46f6a3f23e65eaf84055ec3039899b8767e103d1d6aff1b7915",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v12-03-craft-making/keyframes/V12-03-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v12-03-craft-making--keyframes--V12-03-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v12-03-craft-making--keyframes--V12-03-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V12-03-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V12-03-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial still-life stock photograph of a glowing hot metal bar on a blacksmith anvil with hammer and tongs resting nearby, bright sparks and forge fire glow, dark workshop background, no hands, no arms, no person, tools and metal only, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273965,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    }
+  ]
+}

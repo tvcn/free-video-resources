@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V10-04",
+  "packSlug": "vl-v10-04-energy-utilities",
+  "titleZh": "能源与管廊 · 交通、桥路与基础设施",
+  "titleEn": "Energy & utilities — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V10-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-04-01",
+      "clipSlug": "v10-04-01-wind-farm",
+      "titleZh": "风力发电场 · 源关键帧（横版）",
+      "titleEn": "Wind farm · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1018579,
+      "sha256": "c1a6b79ec7183d6a9240b89ea616d8c97bb66b49b4da336f68aa401418430f99",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-04-energy-utilities/keyframes/V10-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of wind farm, clean infrastructure in open landscape, geometric repetition, soft natural light, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272399,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-04-02",
+      "clipSlug": "v10-04-02-solar-panel-array",
+      "titleZh": "光伏板阵列 · 源关键帧（横版）",
+      "titleEn": "Solar panel array · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1386054,
+      "sha256": "ad2691c6dd2672ca6c2655c4868d0e05e1c961aeb61255e53a991d11b61dbb20",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-04-energy-utilities/keyframes/V10-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of solar panel array, clean infrastructure in open landscape, geometric repetition, soft natural light, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272439,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-04-03",
+      "clipSlug": "v10-04-03-power-transmission-towers",
+      "titleZh": "输电塔线 · 源关键帧（横版）",
+      "titleEn": "Power transmission towers · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1401384,
+      "sha256": "032fa3c83ab28ca829db8980d4ab033e1af0966612f71dbea39dd888dd78ce90",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-04-energy-utilities/keyframes/V10-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of power transmission towers, clean infrastructure in open landscape, geometric repetition, soft natural light, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272479,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-04-04",
+      "clipSlug": "v10-04-04-hydroelectric-dam",
+      "titleZh": "水电大坝 · 源关键帧（横版）",
+      "titleEn": "Hydroelectric dam · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1326325,
+      "sha256": "235a69bc47a30b4eef78cc174ef27c7d687f43410c8baa894a05d56d1cc76bc6",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-04-energy-utilities/keyframes/V10-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-04-energy-utilities--keyframes--V10-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of hydroelectric dam, clean infrastructure in open landscape, geometric repetition, soft natural light, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272519,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

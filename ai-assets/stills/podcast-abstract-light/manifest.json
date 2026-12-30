@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA01",
+  "packSlug": "podcast-abstract-light",
+  "titleZh": "播客与访谈 · 金蓝光斑与演播室虚化",
+  "titleEn": "Podcast & interview: golden-blue bokeh and defocused studio",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA01",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa01-light-waves.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa01-light-waves",
+      "clipSlug": "fa01-light-waves",
+      "titleZh": "金蓝光斑波动 · 源关键帧（横版）",
+      "titleEn": "Golden-blue light bokeh waves · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 896251,
+      "sha256": "e5802932e10c713a35fcb155a666158f22cb32ea3039d90e5da151c8953ace35",
+      "url": "https://res.tvcn.org/ai-assets/stills/podcast-abstract-light/keyframes/fa01-light-waves.png",
+      "releaseKey": "free-assets-stills--podcast-abstract-light--keyframes--fa01-light-waves.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--podcast-abstract-light--keyframes--fa01-light-waves.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa01-light-waves.mp4",
+        "videos/fa01-light-waves-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa01-light-waves.mp4",
+      "prompt": "Abstract cinematic background of soft golden and deep blue light bokeh slowly drifting across dark velvet, subtle lens flares, no people, no text, no logo, ultra clean premium studio backdrop, 16:9",
+      "seed": 290101,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa01-studio-blur.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa01-studio-blur",
+      "clipSlug": "fa01-studio-blur",
+      "titleZh": "深色演播室虚化背景 · 源关键帧（横版）",
+      "titleEn": "Dark studio defocused background · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 977164,
+      "sha256": "80d0181257f91447284b4192b90083002d95441857961fee047cd1ef02100955",
+      "url": "https://res.tvcn.org/ai-assets/stills/podcast-abstract-light/keyframes/fa01-studio-blur.png",
+      "releaseKey": "free-assets-stills--podcast-abstract-light--keyframes--fa01-studio-blur.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--podcast-abstract-light--keyframes--fa01-studio-blur.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa01-studio-blur.mp4"
+      ],
+      "sourceVideo": "videos/fa01-studio-blur.mp4",
+      "prompt": "Cinematic dark podcast studio background, warm amber rim lights and cool teal shadows heavily defocused, gentle volumetric haze, empty room, no people, no microphone, no text, no logo, premium editorial still, 16:9",
+      "seed": 290102,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa01-light-waves-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa01-light-waves",
+      "clipSlug": "fa01-light-waves",
+      "titleZh": "金蓝光斑波动 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Golden-blue light bokeh waves · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 916053,
+      "sha256": "1f9711c7982dd0526330aaa34bcdeaa0a587cadbca77a1cb0f16da4858661fa4",
+      "url": "https://res.tvcn.org/ai-assets/stills/podcast-abstract-light/keyframes/fa01-light-waves-vertical.png",
+      "releaseKey": "free-assets-stills--podcast-abstract-light--keyframes--fa01-light-waves-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--podcast-abstract-light--keyframes--fa01-light-waves-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa01-light-waves-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa01-light-waves-vertical-9x16.mp4",
+      "prompt": "Abstract cinematic background of soft golden and deep blue light bokeh slowly drifting across dark velvet, subtle lens flares, no people, no text, no logo, ultra clean premium studio backdrop, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990101,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

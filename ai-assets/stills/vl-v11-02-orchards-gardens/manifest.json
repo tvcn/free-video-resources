@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V11-02",
+  "packSlug": "vl-v11-02-orchards-gardens",
+  "titleZh": "园地与果园 · 农业、乡村与田野",
+  "titleEn": "Orchards & gardens — Agriculture & countryside",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V11-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-02-01",
+      "clipSlug": "v11-02-01-vineyard",
+      "titleZh": "葡萄园 · 源关键帧（横版）",
+      "titleEn": "Vineyard · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1715271,
+      "sha256": "94a5faedf0fad29d73292c7bed21e9c656dcae9d6413dc6216f27c2e37f68e72",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-02-orchards-gardens/keyframes/V11-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of vineyard, tidy cultivated rows, natural daylight, clean perspective, abundant plants, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272880,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-02-02",
+      "clipSlug": "v11-02-02-tea-garden-terraces",
+      "titleZh": "茶园梯田 · 源关键帧（横版）",
+      "titleEn": "Tea garden terraces · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1857368,
+      "sha256": "f2eeec1a57db3b82e7a58eea16bf86294880a6a66dfb32a461675c84d98a08d8",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-02-orchards-gardens/keyframes/V11-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tea garden terraces, tidy cultivated rows, natural daylight, clean perspective, abundant plants, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272920,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-02-03",
+      "clipSlug": "v11-02-03-orchard-with-fruit",
+      "titleZh": "果园挂果 · 源关键帧（横版）",
+      "titleEn": "Orchard with fruit · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1807686,
+      "sha256": "61c24b7d442e3bb5d0472ea0ea61c214f937d8c61582bb02b2e682ed87f82e01",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-02-orchards-gardens/keyframes/V11-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of orchard with fruit, tidy cultivated rows, natural daylight, clean perspective, abundant plants, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272960,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-02-04",
+      "clipSlug": "v11-02-04-greenhouse-interior",
+      "titleZh": "温室大棚 · 源关键帧（横版）",
+      "titleEn": "Greenhouse interior · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1525260,
+      "sha256": "dbdbf5cee8cf74b4e75766cfb9233b4054ba3d3dcf70780f5b07609e51f516b2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-02-orchards-gardens/keyframes/V11-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-02-orchards-gardens--keyframes--V11-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of greenhouse interior, tidy cultivated rows, natural daylight, clean perspective, abundant plants, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273000,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

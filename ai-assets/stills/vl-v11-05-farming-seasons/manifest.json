@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V11-05",
+  "packSlug": "vl-v11-05-farming-seasons",
+  "titleZh": "农时与天气 · 农业、乡村与田野",
+  "titleEn": "Farming seasons — Agriculture & countryside",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 3,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V11-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-05-01",
+      "clipSlug": "v11-05-01-field-ridge-after-rain",
+      "titleZh": "雨后田埂 · 源关键帧（横版）",
+      "titleEn": "Field ridge after rain · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1568961,
+      "sha256": "3e5e8af1de8e54910b22c398dcc7b35820777c61c903f3ecb4b35602966bfd84",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-05-farming-seasons/keyframes/V11-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-05-farming-seasons--keyframes--V11-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-05-farming-seasons--keyframes--V11-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of field ridge after rain, seasonal farmland atmosphere, natural colors, wide landscape or field detail, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273324,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-05-02",
+      "clipSlug": "v11-05-02-autumn-harvest-fields",
+      "titleZh": "秋收田野 · 源关键帧（横版）",
+      "titleEn": "Autumn harvest fields · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1619632,
+      "sha256": "75794ad5a149e54b4d432eace2be24261c77478089c781f20c418e31b4c5a684",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-05-farming-seasons/keyframes/V11-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-05-farming-seasons--keyframes--V11-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-05-farming-seasons--keyframes--V11-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of autumn harvest fields, seasonal farmland atmosphere, natural colors, wide landscape or field detail, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273364,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V11-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V11-05-03",
+      "clipSlug": "v11-05-03-snow-covered-farmland",
+      "titleZh": "雪覆农田 · 源关键帧（横版）",
+      "titleEn": "Snow-covered farmland · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1794428,
+      "sha256": "6a60df80cc9f3d8ce242c1093c4c3bb95a0b9d4f595cc237f8108eaa322a2458",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v11-05-farming-seasons/keyframes/V11-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v11-05-farming-seasons--keyframes--V11-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v11-05-farming-seasons--keyframes--V11-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V11-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V11-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snow-covered farmland, seasonal farmland atmosphere, natural colors, wide landscape or field detail, editorial agricultural landscape photography, natural patterns, fresh earthy colors, soft daylight, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 273404,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

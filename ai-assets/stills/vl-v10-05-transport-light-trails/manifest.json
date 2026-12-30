@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V10-05",
+  "packSlug": "vl-v10-05-transport-light-trails",
+  "titleZh": "交通光迹 · 交通、桥路与基础设施",
+  "titleEn": "Transport light trails — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V10-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-05-01",
+      "clipSlug": "v10-05-01-car-light-trails",
+      "titleZh": "车流光轨 · 源关键帧（横版）",
+      "titleEn": "Car light trails · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1300273,
+      "sha256": "68cf94e51a0c6c886c611ee44c897126e580527c97e29d66ba6c0e05a85edaa8",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-05-transport-light-trails/keyframes/V10-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of car light trails, long exposure light trails, clean night scene, smooth flowing lines, no readable signs, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272547,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-05-02",
+      "clipSlug": "v10-05-02-boat-wake-on-the-sea",
+      "titleZh": "船迹海面 · 源关键帧（横版）",
+      "titleEn": "Boat wake on the sea · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1102558,
+      "sha256": "463984bd4908c7497538b3673d9f4c148fd764b6a45e90488689843fe38657a6",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-05-transport-light-trails/keyframes/V10-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of boat wake on the sea, long exposure light trails, clean night scene, smooth flowing lines, no readable signs, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272587,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-05-03",
+      "clipSlug": "v10-05-03-airplane-contrails-in-the-sky",
+      "titleZh": "飞机尾迹天空 · 源关键帧（横版）",
+      "titleEn": "Airplane contrails in the sky · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1076036,
+      "sha256": "bf6a19225bcd90ed911ca6e3a4bb77f6282c58652ad8e40ae26832c38a0ea48e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-05-transport-light-trails/keyframes/V10-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of airplane contrails in the sky, long exposure light trails, clean night scene, smooth flowing lines, no readable signs, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272627,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-05-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-05-04",
+      "clipSlug": "v10-05-04-airport-runway-lights",
+      "titleZh": "机场跑道灯光 · 源关键帧（横版）",
+      "titleEn": "Airport runway lights · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1264616,
+      "sha256": "54779320bea53733ca8e2e40113a2713a15c53b2d27e2985b84e1cddd39ca6a8",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-05-transport-light-trails/keyframes/V10-05-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-05-transport-light-trails--keyframes--V10-05-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-05-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-05-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of airport runway lights, long exposure light trails, clean night scene, smooth flowing lines, no readable signs, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272667,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

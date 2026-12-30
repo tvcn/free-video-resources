@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V08-04",
+  "packSlug": "vl-v08-04-towns-villages",
+  "titleZh": "小城、乡村与聚落 · 城市与聚落",
+  "titleEn": "Towns & villages — Cities & settlements",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V08-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-04-01",
+      "clipSlug": "v08-04-01-water-town-canal-imagery",
+      "titleZh": "水乡古镇意象 · 源关键帧（横版）",
+      "titleEn": "Water town canal imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1503193,
+      "sha256": "0575ca6eb1a9dbadf5d9326a61e9b9de780456df768d7ed6bd58ad54717150a8",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-04-towns-villages/keyframes/V08-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of water town canal imagery, picturesque small settlement, stylized regional imagery, no readable signs, soft natural light, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270290,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-04-02",
+      "clipSlug": "v08-04-02-hillside-village-with-terraces",
+      "titleZh": "山村梯田环绕 · 源关键帧（横版）",
+      "titleEn": "Hillside village with terraces · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1606051,
+      "sha256": "d5672c069bfc62238bbd1510ea3df05f124438e1c9ee5262ced8ec4ce2165cf2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-04-towns-villages/keyframes/V08-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of hillside village with terraces, picturesque small settlement, stylized regional imagery, no readable signs, soft natural light, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270330,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-04-03",
+      "clipSlug": "v08-04-03-seaside-fishing-village",
+      "titleZh": "海边渔村 · 源关键帧（横版）",
+      "titleEn": "Seaside fishing village · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1459800,
+      "sha256": "fbc69e72fa129b068ff47cedae7d37fea97df6fd5bcf579c744a268aa2bd61ad",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-04-towns-villages/keyframes/V08-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of seaside fishing village, picturesque small settlement, stylized regional imagery, no readable signs, soft natural light, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270370,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-04-04",
+      "clipSlug": "v08-04-04-european-small-town-square-imagery",
+      "titleZh": "欧洲小镇广场意象 · 源关键帧（横版）",
+      "titleEn": "European small town square imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1391143,
+      "sha256": "f7111e806d724b4f61d2537eab160708c7e27199894985072f924276c287e5af",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-04-towns-villages/keyframes/V08-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of european small town square imagery, picturesque small settlement, stylized regional imagery, no readable signs, soft natural light, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270410,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V08-04-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V08-04-05",
+      "clipSlug": "v08-04-05-desert-oasis-settlement-imagery",
+      "titleZh": "沙漠绿洲聚落意象 · 源关键帧（横版）",
+      "titleEn": "Desert oasis settlement imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1375461,
+      "sha256": "65d8b100778c2177023404e01f23348aea807d2e9b8e12730674833ed6b24ee9",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v08-04-towns-villages/keyframes/V08-04-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v08-04-towns-villages--keyframes--V08-04-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V08-04-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V08-04-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of desert oasis settlement imagery, picturesque small settlement, stylized regional imagery, no readable signs, soft natural light, architectural cityscape photography, clean composition, precise perspective, no readable signage, no logos. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270450,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

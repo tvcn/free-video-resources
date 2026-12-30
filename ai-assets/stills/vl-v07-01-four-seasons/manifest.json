@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V07-01",
+  "packSlug": "vl-v07-01-four-seasons",
+  "titleZh": "四季光谱 · 季节、光影与自然氛围",
+  "titleEn": "Four seasons — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V07-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-01-01",
+      "clipSlug": "v07-01-01-spring-blossom-signal",
+      "titleZh": "春日花信 · 源关键帧（横版）",
+      "titleEn": "Spring blossom signal · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1255343,
+      "sha256": "71608800e0652cb039e3b1c125d9cf8fae9c8ce4ee8fdf391121394a8e4a24e3",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-01-four-seasons/keyframes/V07-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of spring blossom signal, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 268921,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-01-02",
+      "clipSlug": "v07-01-02-summer-forest-light-beams",
+      "titleZh": "盛夏森林光束 · 源关键帧（横版）",
+      "titleEn": "Summer forest light beams · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1579789,
+      "sha256": "056fce7804f479bd16b4a051ec0a04c2133cfba14e210f4a531f84cddca03d2d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-01-four-seasons/keyframes/V07-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of summer forest light beams, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 268961,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-01-03",
+      "clipSlug": "v07-01-03-autumn-leaves-avenue",
+      "titleZh": "秋日落叶大道 · 源关键帧（横版）",
+      "titleEn": "Autumn leaves avenue · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1570908,
+      "sha256": "e2dd65db9b9bdde9b2b9d39e5232cf85ae92960543f0883158adce448b7172f9",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-01-four-seasons/keyframes/V07-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of autumn leaves avenue, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269001,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-01-04",
+      "clipSlug": "v07-01-04-winter-snow-and-warm-sunlight",
+      "titleZh": "冬日雪地暖阳 · 源关键帧（横版）",
+      "titleEn": "Winter snow and warm sunlight · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1424574,
+      "sha256": "6d7f0b90cb6e9942df4c2b0693219c84b5e28e4c48dd5fe34eeee22b1cbf2416",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-01-four-seasons/keyframes/V07-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of winter snow and warm sunlight, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269041,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-01-05",
+      "clipSlug": "v07-01-05-warm-window-in-a-winter-night",
+      "titleZh": "冬夜暖光窗景 · 源关键帧（横版）",
+      "titleEn": "Warm window in a winter night · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1124785,
+      "sha256": "b8c20d925ede887065facac5d1b1952bde83f6a2738133e3bbb16b12a5b5ab21",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-01-four-seasons/keyframes/V07-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-01-four-seasons--keyframes--V07-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of warm window in a winter night, seasonal atmosphere, natural color palette, soft cinematic light, wide or medium shot, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269081,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

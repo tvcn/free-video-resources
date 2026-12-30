@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V19-02",
+  "packSlug": "vl-v19-02-outdoor-sports",
+  "titleZh": "户外运动场景 · 运动、场地与活力",
+  "titleEn": "Outdoor sports scenes — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V19-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-02-01",
+      "clipSlug": "v19-02-01-running-track-at-dawn",
+      "titleZh": "跑步道晨光 · 源关键帧（横版）",
+      "titleEn": "Running track at dawn · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1312609,
+      "sha256": "a4b52336a9f86cfa82ee9093d12e6ca8f3ad34a6eb0414f42941f77982d52e08",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-02-outdoor-sports/keyframes/V19-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of running track at dawn, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279466,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-02-02",
+      "clipSlug": "v19-02-02-mountain-bike-trail",
+      "titleZh": "山地骑行道 · 源关键帧（横版）",
+      "titleEn": "Mountain bike trail · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1531344,
+      "sha256": "be814363d5cae08453f3dfd5c7e263401a2e9a4f5630f3f1e2d3f4befe7fc616",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-02-outdoor-sports/keyframes/V19-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of mountain bike trail, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279506,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-02-03",
+      "clipSlug": "v19-02-03-ski-slope",
+      "titleZh": "滑雪道 · 源关键帧（横版）",
+      "titleEn": "Ski slope · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1497568,
+      "sha256": "9ee88bc6fcbc91d45c360d231b78d3957a961c54e9ab2a3a4dc940a035e5a1d3",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-02-outdoor-sports/keyframes/V19-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ski slope, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279546,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-02-04",
+      "clipSlug": "v19-02-04-surfing-coast",
+      "titleZh": "冲浪海岸 · 源关键帧（横版）",
+      "titleEn": "Surfing coast · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1361640,
+      "sha256": "9ae95527b7ed3fa351ebf9662d0a5d6baca666c18b12e4831a09e8b556e9cd29",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-02-outdoor-sports/keyframes/V19-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of surfing coast, scenic outdoor sports setting, crisp air, natural light, no close people, no brand marks, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279586,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-02-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-02-05",
+      "clipSlug": "v19-02-05-kayaking-lake",
+      "titleZh": "皮划艇湖面 · 源关键帧（横版）",
+      "titleEn": "Kayaking lake · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1202039,
+      "sha256": "d59ce2d6fa29801accfc258946365a4f149d6a700eaaf49525c4881312cc4e36",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-02-outdoor-sports/keyframes/V19-02-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-02-outdoor-sports--keyframes--V19-02-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-02-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-02-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of an empty yellow kayak resting on calm clear mountain lake water beside a wooden paddle, gentle ripples and reflections of forested hills, morning light, no people, no person, no hands, no face, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279626,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    }
+  ]
+}

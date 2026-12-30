@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V15-04",
+  "packSlug": "vl-v15-04-dining-tables",
+  "titleZh": "餐桌与宴席 · 食物、饮品与餐桌",
+  "titleEn": "Dining tables — Food, drinks & table",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V15-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-04-01",
+      "clipSlug": "v15-04-01-chinese-round-table-dishes",
+      "titleZh": "中式圆桌菜肴 · 源关键帧（横版）",
+      "titleEn": "Chinese round table dishes · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1296195,
+      "sha256": "837dab96ea435f8feb732c35fabbd2264ee18efe63516fb6c865ee39f6c146bd",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-04-dining-tables/keyframes/V15-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of chinese round table dishes, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276432,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-04-02",
+      "clipSlug": "v15-04-02-western-long-table-still-life",
+      "titleZh": "西式长桌静物 · 源关键帧（横版）",
+      "titleEn": "Western long table still life · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1461254,
+      "sha256": "e52cfb7420cfaa0845cebf0683f03a960c8fdefa0afb4c5090f869d8fd0578dc",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-04-dining-tables/keyframes/V15-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of western long table still life, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276472,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-04-03",
+      "clipSlug": "v15-04-03-picnic-setting",
+      "titleZh": "野餐布景 · 源关键帧（横版）",
+      "titleEn": "Picnic setting · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1461492,
+      "sha256": "5b155327e6e57a1af6a6eb66a801c1a83d3810750aac63e1840e1dce48692b0f",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-04-dining-tables/keyframes/V15-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of picnic setting, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276512,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-04-04",
+      "clipSlug": "v15-04-04-breakfast-table",
+      "titleZh": "早餐桌面 · 源关键帧（横版）",
+      "titleEn": "Breakfast table · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1332472,
+      "sha256": "ee0322910088f2619e77cc3695adfd5d1e0ceef6480e79d2cfb4d06153bc042c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-04-dining-tables/keyframes/V15-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of breakfast table, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276552,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V15-04-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V15-04-05",
+      "clipSlug": "v15-04-05-festive-dining-table",
+      "titleZh": "节庆餐桌 · 源关键帧（横版）",
+      "titleEn": "Festive dining table · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1444496,
+      "sha256": "b8e0436079f141fa5da57ee2e5703e2123cd7be1ddf4d009dda9f8de630d5db5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v15-04-dining-tables/keyframes/V15-04-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v15-04-dining-tables--keyframes--V15-04-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V15-04-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V15-04-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of festive dining table, overhead or wide editorial table setting, natural light, no people, no readable menus or labels, editorial food photography, fresh ingredients, soft window light, clean background, no labels, no packaging, no people or hands. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 276592,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

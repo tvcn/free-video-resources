@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V13-04",
+  "packSlug": "vl-v13-04-digital-space",
+  "titleZh": "数字空间 · 科技、网络与未来",
+  "titleEn": "Digital space — Tech, networks & future",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V13-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-04-01",
+      "clipSlug": "v13-04-01-cyberpunk-city-imagery",
+      "titleZh": "赛博城市意象 · 源关键帧（横版）",
+      "titleEn": "Cyberpunk city imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1320870,
+      "sha256": "9024d1a0fa5983756f70c3f9308fda95b7a66b64d3b17b0668a4e34d1086c4ce",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-04-digital-space/keyframes/V13-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-04-digital-space--keyframes--V13-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-04-digital-space--keyframes--V13-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of cyberpunk city imagery, abstract digital environment, refined cinematic lighting, no readable text or UI, elegant not cluttered, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274730,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-04-02",
+      "clipSlug": "v13-04-02-virtual-grid-space",
+      "titleZh": "虚拟网格空间 · 源关键帧（横版）",
+      "titleEn": "Virtual grid space · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1348542,
+      "sha256": "74837b6b9a12ea522e11175232b914f5fb0edb1ea841af8048a4cf74242d4ecc",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-04-digital-space/keyframes/V13-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-04-digital-space--keyframes--V13-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-04-digital-space--keyframes--V13-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of virtual grid space, abstract digital environment, refined cinematic lighting, no readable text or UI, elegant not cluttered, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274770,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-04-03",
+      "clipSlug": "v13-04-03-particle-neural-network",
+      "titleZh": "粒子神经网络 · 源关键帧（横版）",
+      "titleEn": "Particle neural network · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1465081,
+      "sha256": "1f3299c747195c646d4ed702d0e1e74a3799cee0d47334c3822c4ef9e434ad87",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-04-digital-space/keyframes/V13-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-04-digital-space--keyframes--V13-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-04-digital-space--keyframes--V13-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of particle neural network, abstract digital environment, refined cinematic lighting, no readable text or UI, elegant not cluttered, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274810,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-04-04",
+      "clipSlug": "v13-04-04-digital-tunnel",
+      "titleZh": "数字隧道 · 源关键帧（横版）",
+      "titleEn": "Digital tunnel · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1571458,
+      "sha256": "427a4f35bb92ecb18c718b59b86f00c99105feaf2ea0168b6b567befbc1ccce0",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-04-digital-space/keyframes/V13-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-04-digital-space--keyframes--V13-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-04-digital-space--keyframes--V13-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of digital tunnel, abstract digital environment, refined cinematic lighting, no readable text or UI, elegant not cluttered, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274850,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-04-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-04-05",
+      "clipSlug": "v13-04-05-ai-neural-form-imagery",
+      "titleZh": "AI 神经形态意象 · 源关键帧（横版）",
+      "titleEn": "AI neural form imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1373123,
+      "sha256": "ca32e91102859414c93cf57ba6f168219d31cf6a510d7d30eaed787f539590d9",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-04-digital-space/keyframes/V13-04-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-04-digital-space--keyframes--V13-04-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-04-digital-space--keyframes--V13-04-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-04-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-04-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of aI neural form imagery, abstract digital environment, refined cinematic lighting, no readable text or UI, elegant not cluttered, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274890,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

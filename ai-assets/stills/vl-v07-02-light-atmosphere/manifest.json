@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V07-02",
+  "packSlug": "vl-v07-02-light-atmosphere",
+  "titleZh": "光线氛围 · 季节、光影与自然氛围",
+  "titleEn": "Light & atmosphere — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V07-02-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-02-01",
+      "clipSlug": "v07-02-01-tyndall-light-in-a-forest",
+      "titleZh": "森林丁达尔光 · 源关键帧（横版）",
+      "titleEn": "Tyndall light in a forest · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1367904,
+      "sha256": "7c9fb21a85fb77b30a81ddb5f3bb8e8ee73774e3af5d587d74973dbc933edcff",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-02-light-atmosphere/keyframes/V07-02-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-02-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-02-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tyndall light in a forest, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269106,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-02-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-02-02",
+      "clipSlug": "v07-02-02-backlit-grass-blades",
+      "titleZh": "草叶逆光 · 源关键帧（横版）",
+      "titleEn": "Backlit grass blades · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1219456,
+      "sha256": "c541ee96a28963199bbfd5ed14f579007c50f95117062cc8a567e77bd5da9a66",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-02-light-atmosphere/keyframes/V07-02-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-02-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-02-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of backlit grass blades, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269146,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-02-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-02-03",
+      "clipSlug": "v07-02-03-sparkling-water-surface",
+      "titleZh": "水面波光 · 源关键帧（横版）",
+      "titleEn": "Sparkling water surface · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1083970,
+      "sha256": "52e816ad4a5bcdbc48c868c2787b1e5ebc2322abd516caf2594fc346578813c7",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-02-light-atmosphere/keyframes/V07-02-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-02-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-02-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sparkling water surface, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269186,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-02-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-02-04",
+      "clipSlug": "v07-02-04-warm-light-on-a-rock-face",
+      "titleZh": "岩石暖光 · 源关键帧（横版）",
+      "titleEn": "Warm light on a rock face · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1388354,
+      "sha256": "4ba340fa4e898b8b8d971eefb8d2c0761bb48d019ec783ccf1f52dbb1bd25870",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-02-light-atmosphere/keyframes/V07-02-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-02-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-02-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of warm light on a rock face, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269226,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-02-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-02-05",
+      "clipSlug": "v07-02-05-cold-moonlight-glow",
+      "titleZh": "冷月清辉 · 源关键帧（横版）",
+      "titleEn": "Cold moonlight glow · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1002720,
+      "sha256": "91c50a5a949947599af5536df948638f5d7f05da9f1432421f74d41938aad9a9",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-02-light-atmosphere/keyframes/V07-02-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-02-light-atmosphere--keyframes--V07-02-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-02-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-02-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of cold moonlight glow, beautiful natural light, volumetric rays or glow, clean composition, realistic photography, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269266,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

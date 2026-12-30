@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V09-05",
+  "packSlug": "vl-v09-05-public-spaces",
+  "titleZh": "公共空间 · 建筑与室内空间",
+  "titleEn": "Public spaces — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V09-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-05-01",
+      "clipSlug": "v09-05-01-modern-public-plaza",
+      "titleZh": "现代广场 · 源关键帧（横版）",
+      "titleEn": "Modern public plaza · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1231922,
+      "sha256": "6b882e03414098ad9d6bcf654b9a7978badff00ac814493be6d66492d7a97c68",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-05-public-spaces/keyframes/V09-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of modern public plaza, empty contemporary public space, inviting natural light, clean wide shot, no people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271511,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-05-02",
+      "clipSlug": "v09-05-02-pocket-park",
+      "titleZh": "口袋公园 · 源关键帧（横版）",
+      "titleEn": "Pocket park · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1469877,
+      "sha256": "0fc56774dc115478a89726fa05e623e9cde4afb0caa1b35b3cbbbbeecd1d370a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-05-public-spaces/keyframes/V09-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of pocket park, empty contemporary public space, inviting natural light, clean wide shot, no people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271551,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-05-03",
+      "clipSlug": "v09-05-03-pedestrian-bridge-and-corridor",
+      "titleZh": "人行桥连廊 · 源关键帧（横版）",
+      "titleEn": "Pedestrian bridge and corridor · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1244283,
+      "sha256": "aee94b54112591356adb00ef7c1ba64a5c9212bdcea829eb65c9488ab66e4b7a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-05-public-spaces/keyframes/V09-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of pedestrian bridge and corridor, empty contemporary public space, inviting natural light, clean wide shot, no people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271591,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-05-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-05-04",
+      "clipSlug": "v09-05-04-rooftop-terrace",
+      "titleZh": "屋顶露台 · 源关键帧（横版）",
+      "titleEn": "Rooftop terrace · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1181747,
+      "sha256": "f0c7d6e5a1ba8e5d7aaf8ff749617564e9d4791a55c93d61f34522274eb18e7e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-05-public-spaces/keyframes/V09-05-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-05-public-spaces--keyframes--V09-05-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-05-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-05-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of rooftop terrace, empty contemporary public space, inviting natural light, clean wide shot, no people, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 271631,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

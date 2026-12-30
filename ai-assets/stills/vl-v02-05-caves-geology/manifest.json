@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V02-05",
+  "packSlug": "vl-v02-05-caves-geology",
+  "titleZh": "谷地、洞穴与地质 · 山岳与陆地形貌",
+  "titleEn": "Caves & geology — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V02-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-05-01",
+      "clipSlug": "v02-05-01-limestone-cave-stalactites",
+      "titleZh": "溶洞钟乳石 · 源关键帧（横版）",
+      "titleEn": "Limestone cave stalactites · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1580183,
+      "sha256": "31a9f25f3725eadd0871b78bf5279512ba8289d73e6bd40b54f9e41682a1018e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-05-caves-geology/keyframes/V02-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of limestone cave stalactites, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263149,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-05-02",
+      "clipSlug": "v02-05-02-tiankeng-sinkhole-and-gorge",
+      "titleZh": "天坑地缝 · 源关键帧（横版）",
+      "titleEn": "Tiankeng sinkhole and gorge · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1773408,
+      "sha256": "75795f0bde6e4062d28e9871f400160779e8879d5eaacb1ab62441f9115db87a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-05-caves-geology/keyframes/V02-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tiankeng sinkhole and gorge, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263189,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-05-03",
+      "clipSlug": "v02-05-03-stone-forest-pinnacles",
+      "titleZh": "石林 · 源关键帧（横版）",
+      "titleEn": "Stone forest pinnacles · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1726919,
+      "sha256": "e91fba18469b8edb56bc7eafe2831807e87f5fb642177aeaa3db7bb56dc1cc8c",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-05-caves-geology/keyframes/V02-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of stone forest pinnacles, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263229,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-05-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-05-04",
+      "clipSlug": "v02-05-04-geothermal-hot-spring-landforms",
+      "titleZh": "地热温泉地貌 · 源关键帧（横版）",
+      "titleEn": "Geothermal hot spring landforms · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1733840,
+      "sha256": "0e17731cce63441c074b3b9c77993a0a163d097e69514ae3fc275f0e52dfed37",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-05-caves-geology/keyframes/V02-05-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-05-caves-geology--keyframes--V02-05-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-05-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-05-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of geothermal hot spring landforms, natural cave or rock formation, moist mineral detail, atmospheric lighting, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263269,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

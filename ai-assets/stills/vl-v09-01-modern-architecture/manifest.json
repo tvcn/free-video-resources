@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V09-01",
+  "packSlug": "vl-v09-01-modern-architecture",
+  "titleZh": "现代建筑 · 建筑与室内空间",
+  "titleEn": "Modern architecture — Architecture & interiors",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V09-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-01-01",
+      "clipSlug": "v09-01-01-glass-curtain-wall-tower",
+      "titleZh": "玻璃幕墙塔楼 · 源关键帧（横版）",
+      "titleEn": "Glass curtain wall tower · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1156200,
+      "sha256": "4076b98d5be59a95df4af3b578d39f940b9ff8fe90731ea62326eeeffc5deaa2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-01-modern-architecture/keyframes/V09-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of glass curtain wall tower, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270771,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-01-02",
+      "clipSlug": "v09-01-02-flowing-museum-exterior",
+      "titleZh": "流线型美术馆 · 源关键帧（横版）",
+      "titleEn": "Flowing museum exterior · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1154879,
+      "sha256": "8fbc47fc266aff17cec0c5f096c018c84512117545def85e823c310c6185fb51",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-01-modern-architecture/keyframes/V09-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of flowing museum exterior, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270811,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-01-03",
+      "clipSlug": "v09-01-03-exposed-concrete-architecture",
+      "titleZh": "清水混凝土建筑 · 源关键帧（横版）",
+      "titleEn": "Exposed concrete architecture · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1100816,
+      "sha256": "0d175408f3d2362f35b18ed0bed32760e579b08aa03cc32a3b2879f7a78ebe28",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-01-modern-architecture/keyframes/V09-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of exposed concrete architecture, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270851,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-01-04",
+      "clipSlug": "v09-01-04-cantilevered-structure",
+      "titleZh": "悬挑结构 · 源关键帧（横版）",
+      "titleEn": "Cantilevered structure · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1150757,
+      "sha256": "dc38140daf12e1567d96f191dd62037a2342a3ab43a33bd3b669abc0ec89d1dc",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-01-modern-architecture/keyframes/V09-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of cantilevered structure, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270891,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V09-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V09-01-05",
+      "clipSlug": "v09-01-05-futuristic-dome",
+      "titleZh": "未来感穹顶 · 源关键帧（横版）",
+      "titleEn": "Futuristic dome · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1279319,
+      "sha256": "ca265137bc86bb3d7713411df6640c06da56984c06ed8aa340d2f0fd92e21af0",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v09-01-modern-architecture/keyframes/V09-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v09-01-modern-architecture--keyframes--V09-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V09-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V09-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of futuristic dome, award-winning contemporary architecture photography, clean lines, precise perspective, no signage, award-winning architecture photography, clean geometric lines, refined natural light, empty space, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 270931,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

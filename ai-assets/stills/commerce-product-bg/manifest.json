@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA12",
+  "packSlug": "commerce-product-bg",
+  "titleZh": "商业增长 · 暖金丝绸展台与冷蓝金属光束",
+  "titleEn": "Commerce growth: warm gold silk podium and cool blue metal light beams",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA12",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa12-blue-metal.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa12-blue-metal",
+      "clipSlug": "fa12-blue-metal",
+      "titleZh": "冷蓝金属几何光束 · 源关键帧（横版）",
+      "titleEn": "Cool blue metallic platform and light beams · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1009269,
+      "sha256": "3c3e11e26e9478251b97e79032c777e26bdeb8ea5d4c072ff717ae41216745a6",
+      "url": "https://res.tvcn.org/ai-assets/stills/commerce-product-bg/keyframes/fa12-blue-metal.png",
+      "releaseKey": "free-assets-stills--commerce-product-bg--keyframes--fa12-blue-metal.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--commerce-product-bg--keyframes--fa12-blue-metal.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa12-blue-metal.mp4"
+      ],
+      "sourceVideo": "videos/fa12-blue-metal.mp4",
+      "prompt": "Futuristic empty product stage of brushed cool blue metal and frosted glass geometric blocks, thin diagonal light beams, clean tech commercial background, soft reflections, no product, no text, no logo, no people, 16:9, 1280x720",
+      "seed": 291108,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa12-gold-silk.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa12-gold-silk",
+      "clipSlug": "fa12-gold-silk",
+      "titleZh": "暖金丝绸光影展台 · 源关键帧（横版）",
+      "titleEn": "Warm gold silk gradient podium · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 936560,
+      "sha256": "64ad8cc6b9bf7291999e0be656429a80bfac222b1256550c1d5b5c2977caedb3",
+      "url": "https://res.tvcn.org/ai-assets/stills/commerce-product-bg/keyframes/fa12-gold-silk.png",
+      "releaseKey": "free-assets-stills--commerce-product-bg--keyframes--fa12-gold-silk.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--commerce-product-bg--keyframes--fa12-gold-silk.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa12-gold-silk.mp4",
+        "videos/fa12-gold-silk-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa12-gold-silk.mp4",
+      "prompt": "Luxury empty product display podium with flowing warm champagne-gold silk waves in background, soft studio rim light, subtle floating dust particles, elegant premium commercial backdrop, no product, no text, no logo, no people, 16:9, 1280x720",
+      "seed": 291107,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa12-gold-silk-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa12-gold-silk",
+      "clipSlug": "fa12-gold-silk",
+      "titleZh": "暖金丝绸光影展台 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Warm gold silk gradient podium · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 901481,
+      "sha256": "b25272e8350926767e5342ee742d0abe7dd57676c4c6898bf13c217ebf987c1b",
+      "url": "https://res.tvcn.org/ai-assets/stills/commerce-product-bg/keyframes/fa12-gold-silk-vertical.png",
+      "releaseKey": "free-assets-stills--commerce-product-bg--keyframes--fa12-gold-silk-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--commerce-product-bg--keyframes--fa12-gold-silk-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa12-gold-silk-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa12-gold-silk-vertical-9x16.mp4",
+      "prompt": "Luxury empty product display podium with flowing warm champagne-gold silk waves in background, soft studio rim light, subtle floating dust particles, elegant premium commercial backdrop, no product, no text, no logo, no people, 1280x720 Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 991107,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

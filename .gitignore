@@ -5,3 +5,6 @@ ai-assets/files/*.zip
 # 防止误把预览/海报图片放进 VL 包目录
 ai-assets/files/vl-*/previews/
 ai-assets/files/vl-*/posters/
+# 源关键帧（I2V 起帧图）PNG 与 ZIP 同样走 GitHub Releases；Git 仅保留 manifest/README/LICENSE/checksums 元数据。
+ai-assets/stills/**/*.png
+ai-assets/stills/*.zip

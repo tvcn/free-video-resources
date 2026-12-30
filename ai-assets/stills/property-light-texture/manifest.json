@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA06",
+  "packSlug": "property-light-texture",
+  "titleZh": "家装空间 · 窗纱日光与木石材质",
+  "titleEn": "Interior space: sheer-curtain light and wood-stone texture",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA06",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa06-curtain-light.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa06-curtain-light",
+      "clipSlug": "fa06-curtain-light",
+      "titleZh": "窗纱日光 · 源关键帧（横版）",
+      "titleEn": "Sunlight through sheer curtain · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 987681,
+      "sha256": "11ac07189ad8dc823465fe314d2658a123ce4824f87149c7322c5c17ef9ec146",
+      "url": "https://res.tvcn.org/ai-assets/stills/property-light-texture/keyframes/fa06-curtain-light.png",
+      "releaseKey": "free-assets-stills--property-light-texture--keyframes--fa06-curtain-light.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--property-light-texture--keyframes--fa06-curtain-light.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa06-curtain-light.mp4",
+        "videos/fa06-curtain-light-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa06-curtain-light.mp4",
+      "prompt": "Soft morning sunlight filtering through sheer linen curtain in an empty minimalist room, warm shadows on pale plaster wall, quiet luxury interior atmosphere, no furniture brand, no people, no text, no logo, 16:9",
+      "seed": 290111,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa06-wood-stone.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa06-wood-stone",
+      "clipSlug": "fa06-wood-stone",
+      "titleZh": "木石材质光影 · 源关键帧（横版）",
+      "titleEn": "Wood and stone texture light · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1144978,
+      "sha256": "85e036fcc7303d260e2a261569d76dc0a2549016decd1761a4305435908dab32",
+      "url": "https://res.tvcn.org/ai-assets/stills/property-light-texture/keyframes/fa06-wood-stone.png",
+      "releaseKey": "free-assets-stills--property-light-texture--keyframes--fa06-wood-stone.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--property-light-texture--keyframes--fa06-wood-stone.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa06-wood-stone.mp4"
+      ],
+      "sourceVideo": "videos/fa06-wood-stone.mp4",
+      "prompt": "Abstract architectural texture of warm oak wood and pale travertine stone with diagonal afternoon light and soft shadow, minimalist luxury interior detail, no text, no logo, no people, 16:9",
+      "seed": 290112,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa06-curtain-light-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa06-curtain-light",
+      "clipSlug": "fa06-curtain-light",
+      "titleZh": "窗纱日光 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Sunlight through sheer curtain · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 982495,
+      "sha256": "b41c7257a1e329365d76d738c7477bd56a00824fc750d5d1d6468c5a9aa710d2",
+      "url": "https://res.tvcn.org/ai-assets/stills/property-light-texture/keyframes/fa06-curtain-light-vertical.png",
+      "releaseKey": "free-assets-stills--property-light-texture--keyframes--fa06-curtain-light-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--property-light-texture--keyframes--fa06-curtain-light-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa06-curtain-light-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa06-curtain-light-vertical-9x16.mp4",
+      "prompt": "Soft morning sunlight filtering through sheer linen curtain in an empty minimalist room, warm shadows on pale plaster wall, quiet luxury interior atmosphere, no furniture brand, no people, no text, no logo, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990111,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

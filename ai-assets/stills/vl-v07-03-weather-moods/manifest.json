@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V07-03",
+  "packSlug": "vl-v07-03-weather-moods",
+  "titleZh": "气象氛围 · 季节、光影与自然氛围",
+  "titleEn": "Weather moods — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V07-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-03-01",
+      "clipSlug": "v07-03-01-thin-mist-in-a-mountain-valley",
+      "titleZh": "薄雾山谷 · 源关键帧（横版）",
+      "titleEn": "Thin mist in a mountain valley · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1159160,
+      "sha256": "6ec04c2d0cedaada00aeb3b769204454f8bdbbc2bc7af4d3db0b08f6fe41b2c0",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-03-weather-moods/keyframes/V07-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of thin mist in a mountain valley, evocative natural atmosphere, fine mist or rain detail, cinematic color, clean frame, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269291,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-03-02",
+      "clipSlug": "v07-03-02-wet-street-after-rain",
+      "titleZh": "雨后湿润街道 · 源关键帧（横版）",
+      "titleEn": "Wet street after rain · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1221026,
+      "sha256": "9bc547f5bb84c66c735e550c374ba887650692f1e32fb04d40410270a970ccd4",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-03-weather-moods/keyframes/V07-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of wet street after rain, evocative natural atmosphere, fine mist or rain detail, cinematic color, clean frame, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269331,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-03-03",
+      "clipSlug": "v07-03-03-morning-dew-and-steam",
+      "titleZh": "晨露与蒸汽 · 源关键帧（横版）",
+      "titleEn": "Morning dew and steam · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1362261,
+      "sha256": "f066a849b8ef68f7eddb971310ec8382dd9797a3c16e2bc2d7547234a064bc4b",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-03-weather-moods/keyframes/V07-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of morning dew and steam, evocative natural atmosphere, fine mist or rain detail, cinematic color, clean frame, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269371,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-03-04",
+      "clipSlug": "v07-03-04-wind-and-snow-on-a-forest-road",
+      "titleZh": "风雪林道 · 源关键帧（横版）",
+      "titleEn": "Wind and snow on a forest road · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1658981,
+      "sha256": "20b5c1a35e3f1a081d7081f9502867701630d2f46f12a9d136455ebe4110d118",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-03-weather-moods/keyframes/V07-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-03-weather-moods--keyframes--V07-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of wind and snow on a forest road, evocative natural atmosphere, fine mist or rain detail, cinematic color, clean frame, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269411,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

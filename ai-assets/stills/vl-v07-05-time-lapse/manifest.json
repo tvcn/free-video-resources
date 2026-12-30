@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V07-05",
+  "packSlug": "vl-v07-05-time-lapse",
+  "titleZh": "时间流逝 · 季节、光影与自然氛围",
+  "titleEn": "Time-lapse — Seasons, light & nature moods",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V07-05-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-05-01",
+      "clipSlug": "v07-05-01-time-lapse-flowers-blooming-and-fading",
+      "titleZh": "花开花落延时 · 源关键帧（横版）",
+      "titleEn": "Time-lapse flowers blooming and fading · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1231475,
+      "sha256": "40750ebdec99a51495b969b274fd70faadb547fa23b96a9e89947f023d728d19",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-05-time-lapse/keyframes/V07-05-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-05-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-05-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of time-lapse flowers blooming and fading, long-exposure or time-lapse quality, flowing light and motion feel, crisp detail, wide view, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269587,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-05-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-05-02",
+      "clipSlug": "v07-05-02-moving-light-and-shadow-on-a-wall",
+      "titleZh": "光影在墙面移动 · 源关键帧（横版）",
+      "titleEn": "Moving light and shadow on a wall · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1228330,
+      "sha256": "a55b73a36b755497f387d9dd2a34900e0930f465166a320994c9b404f53889dc",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-05-time-lapse/keyframes/V07-05-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-05-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-05-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of soft tree branch shadows slowly moving across a warm sunlit plaster wall, window light and leaf shadow patterns, minimal quiet interior detail, no person, no human silhouette, no human shadow, no figure, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269627,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V07-05-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-05-03",
+      "clipSlug": "v07-05-03-tide-washing-over-a-beach",
+      "titleZh": "潮水漫过沙滩 · 源关键帧（横版）",
+      "titleEn": "Tide washing over a beach · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1305530,
+      "sha256": "35965851a1c4f5a5707acfb2dcb9c57a2f5627fef716616e66741d248c79142a",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-05-time-lapse/keyframes/V07-05-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-05-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-05-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tide washing over a beach, long-exposure or time-lapse quality, flowing light and motion feel, crisp detail, wide view, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269667,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V07-05-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V07-05-04",
+      "clipSlug": "v07-05-04-snow-accumulating-time-lapse",
+      "titleZh": "雪落累积 · 源关键帧（横版）",
+      "titleEn": "Snow accumulating time-lapse · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1188602,
+      "sha256": "c632abf611036d64da127e69f46c0f90fdddf92323bd647242359af89b07d6f2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v07-05-time-lapse/keyframes/V07-05-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v07-05-time-lapse--keyframes--V07-05-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V07-05-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V07-05-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snow accumulating time-lapse, long-exposure or time-lapse quality, flowing light and motion feel, crisp detail, wide view, poetic nature photography, beautiful natural light, soft atmosphere, refined color palette. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 269707,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

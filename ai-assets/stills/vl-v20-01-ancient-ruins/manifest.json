@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V20-01",
+  "packSlug": "vl-v20-01-ancient-ruins",
+  "titleZh": "古遗址与遗迹 · 历史遗迹与遗产意象",
+  "titleEn": "Ancient ruins — Heritage & historical imagery",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V20-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-01-01",
+      "clipSlug": "v20-01-01-ancient-stone-path-steps",
+      "titleZh": "古道石阶 · 源关键帧（横版）",
+      "titleEn": "Ancient stone path steps · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1322467,
+      "sha256": "895241ea75a760824f6c8008e63d98ca8d2b34d50a8abcba6d4ab7dee4be6355",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-01-ancient-ruins/keyframes/V20-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ancient stone path steps, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279947,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-01-02",
+      "clipSlug": "v20-01-02-ruined-ancient-city-wall",
+      "titleZh": "古城墙残段 · 源关键帧（横版）",
+      "titleEn": "Ruined ancient city wall · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1660411,
+      "sha256": "98e1b3533a9420301be7942f84af1bce7f96d476401cf2594e4cadf07fddcccf",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-01-ancient-ruins/keyframes/V20-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ruined ancient city wall, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279987,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-01-03",
+      "clipSlug": "v20-01-03-ancient-stone-bridge",
+      "titleZh": "古桥 · 源关键帧（横版）",
+      "titleEn": "Ancient stone bridge · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1514829,
+      "sha256": "e60ae527ce24a5a566e066dd7fd0e7b8f2f61e9b3df47ed1a1765c0c8fd2e71d",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-01-ancient-ruins/keyframes/V20-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ancient stone bridge, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280027,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-01-04",
+      "clipSlug": "v20-01-04-ruined-stone-colonnade-imagery",
+      "titleZh": "荒废石柱柱廊意象 · 源关键帧（横版）",
+      "titleEn": "Ruined stone colonnade imagery · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1299795,
+      "sha256": "3a7d1b6bc9a792e6bb111fd01f2c436175cc777f5e55f02742e88529a4ce1888",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-01-ancient-ruins/keyframes/V20-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ruined stone colonnade imagery, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280067,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V20-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V20-01-05",
+      "clipSlug": "v20-01-05-ancient-village-ruins",
+      "titleZh": "古村落遗址 · 源关键帧（横版）",
+      "titleEn": "Ancient village ruins · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1565826,
+      "sha256": "be369874d72faca6658e633f5e5d6eaaae1a0c84c8b91c84eb40f459b42b0124",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v20-01-ancient-ruins/keyframes/V20-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v20-01-ancient-ruins--keyframes--V20-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V20-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V20-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of ancient village ruins, atmospheric heritage ruins, weathered stone, soft natural light, no people, no readable inscriptions, atmospheric heritage photography, weathered stone and timber, soft natural light, no people, no readable inscriptions, no religious or political symbols. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 280107,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

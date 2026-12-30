@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA11",
+  "packSlug": "work-career-clean-grid",
+  "titleZh": "职场与教育 · 极简办公桌与蓝白几何网格",
+  "titleEn": "Work & career: minimal desk and blue-white geometric grid",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA11",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa11-blue-grid.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa11-blue-grid",
+      "clipSlug": "fa11-blue-grid",
+      "titleZh": "蓝白几何网格抽象背景 · 源关键帧（横版）",
+      "titleEn": "Blue-white abstract geometric grid · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1007829,
+      "sha256": "c71558fcefb9f37d437dfaebccb4dceb0f218a47b24d722aecc4dd336594cd07",
+      "url": "https://res.tvcn.org/ai-assets/stills/work-career-clean-grid/keyframes/fa11-blue-grid.png",
+      "releaseKey": "free-assets-stills--work-career-clean-grid--keyframes--fa11-blue-grid.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--work-career-clean-grid--keyframes--fa11-blue-grid.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa11-blue-grid.mp4"
+      ],
+      "sourceVideo": "videos/fa11-blue-grid.mp4",
+      "prompt": "Abstract clean 3D geometric grid of soft white tiles and pale blue translucent glass blocks, gentle gradient light, minimal corporate background, smooth depth of field, no text, no symbols, no logo, no people, 16:9, 1280x720",
+      "seed": 291106,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa11-minimal-desk.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa11-minimal-desk",
+      "clipSlug": "fa11-minimal-desk",
+      "titleZh": "明亮极简空白办公桌 · 源关键帧（横版）",
+      "titleEn": "Bright minimal desk with blank notebook · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1007918,
+      "sha256": "d7d8f9eea2ab8c1f19a843e184e1f6209b45c2636ad2409bd25c96dcae95483c",
+      "url": "https://res.tvcn.org/ai-assets/stills/work-career-clean-grid/keyframes/fa11-minimal-desk.png",
+      "releaseKey": "free-assets-stills--work-career-clean-grid--keyframes--fa11-minimal-desk.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--work-career-clean-grid--keyframes--fa11-minimal-desk.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa11-minimal-desk.mp4",
+        "videos/fa11-minimal-desk-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa11-minimal-desk.mp4",
+      "prompt": "Bright minimalist remote-work desk by a large window, light oak tabletop, blank open notebook with no writing, simple ceramic mug, small green plant, soft natural daylight, clean uncluttered composition, no people, no hands, no computer screen content, no text, no logo, 16:9, 1280x720",
+      "seed": 291105,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa11-minimal-desk-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa11-minimal-desk",
+      "clipSlug": "fa11-minimal-desk",
+      "titleZh": "明亮极简空白办公桌 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Bright minimal desk with blank notebook · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 957098,
+      "sha256": "db2d3c5cf9d2a5ea3131e510a9cf3fe0d00ee3a556d126d0426cd28743be9fe2",
+      "url": "https://res.tvcn.org/ai-assets/stills/work-career-clean-grid/keyframes/fa11-minimal-desk-vertical.png",
+      "releaseKey": "free-assets-stills--work-career-clean-grid--keyframes--fa11-minimal-desk-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--work-career-clean-grid--keyframes--fa11-minimal-desk-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa11-minimal-desk-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa11-minimal-desk-vertical-9x16.mp4",
+      "prompt": "Bright minimalist remote-work desk by a large window, light oak tabletop, blank open notebook with no writing, simple ceramic mug, small green plant, soft natural daylight, clean uncluttered composition, no people, no hands, no computer screen content, no text, no logo, 1280x720 Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 991105,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA08",
+  "packSlug": "game-neon-loop",
+  "titleZh": "游戏与虚拟主播 · 霓虹网格与粒子光隧道",
+  "titleEn": "Game & VTuber: neon grid horizon and particle light tunnel",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA08",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa08-neon-grid.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa08-neon-grid",
+      "clipSlug": "fa08-neon-grid",
+      "titleZh": "霓虹抽象网格 · 源关键帧（横版）",
+      "titleEn": "Abstract neon grid horizon · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1131577,
+      "sha256": "cccf060845c5c3d26fdcec7ebff7c48f685d504d430b6e13d922321e2d2420b9",
+      "url": "https://res.tvcn.org/ai-assets/stills/game-neon-loop/keyframes/fa08-neon-grid.png",
+      "releaseKey": "free-assets-stills--game-neon-loop--keyframes--fa08-neon-grid.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--game-neon-loop--keyframes--fa08-neon-grid.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa08-neon-grid.mp4",
+        "videos/fa08-neon-grid-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa08-neon-grid.mp4",
+      "prompt": "Abstract retrowave neon grid horizon, cyan and magenta glow over dark reflective surface, clean minimalist digital art, no text, no logo, no characters, no UI, cinematic depth, 16:9",
+      "seed": 290115,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa08-particle-tunnel.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa08-particle-tunnel",
+      "clipSlug": "fa08-particle-tunnel",
+      "titleZh": "粒子光隧道 · 源关键帧（横版）",
+      "titleEn": "Particle light tunnel · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1397521,
+      "sha256": "25b73cba97c82387dcc2f4a24e63ba519e5f5cb5dceeec1ec2f60dfce44cd39d",
+      "url": "https://res.tvcn.org/ai-assets/stills/game-neon-loop/keyframes/fa08-particle-tunnel.png",
+      "releaseKey": "free-assets-stills--game-neon-loop--keyframes--fa08-particle-tunnel.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--game-neon-loop--keyframes--fa08-particle-tunnel.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa08-particle-tunnel.mp4"
+      ],
+      "sourceVideo": "videos/fa08-particle-tunnel.mp4",
+      "prompt": "Abstract tunnel of luminous cyan and warm gold particles on deep dark background, soft glow, premium motion background plate, no text, no logo, no characters, no UI, 16:9",
+      "seed": 290116,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa08-neon-grid-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa08-neon-grid",
+      "clipSlug": "fa08-neon-grid",
+      "titleZh": "霓虹抽象网格 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Abstract neon grid horizon · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1074647,
+      "sha256": "ef81088b2ab63c3eabf455612da76124316bf505fa4a178b14514dc8e2ba4717",
+      "url": "https://res.tvcn.org/ai-assets/stills/game-neon-loop/keyframes/fa08-neon-grid-vertical.png",
+      "releaseKey": "free-assets-stills--game-neon-loop--keyframes--fa08-neon-grid-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--game-neon-loop--keyframes--fa08-neon-grid-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa08-neon-grid-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa08-neon-grid-vertical-9x16.mp4",
+      "prompt": "Abstract retrowave neon grid horizon, cyan and magenta glow over dark reflective surface, clean minimalist digital art, no text, no logo, no characters, no UI, cinematic depth, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990115,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA05",
+  "packSlug": "local-food-atmosphere",
+  "titleZh": "本地生活 · 清茶蒸汽与柑橘气泡水",
+  "titleEn": "Local life: tea steam and citrus sparkling water",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA05",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa05-citrus-water.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa05-citrus-water",
+      "clipSlug": "fa05-citrus-water",
+      "titleZh": "柑橘气泡水微距 · 源关键帧（横版）",
+      "titleEn": "Citrus sparkling water macro · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1335538,
+      "sha256": "d02f4fcdace45984d80008db08d038aad0bc9377aad6fb97d56b61901e14aebb",
+      "url": "https://res.tvcn.org/ai-assets/stills/local-food-atmosphere/keyframes/fa05-citrus-water.png",
+      "releaseKey": "free-assets-stills--local-food-atmosphere--keyframes--fa05-citrus-water.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--local-food-atmosphere--keyframes--fa05-citrus-water.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa05-citrus-water.mp4"
+      ],
+      "sourceVideo": "videos/fa05-citrus-water.mp4",
+      "prompt": "Macro shot of fresh orange slices and clear sparkling water bubbles in a glass, sunlit kitchen backdrop, vibrant natural colors, no brand, no text, no logo, no hands, editorial food photography, 16:9",
+      "seed": 290110,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa05-tea-steam.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa05-tea-steam",
+      "clipSlug": "fa05-tea-steam",
+      "titleZh": "清茶蒸汽 · 源关键帧（横版）",
+      "titleEn": "Tea steam in morning light · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 993232,
+      "sha256": "4e20d4958e261dedd26ff9beea2f1dd80a13d6faedeefeddb6baabb18ad80dea",
+      "url": "https://res.tvcn.org/ai-assets/stills/local-food-atmosphere/keyframes/fa05-tea-steam.png",
+      "releaseKey": "free-assets-stills--local-food-atmosphere--keyframes--fa05-tea-steam.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--local-food-atmosphere--keyframes--fa05-tea-steam.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa05-tea-steam.mp4",
+        "videos/fa05-tea-steam-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa05-tea-steam.mp4",
+      "prompt": "Close-up of plain white ceramic cup with hot tea, delicate steam curling in soft morning window light, warm wooden table, shallow depth of field, no brand, no label, no text, no people, editorial food photography, 16:9",
+      "seed": 290109,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa05-tea-steam-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa05-tea-steam",
+      "clipSlug": "fa05-tea-steam",
+      "titleZh": "清茶蒸汽 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Tea steam in morning light · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 985068,
+      "sha256": "de1715b2081ad99e4abdae05959a8377b00852515acfc583790a7c3524ca9dd3",
+      "url": "https://res.tvcn.org/ai-assets/stills/local-food-atmosphere/keyframes/fa05-tea-steam-vertical.png",
+      "releaseKey": "free-assets-stills--local-food-atmosphere--keyframes--fa05-tea-steam-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--local-food-atmosphere--keyframes--fa05-tea-steam-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa05-tea-steam-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa05-tea-steam-vertical-9x16.mp4",
+      "prompt": "Close-up of plain white ceramic cup with hot tea, delicate steam curling in soft morning window light, warm wooden table, shallow depth of field, no brand, no label, no text, no people, editorial food photography, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990109,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V13-01",
+  "packSlug": "vl-v13-01-data-computing",
+  "titleZh": "数据与算力 · 科技、网络与未来",
+  "titleEn": "Data & computing — Tech, networks & future",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V13-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-01-01",
+      "clipSlug": "v13-01-01-data-center-server-aisle",
+      "titleZh": "数据中心机柜通道 · 源关键帧（横版）",
+      "titleEn": "Data center server aisle · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1375795,
+      "sha256": "f2774ff8b6a022defed9dd2c1b999e664238a060d632773a9a9716308c293a65",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-01-data-computing/keyframes/V13-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-01-data-computing--keyframes--V13-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-01-data-computing--keyframes--V13-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of data center server aisle, clean futuristic technology photography, cool blue or cyan light, no readable UI text or brand logos, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274175,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-01-02",
+      "clipSlug": "v13-01-02-server-status-lights",
+      "titleZh": "服务器指示灯 · 源关键帧（横版）",
+      "titleEn": "Server status lights · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1142581,
+      "sha256": "3e089726b673c841d611e75ebc334443d40b7ff0a576d7c211b530c670986a4f",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-01-data-computing/keyframes/V13-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-01-data-computing--keyframes--V13-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-01-data-computing--keyframes--V13-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of server status lights, clean futuristic technology photography, cool blue or cyan light, no readable UI text or brand logos, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274215,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-01-03",
+      "clipSlug": "v13-01-03-fiber-optic-data-stream-abstract",
+      "titleZh": "光纤数据流抽象 · 源关键帧（横版）",
+      "titleEn": "Fiber optic data stream abstract · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1368145,
+      "sha256": "8823e7907a209f3f79a2708e535e8603b21e0877474d7f6d0f846bc73d8694ea",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-01-data-computing/keyframes/V13-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-01-data-computing--keyframes--V13-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-01-data-computing--keyframes--V13-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of fiber optic data stream abstract, clean futuristic technology photography, cool blue or cyan light, no readable UI text or brand logos, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274255,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-01-04",
+      "clipSlug": "v13-01-04-silicon-wafer-circuitry",
+      "titleZh": "晶圆电路 · 源关键帧（横版）",
+      "titleEn": "Silicon wafer circuitry · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1346569,
+      "sha256": "a7723b2dcaaef2e1ac040de066681c9089067fd7c7576298e2084cf4e93fee25",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-01-data-computing/keyframes/V13-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-01-data-computing--keyframes--V13-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-01-data-computing--keyframes--V13-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of silicon wafer circuitry, clean futuristic technology photography, cool blue or cyan light, no readable UI text or brand logos, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274295,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V13-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V13-01-05",
+      "clipSlug": "v13-01-05-holographic-data-sphere",
+      "titleZh": "全息数据球 · 源关键帧（横版）",
+      "titleEn": "Holographic data sphere · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1439142,
+      "sha256": "a7c3ce2d9a1aefb4cb6ebc3654e3fefb880b5904adf9b2d281168490e199ee0e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v13-01-data-computing/keyframes/V13-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v13-01-data-computing--keyframes--V13-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v13-01-data-computing--keyframes--V13-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V13-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V13-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of holographic data sphere, clean futuristic technology photography, cool blue or cyan light, no readable UI text or brand logos, high-end technology editorial photography, refined futuristic surfaces, cool blue and cyan light, no readable UI or brand marks. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 274335,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA10",
+  "packSlug": "wellness-calm-backgrounds",
+  "titleZh": "健康生活方式 · 晨光瑜伽空间与轻食静物",
+  "titleEn": "Health & lifestyle: morning light yoga space and light-food still life",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA10",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa10-light-food.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa10-light-food",
+      "clipSlug": "fa10-light-food",
+      "titleZh": "轻食桌面与柑橘清水 · 源关键帧（横版）",
+      "titleEn": "Light-food table with citrus and water · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1466526,
+      "sha256": "477a5629d29169095774f32815f822adf613f8a32bfcbfae17cb11ce2b54616f",
+      "url": "https://res.tvcn.org/ai-assets/stills/wellness-calm-backgrounds/keyframes/fa10-light-food.png",
+      "releaseKey": "free-assets-stills--wellness-calm-backgrounds--keyframes--fa10-light-food.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--wellness-calm-backgrounds--keyframes--fa10-light-food.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa10-light-food.mp4"
+      ],
+      "sourceVideo": "videos/fa10-light-food.mp4",
+      "prompt": "Overhead still life of a clean healthy light-food table: glass bowl of fresh green salad, sliced lemon and orange, a clear glass of water, linen napkin, soft daylight, no people, no hands, no text, no labels, no logos, no utensils with brand marks, bright editorial food photography, 16:9, 1280x720",
+      "seed": 291104,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa10-yoga-morning.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa10-yoga-morning",
+      "clipSlug": "fa10-yoga-morning",
+      "titleZh": "晨光瑜伽垫与绿植 · 源关键帧（横版）",
+      "titleEn": "Sunlit yoga mat and plants · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1080517,
+      "sha256": "a418904cbb6541762630fd6423ccd9e3228622c37288579b55850dd7f67fe936",
+      "url": "https://res.tvcn.org/ai-assets/stills/wellness-calm-backgrounds/keyframes/fa10-yoga-morning.png",
+      "releaseKey": "free-assets-stills--wellness-calm-backgrounds--keyframes--fa10-yoga-morning.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--wellness-calm-backgrounds--keyframes--fa10-yoga-morning.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa10-yoga-morning.mp4",
+        "videos/fa10-yoga-morning-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa10-yoga-morning.mp4",
+      "prompt": "Bright minimalist wellness studio corner in soft morning sunlight, rolled pale sage yoga mat on warm wooden floor, potted green monstera and linen curtains, calm airy atmosphere, no people, no text, no logo, no brand, editorial interior photography, 16:9, 1280x720",
+      "seed": 291103,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa10-yoga-morning-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa10-yoga-morning",
+      "clipSlug": "fa10-yoga-morning",
+      "titleZh": "晨光瑜伽垫与绿植 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Sunlit yoga mat and plants · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1119634,
+      "sha256": "e20765d65e77f6782b9f339ab61711820a58a98dd33c4a1fa8f83eb8d95ddfef",
+      "url": "https://res.tvcn.org/ai-assets/stills/wellness-calm-backgrounds/keyframes/fa10-yoga-morning-vertical.png",
+      "releaseKey": "free-assets-stills--wellness-calm-backgrounds--keyframes--fa10-yoga-morning-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--wellness-calm-backgrounds--keyframes--fa10-yoga-morning-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa10-yoga-morning-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa10-yoga-morning-vertical-9x16.mp4",
+      "prompt": "Bright minimalist wellness studio corner in soft morning sunlight, rolled pale sage yoga mat on warm wooden floor, potted green monstera and linen curtains, calm airy atmosphere, no people, no text, no logo, no brand, editorial interior photography, 1280x720 Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 991103,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V02-06",
+  "packSlug": "vl-v02-06-islands-coasts",
+  "titleZh": "岛屿与半岛地貌 · 山岳与陆地形貌",
+  "titleEn": "Islands & coastal landforms — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V02-06-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-06-01",
+      "clipSlug": "v02-06-01-volcanic-island",
+      "titleZh": "火山岛 · 源关键帧（横版）",
+      "titleEn": "Volcanic island · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1732294,
+      "sha256": "05f7fe106936637c464a0dff4646f1024cdc5e25f39334a704d6431aec247c25",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-06-islands-coasts/keyframes/V02-06-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-06-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-06-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of volcanic island, aerial coastal view, clear turquoise water, rock and sea contrast, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263297,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-06-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-06-02",
+      "clipSlug": "v02-06-02-coral-atoll-island",
+      "titleZh": "环礁珊瑚岛 · 源关键帧（横版）",
+      "titleEn": "Coral atoll island · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1412448,
+      "sha256": "3a6733b184676ddd586ba69054d7e3c667d7d69cdfc90031edf549630b2b67f5",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-06-islands-coasts/keyframes/V02-06-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-06-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-06-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end aerial editorial stock photograph of a tropical coral atoll, a distinct circular ring-shaped reef with a bright turquoise lagoon in the center, white sand cay on the ring, deep dark blue ocean surrounding, clear water, natural daylight, ultra detailed, 8k, professional photography, cinematic composition",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263337,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1-override"
+    },
+    {
+      "name": "keyframes/V02-06-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-06-03",
+      "clipSlug": "v02-06-03-sea-stack-and-sea-arch",
+      "titleZh": "海蚀柱与海蚀拱 · 源关键帧（横版）",
+      "titleEn": "Sea stack and sea arch · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1847239,
+      "sha256": "45df54026f9e2180ce5f4135d4d4120798f3c2ed232d7e700aed1d900583494e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-06-islands-coasts/keyframes/V02-06-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-06-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-06-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sea stack and sea arch, aerial coastal view, clear turquoise water, rock and sea contrast, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263377,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-06-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-06-04",
+      "clipSlug": "v02-06-04-mountainous-coastal-headland",
+      "titleZh": "山地海岸岬角 · 源关键帧（横版）",
+      "titleEn": "Mountainous coastal headland · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1618217,
+      "sha256": "44aabaaceafdd4fac3e823cf67188f5afab1abe00d0ad7f4340246a667274a88",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-06-islands-coasts/keyframes/V02-06-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-06-islands-coasts--keyframes--V02-06-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-06-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-06-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of mountainous coastal headland, aerial coastal view, clear turquoise water, rock and sea contrast, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263417,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

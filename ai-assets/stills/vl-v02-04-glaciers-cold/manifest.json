@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V02-04",
+  "packSlug": "vl-v02-04-glaciers-cold",
+  "titleZh": "冰川与寒地 · 山岳与陆地形貌",
+  "titleEn": "Glaciers & cold lands — Mountains & landforms",
+  "wave": "W1",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 4,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V02-04-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-04-01",
+      "clipSlug": "v02-04-01-glacier-tongue",
+      "titleZh": "冰川舌 · 源关键帧（横版）",
+      "titleEn": "Glacier tongue · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1727106,
+      "sha256": "8a32f55b154b19b01ddcf67297cc31c9b1fcf6b3aeb41584262dbc7f790a9549",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-04-glaciers-cold/keyframes/V02-04-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-04-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-04-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of glacier tongue, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263001,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-04-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-04-02",
+      "clipSlug": "v02-04-02-vast-ice-field",
+      "titleZh": "冰原 · 源关键帧（横版）",
+      "titleEn": "Vast ice field · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1705586,
+      "sha256": "e74dbe669df9c7faf786eece938807a473edbce192bdda5ce533a16206f40b7e",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-04-glaciers-cold/keyframes/V02-04-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-04-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-04-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of vast ice field, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263041,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-04-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-04-03",
+      "clipSlug": "v02-04-03-blue-ice-cave",
+      "titleZh": "蓝冰洞 · 源关键帧（横版）",
+      "titleEn": "Blue ice cave · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1692621,
+      "sha256": "dbc7d65ee778e8289740f108319b913e10828a0190a6c343b8839610b54ac9af",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-04-glaciers-cold/keyframes/V02-04-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-04-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-04-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of blue ice cave, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263081,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V02-04-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V02-04-04",
+      "clipSlug": "v02-04-04-snowfield-and-snow-ridges",
+      "titleZh": "雪原雪丘 · 源关键帧（横版）",
+      "titleEn": "Snowfield and snow ridges · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1563882,
+      "sha256": "e767e30412c975cd3784a5423d79493ce547838cedf27121f80c80422389d038",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v02-04-glaciers-cold/keyframes/V02-04-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-04-glaciers-cold--keyframes--V02-04-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V02-04-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V02-04-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of snowfield and snow ridges, clean blue-white ice, crisp crystalline detail, cold clear light, wide view, epic natural landscape photography, layered depth, crisp rock and snow detail, wide dynamic range. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 263121,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

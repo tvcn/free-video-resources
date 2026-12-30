@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "FA02",
+  "packSlug": "repurpose-transitions",
+  "titleZh": "存量重剪 · 墨色与漏光转场底",
+  "titleEn": "Repurposing: ink bloom and light leak transition plates",
+  "wave": null,
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "legacy-free-assets",
+  "legacyId": "FA02",
+  "noteZh": "旧 FA 包原始关键帧：2 张横版 1280×720 + 1 张原生竖版 720×1280，不是封面预览。",
+  "keyframes": [
+    {
+      "name": "keyframes/fa02-ink-transition.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa02-ink-transition",
+      "clipSlug": "fa02-ink-transition",
+      "titleZh": "墨色晕染转场底 · 源关键帧（横版）",
+      "titleEn": "Ink bloom transition plate · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1209717,
+      "sha256": "648101380ab10ea1bba51b1c580473f6bc9868ddc1613159faa19fc1d560ed24",
+      "url": "https://res.tvcn.org/ai-assets/stills/repurpose-transitions/keyframes/fa02-ink-transition.png",
+      "releaseKey": "free-assets-stills--repurpose-transitions--keyframes--fa02-ink-transition.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--repurpose-transitions--keyframes--fa02-ink-transition.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa02-ink-transition.mp4",
+        "videos/fa02-ink-transition-1080p-extended.mp4"
+      ],
+      "sourceVideo": "videos/fa02-ink-transition.mp4",
+      "prompt": "Elegant abstract ink blooming in clear water, deep indigo and warm cream swirls, cinematic studio lighting, organic fluid motion feel, empty center, no text, no logo, high detail, 16:9",
+      "seed": 290103,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa02-light-leak.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "fa02-light-leak",
+      "clipSlug": "fa02-light-leak",
+      "titleZh": "暖橙漏光转场底 · 源关键帧（横版）",
+      "titleEn": "Warm orange light leak plate · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 931687,
+      "sha256": "e96122db00ed85c3daa0511e025cf50b6812f1524280f8b8c71d6ed4d45da967",
+      "url": "https://res.tvcn.org/ai-assets/stills/repurpose-transitions/keyframes/fa02-light-leak.png",
+      "releaseKey": "free-assets-stills--repurpose-transitions--keyframes--fa02-light-leak.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--repurpose-transitions--keyframes--fa02-light-leak.png",
+      "usage": "image-to-video-first-frame",
+      "sourceFor": [
+        "videos/fa02-light-leak.mp4"
+      ],
+      "sourceVideo": "videos/fa02-light-leak.mp4",
+      "prompt": "Cinematic anamorphic light leak on black, warm orange and soft magenta gradient streaks, subtle film grain, premium transition plate, no objects, no people, no text, no logo, 16:9",
+      "seed": 290104,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    },
+    {
+      "name": "keyframes/fa02-ink-transition-vertical.png",
+      "role": "stills-vertical",
+      "type": "image/png",
+      "clipId": "fa02-ink-transition",
+      "clipSlug": "fa02-ink-transition",
+      "titleZh": "墨色晕染转场底 · 9:16 竖版 · 源关键帧（原生竖版）",
+      "titleEn": "Ink bloom transition plate · 9:16 vertical · source keyframe (native vertical)",
+      "width": 720,
+      "height": 1280,
+      "bytes": 1228415,
+      "sha256": "50556b70cf91bf4d5cfe2edf5c75949a8a171866fbef8e11ad7b8aa0b84407da",
+      "url": "https://res.tvcn.org/ai-assets/stills/repurpose-transitions/keyframes/fa02-ink-transition-vertical.png",
+      "releaseKey": "free-assets-stills--repurpose-transitions--keyframes--fa02-ink-transition-vertical.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-free-assets-2026-12-29/free-assets-stills--repurpose-transitions--keyframes--fa02-ink-transition-vertical.png",
+      "usage": "image-to-video-first-frame-vertical",
+      "sourceFor": [
+        "videos/fa02-ink-transition-vertical-9x16.mp4"
+      ],
+      "sourceVideo": "videos/fa02-ink-transition-vertical-9x16.mp4",
+      "prompt": "Elegant abstract ink blooming in clear water, deep indigo and warm cream swirls, cinematic studio lighting, organic fluid motion feel, empty center, no text, no logo, high detail, Vertical 9:16 composition, centered subject with generous space above and below, clean uncluttered frame, no people, no text, no letters, no watermark, no logo, no brand.",
+      "seed": 990103,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "fa-prompt-v1"
+    }
+  ]
+}

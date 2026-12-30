@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V10-03",
+  "packSlug": "vl-v10-03-aviation-ports",
+  "titleZh": "航空与港口 · 交通、桥路与基础设施",
+  "titleEn": "Aviation & ports — Transport & infrastructure",
+  "wave": "W3",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V10-03-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-03-01",
+      "clipSlug": "v10-03-01-empty-airport-runway-at-sunrise",
+      "titleZh": "空机场跑道日出 · 源关键帧（横版）",
+      "titleEn": "Empty airport runway at sunrise · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1091201,
+      "sha256": "df806eb3297f7014641d8a6c945a9e85e28276cfc40e396edf5c449107c0d975",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-03-aviation-ports/keyframes/V10-03-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-03-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-03-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty airport runway at sunrise, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272214,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-03-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-03-02",
+      "clipSlug": "v10-03-02-airplane-above-the-clouds",
+      "titleZh": "飞机云海 · 源关键帧（横版）",
+      "titleEn": "Airplane above the clouds · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 954949,
+      "sha256": "a686ed4c3ac34e017cd2482347931722a0e8bc2bf357d0eb03309c9021ccf089",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-03-aviation-ports/keyframes/V10-03-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-03-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-03-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of airplane above the clouds, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272254,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-03-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-03-03",
+      "clipSlug": "v10-03-03-container-port",
+      "titleZh": "港口集装箱码头 · 源关键帧（横版）",
+      "titleEn": "Container port · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1281369,
+      "sha256": "987c165b03e733c193f09c17b5fa615a1322fb4199d0e7604538afeadb36dacf",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-03-aviation-ports/keyframes/V10-03-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-03-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-03-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of container port, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272294,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-03-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-03-04",
+      "clipSlug": "v10-03-04-lighthouse",
+      "titleZh": "灯塔 · 源关键帧（横版）",
+      "titleEn": "Lighthouse · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1111688,
+      "sha256": "c52f0c4230e96c3d03166c74e98a72ede59a6c5d50f84f535ab4e336c866c2e2",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-03-aviation-ports/keyframes/V10-03-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-03-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-03-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of lighthouse, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272334,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V10-03-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V10-03-05",
+      "clipSlug": "v10-03-05-sailboat-and-cargo-ship-at-sea",
+      "titleZh": "帆船与货轮海面 · 源关键帧（横版）",
+      "titleEn": "Sailboat and cargo ship at sea · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1194751,
+      "sha256": "7e7b3a4c94768e09d9adcc878031a523c5936b83d5bac000bd405beb6b3764c1",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v10-03-aviation-ports/keyframes/V10-03-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w3-20261229/visual-stills--vl-v10-03-aviation-ports--keyframes--V10-03-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V10-03-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V10-03-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of sailboat and cargo ship at sea, clean transport scene, no brand livery or readable markings, atmospheric sky, clean infrastructure photography, strong leading lines, wide landscape context, no brand markings or readable signs. low-key atmospheric lighting, gentle glow. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 272374,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}

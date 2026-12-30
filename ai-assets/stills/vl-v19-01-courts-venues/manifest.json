@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "kind": "source-keyframes",
+  "packId": "VL-V19-01",
+  "packSlug": "vl-v19-01-courts-venues",
+  "titleZh": "球场与场馆 · 运动、场地与活力",
+  "titleEn": "Courts & venues — Sports, venues & energy",
+  "wave": "W4",
+  "license": "CC-BY-4.0",
+  "aiGenerated": true,
+  "purpose": "image-to-video first-frame stills; original generation-resolution keyframes; not posters/thumbnails",
+  "sourceModels": [
+    "Qwen-Image 2512"
+  ],
+  "tools": [
+    "Qwen-Image 2512 4-step Lightning workflow (local ComfyUI)",
+    "FFmpeg 9.0.1 (motion render, referenced only)"
+  ],
+  "originalResolution": {
+    "landscape": "1280x720",
+    "vertical": "720x1280"
+  },
+  "note": "Keyframes are lossless PNG at the original generation resolution (1280x720 landscape; 720x1280 native vertical) and were not upscaled. The 1080p/1080x1920 MP4 clips are rendered separately with FFmpeg 2.5D and live in the video pack, not in this stills ZIP.",
+  "category": "visual-library",
+  "packCards": 5,
+  "noteZh": "源关键帧为图生视频首帧用，原始 1280×720 / 720×1280 PNG，不是海报或站内缩略图。",
+  "keyframes": [
+    {
+      "name": "keyframes/V19-01-01-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-01-01",
+      "clipSlug": "v19-01-01-empty-basketball-court",
+      "titleZh": "空篮球场 · 源关键帧（横版）",
+      "titleEn": "Empty basketball court · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1310025,
+      "sha256": "b3826966eb544dfcdb47c4cd694c02223e3d57dabfc93671e35465f39b631981",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-01-courts-venues/keyframes/V19-01-01-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-01-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-01-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-01-01-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-01-01-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty basketball court, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279281,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-01-02-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-01-02",
+      "clipSlug": "v19-01-02-empty-football-pitch",
+      "titleZh": "空足球场草坪 · 源关键帧（横版）",
+      "titleEn": "Empty football pitch · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1414219,
+      "sha256": "21bafbda29a67f106962929ec75a36a2a1ea4a6a3adb468f27b51f666b2c33ed",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-01-courts-venues/keyframes/V19-01-02-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-02-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-02-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-01-02-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-01-02-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty football pitch, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279321,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-01-03-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-01-03",
+      "clipSlug": "v19-01-03-empty-swimming-pool-lanes",
+      "titleZh": "空游泳馆泳道 · 源关键帧（横版）",
+      "titleEn": "Empty swimming pool lanes · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1426391,
+      "sha256": "e2f70e315f056df50629a8b6e890b7bab45fc63aa82ac3dc8951815182558f2b",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-01-courts-venues/keyframes/V19-01-03-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-03-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-03-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-01-03-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-01-03-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of empty swimming pool lanes, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279361,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-01-04-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-01-04",
+      "clipSlug": "v19-01-04-tennis-court",
+      "titleZh": "网球场 · 源关键帧（横版）",
+      "titleEn": "Tennis court · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1272148,
+      "sha256": "eadb13f82fc622623d99b3e55d281652693b2fae5d03dada168744edcbdde050",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-01-courts-venues/keyframes/V19-01-04-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-04-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-04-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-01-04-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-01-04-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of tennis court, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279401,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    },
+    {
+      "name": "keyframes/V19-01-05-keyframe-1280x720.png",
+      "role": "stills",
+      "type": "image/png",
+      "clipId": "V19-01-05",
+      "clipSlug": "v19-01-05-stadium-stands",
+      "titleZh": "体育馆看台 · 源关键帧（横版）",
+      "titleEn": "Stadium stands · source keyframe (landscape)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 1634214,
+      "sha256": "5311859df963b3655fecdf3cf0f00d8dfaaba4dd7b2ff012bdcd9448da32c5d6",
+      "url": "https://res.tvcn.org/ai-assets/stills/vl-v19-01-courts-venues/keyframes/V19-01-05-keyframe-1280x720.png",
+      "releaseKey": "visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-05-keyframe-1280x720.png",
+      "releaseUrl": "https://github.com/tvcn/ai-video/releases/download/ai-visual-w4-20261229/visual-stills--vl-v19-01-courts-venues--keyframes--V19-01-05-keyframe-1280x720.png",
+      "usage": "image-to-video-first-frame",
+      "sourceVideo": "videos/V19-01-05-master-1080p.mp4",
+      "sourceFor": [
+        "videos/V19-01-05-master-1080p.mp4"
+      ],
+      "prompt": "High-end editorial stock photograph of stadium stands, empty sports venue, clean lines, morning or late afternoon light, no logos, no ad boards, no people, clean sports venue photography, crisp geometric lines, fresh morning or late afternoon light, no logos, no ad boards, no people. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.",
+      "negativePrompt": "people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture",
+      "seed": 279441,
+      "workflowId": "qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1",
+      "promptVersion": "vl-prompt-v1"
+    }
+  ]
+}
